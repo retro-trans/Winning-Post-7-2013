@@ -1,6 +1,6 @@
 # Winning Post 7 2013 localization handoff
 
-Work stopped on December 11, 2026, at the user's request. **v0.4.32 remains the latest verified build.** The v0.4.33 changes are in the workspace. The scratch ISO in `work/source/v0433-test.iso` predates the latest source edits and has had no PPSSPP test. No v0.4.33 patch was packaged.
+Translation work stopped on December 11, 2026. **v0.4.32 remains the latest gameplay-tested build.** The v0.4.33 source compiled from a clean checkout during the repository handoff. Its gameplay testing and patch packaging are pending. The older scratch ISO at `work/source/v0433-test.iso` predates the last source edits.
 
 ## Status by screenshot
 
@@ -29,7 +29,7 @@ Work stopped on December 11, 2026, at the user's request. **v0.4.32 remains the 
 
 For a fresh clone, use the [setup guide](continue-on-another-pc.md) to restore the exact HD build base from your original v1.02 ISO and install the compiler. The `work/source/` captures and dumps referenced above are local research files.
 
-1. Build the current source into a fresh scratch ISO. The earlier scratch compilation passed before the last wrap and artwork changes.
+1. Build the current source into a fresh scratch ISO. The portability check compiled the current source with Windows Segoe UI and Zig 0.17.1, and the scene preview's offline script check passed.
 
    ```powershell
    python -u tools/hd_console_font.py work/source/v0424-segoe-reviewed.iso work/source/v0433-next.iso --ui-compiler work/source/zig-runtime/ziglang/zig.exe
