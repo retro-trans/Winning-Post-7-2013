@@ -1,0 +1,9 @@
+{
+  "member": 228,
+  "page": 1,
+  "cell": [80, 20],
+  "text_left": 24,
+  "font_size": 18,
+  "ink": [32, 26, 5, 255],
+  "rows": ["horses", "people", "schedule", "options", "kospo", "records", "farm", "club", "breeding", "auction", "events", "next"]
+}

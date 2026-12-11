@@ -1,0 +1,388 @@
+{
+  "606-00.png": {
+    "archive_member": 606,
+    "page": 0,
+    "width": 512,
+    "height": 256,
+    "labels": [
+      {
+        "id": "tack.auto_tack",
+        "x": 3,
+        "y": 2,
+        "width": 51,
+        "height": 21,
+        "sample_x": 366,
+        "font_size": 14,
+        "max_lines": 1,
+        "color": "#435b0e",
+        "align": "left",
+        "sample_y": 21
+      },
+      {
+        "id": "tack.hood",
+        "x": 54,
+        "y": 2,
+        "width": 49,
+        "height": 21,
+        "sample_x": 366,
+        "font_size": 14,
+        "max_lines": 1,
+        "color": "#302c20",
+        "align": "left",
+        "sample_y": 21
+      },
+      {
+        "id": "tack.blinker_hood",
+        "x": 103,
+        "y": 2,
+        "width": 98,
+        "height": 21,
+        "sample_x": 366,
+        "font_size": 14,
+        "max_lines": 1,
+        "color": "#302c20",
+        "align": "left",
+        "sample_y": 21
+      },
+      {
+        "id": "tack.shadow_roll",
+        "x": 201,
+        "y": 2,
+        "width": 90,
+        "height": 21,
+        "sample_x": 366,
+        "font_size": 14,
+        "max_lines": 1,
+        "color": "#302c20",
+        "align": "left",
+        "sample_y": 21
+      },
+      {
+        "id": "tack.bandages",
+        "x": 291,
+        "y": 2,
+        "width": 84,
+        "height": 21,
+        "sample_x": 366,
+        "font_size": 14,
+        "max_lines": 1,
+        "color": "#302c20",
+        "align": "left",
+        "sample_y": 21
+      },
+      {
+        "id": "tack.setup",
+        "x": 8,
+        "y": 50,
+        "width": 78,
+        "height": 17,
+        "ink": [
+          39,
+          29,
+          13,
+          255
+        ],
+        "outline": [
+          150,
+          136,
+          110,
+          232
+        ],
+        "font_size": 14,
+        "align": "left",
+        "stroke": 1
+      },
+      {
+        "id": "tack.hood",
+        "x": 24,
+        "y": 69,
+        "width": 46,
+        "height": 15,
+        "ink": [
+          39,
+          29,
+          13,
+          255
+        ],
+        "outline": [
+          150,
+          136,
+          110,
+          232
+        ],
+        "font_size": 14,
+        "align": "left",
+        "stroke": 1
+      },
+      {
+        "id": "tack.blinker_hood",
+        "x": 5,
+        "y": 86,
+        "width": 84,
+        "height": 17,
+        "ink": [
+          39,
+          29,
+          13,
+          255
+        ],
+        "outline": [
+          150,
+          136,
+          110,
+          232
+        ],
+        "font_size": 14,
+        "align": "left",
+        "stroke": 1
+      },
+      {
+        "id": "tack.shadow_roll",
+        "x": 4,
+        "y": 105,
+        "width": 86,
+        "height": 15,
+        "ink": [
+          39,
+          29,
+          13,
+          255
+        ],
+        "outline": [
+          150,
+          136,
+          110,
+          232
+        ],
+        "font_size": 14,
+        "align": "left",
+        "stroke": 1
+      },
+      {
+        "id": "tack.bandages",
+        "x": 8,
+        "y": 122,
+        "width": 77,
+        "height": 16,
+        "ink": [
+          39,
+          29,
+          13,
+          255
+        ],
+        "outline": [
+          150,
+          136,
+          110,
+          232
+        ],
+        "font_size": 14,
+        "align": "left",
+        "stroke": 1
+      },
+      {
+        "id": "tack.done",
+        "x": 9,
+        "y": 140,
+        "width": 74,
+        "height": 17,
+        "ink": [
+          39,
+          29,
+          13,
+          255
+        ],
+        "outline": [
+          150,
+          136,
+          110,
+          232
+        ],
+        "font_size": 14,
+        "align": "left",
+        "stroke": 1
+      },
+      {
+        "id": "tack.no_tack",
+        "x": 95,
+        "y": 29,
+        "width": 23,
+        "height": 23,
+        "sample_x": 117,
+        "font_size": 10,
+        "max_lines": 1,
+        "color": "#302c20",
+        "align": "center",
+        "sample_y": 50
+      },
+      {
+        "id": "tack.no_trim",
+        "x": 225,
+        "y": 56,
+        "width": 13,
+        "height": 14,
+        "sample_x": 237,
+        "font_size": 9,
+        "max_lines": 1,
+        "color": "#302c20",
+        "align": "center",
+        "sample_y": 70,
+        "padding": 1
+      }
+    ]
+  },
+  "606-01.png": {
+    "archive_member": 606,
+    "page": 1,
+    "width": 256,
+    "height": 128,
+    "labels": [
+      {
+        "id": "tack.setup",
+        "x": 0,
+        "y": 1,
+        "width": 94,
+        "height": 19,
+        "ink": [
+          50,
+          74,
+          9,
+          252
+        ],
+        "outline": [
+          170,
+          190,
+          72,
+          238
+        ],
+        "font_size": 14,
+        "align": "left",
+        "stroke": 1
+      },
+      {
+        "id": "tack.shadow_roll",
+        "x": 0,
+        "y": 21,
+        "width": 109,
+        "height": 18,
+        "ink": [
+          50,
+          74,
+          9,
+          252
+        ],
+        "outline": [
+          170,
+          190,
+          72,
+          238
+        ],
+        "font_size": 14,
+        "align": "left",
+        "stroke": 1
+      },
+      {
+        "id": "tack.blinker_hood",
+        "x": 1,
+        "y": 40,
+        "width": 152,
+        "height": 21,
+        "ink": [
+          50,
+          74,
+          9,
+          252
+        ],
+        "outline": [
+          170,
+          190,
+          72,
+          238
+        ],
+        "font_size": 14,
+        "align": "left",
+        "stroke": 1
+      },
+      {
+        "id": "tack.bandages",
+        "x": 0,
+        "y": 61,
+        "width": 79,
+        "height": 18,
+        "ink": [
+          50,
+          74,
+          9,
+          252
+        ],
+        "outline": [
+          170,
+          190,
+          72,
+          238
+        ],
+        "font_size": 14,
+        "align": "left",
+        "stroke": 1
+      },
+      {
+        "id": "tack.hood",
+        "x": 81,
+        "y": 61,
+        "width": 47,
+        "height": 18,
+        "ink": [
+          50,
+          74,
+          9,
+          252
+        ],
+        "outline": [
+          170,
+          190,
+          72,
+          238
+        ],
+        "font_size": 14,
+        "align": "left",
+        "stroke": 1
+      },
+      {
+        "id": "tack.auto_on",
+        "x": 6,
+        "y": 82,
+        "width": 77,
+        "height": 12,
+        "sample_x": 84,
+        "font_size": 10,
+        "max_lines": 1,
+        "color": "#302c20",
+        "align": "center"
+      },
+      {
+        "id": "tack.auto_off",
+        "x": 6,
+        "y": 98,
+        "width": 77,
+        "height": 12,
+        "sample_x": 84,
+        "font_size": 10,
+        "max_lines": 1,
+        "color": "#302c20",
+        "align": "center"
+      },
+      {
+        "id": "tack.original",
+        "x": 6,
+        "y": 114,
+        "width": 77,
+        "height": 12,
+        "sample_x": 84,
+        "font_size": 10,
+        "max_lines": 1,
+        "color": "#302c20",
+        "align": "center"
+      }
+    ]
+  }
+}

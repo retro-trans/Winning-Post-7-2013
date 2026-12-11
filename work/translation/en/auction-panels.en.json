@@ -1,0 +1,23 @@
+{
+  "speed": "Speed",
+  "stamina": "Stam.",
+  "power": "Power",
+  "early": "Early",
+  "late": "Late",
+  "temper": "Temper",
+  "burst": "Burst",
+  "flexibility": "Flex",
+  "grit": "Grit",
+  "foundation_sire": "Found. Sire",
+  "notable_sire": "Notable Sire",
+  "speed_line": "Speed Line",
+  "stamina_line": "Stamina Line",
+  "popular_line": "Popular Line",
+  "rare_line": "Rare Line",
+  "bidder": "Bidder",
+  "current_bid": "Current",
+  "next_bid": "Next",
+  "funds": "Funds",
+  "accepting_bids": "Bidding",
+  "closed": "Closed"
+}

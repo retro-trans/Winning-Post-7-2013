@@ -1,0 +1,4559 @@
+{
+  "1": {
+    "0": "Hakodate Racecourse"
+  },
+  "2": {
+    "0": "Sapporo Racecourse"
+  },
+  "3": {
+    "0": "Niigata Racecourse"
+  },
+  "4": {
+    "0": "Fukushima Racecourse"
+  },
+  "5": {
+    "0": "Nakayama Racecourse"
+  },
+  "6": {
+    "0": "Tokyo Racecourse"
+  },
+  "7": {
+    "0": "Chukyo Racecourse"
+  },
+  "8": {
+    "0": "Hanshin Racecourse"
+  },
+  "9": {
+    "0": "Kyoto Racecourse"
+  },
+  "10": {
+    "0": "Kokura Racecourse"
+  },
+  "11": {
+    "0": "They're off in today's first race."
+  },
+  "12": {
+    "0": "They're off in today's second race."
+  },
+  "13": {
+    "0": "They're off in today's third race."
+  },
+  "14": {
+    "0": "They're off in today's fourth race."
+  },
+  "15": {
+    "0": "They're off in today's fifth race."
+  },
+  "16": {
+    "0": "They're off in today's sixth race."
+  },
+  "17": {
+    "0": "They're off in today's seventh race."
+  },
+  "18": {
+    "0": "They're off in today's eighth race."
+  },
+  "19": {
+    "0": "They're off in today's ninth race."
+  },
+  "20": {
+    "0": "They're off in today's feature race."
+  },
+  "21": {
+    "0": "They're off in today's final race."
+  },
+  "22": {
+    "0": "And they're off!"
+  },
+  "23": {
+    "0": "Quickest out of the gate is"
+  },
+  "24": {
+    "3": "Breaks well."
+  },
+  "25": {
+    "0": "Away to a good start is"
+  },
+  "26": {
+    "3": "A good start."
+  },
+  "27": {
+    "3": "This one breaks well too."
+  },
+  "28": {
+    "0": "A clean break."
+  },
+  "29": {
+    "3": "A little slow away."
+  },
+  "30": {
+    "0": "Oh!",
+    "10": "Missed the break."
+  },
+  "31": {
+    "3": "Slow into stride."
+  },
+  "32": {
+    "3": "Just a bit late out of the gate."
+  },
+  "33": {
+    "3": "This one was slow into stride too."
+  },
+  "34": {
+    "0": "The whole field breaks well."
+  },
+  "35": {
+    "0": "They're all away in a clean break."
+  },
+  "36": {
+    "0": "That's a picture-perfect break from the field."
+  },
+  "37": {
+    "0": "A decent break all around."
+  },
+  "38": {
+    "0": "A clean start, all in a line."
+  },
+  "39": {
+    "0": "The field gets away cleanly."
+  },
+  "40": {
+    "0": "No one was badly left at the start."
+  },
+  "41": {
+    "0": "An even start across the field."
+  },
+  "42": {
+    "0": "They're all away together."
+  },
+  "43": {
+    "0": "They vie for position. Who'll go on?"
+  },
+  "44": {
+    "0": "They're jockeying for position. Who takes it up?"
+  },
+  "45": {
+    "0": "It's a battle up front. Who'll go on?"
+  },
+  "46": {
+    "0": "Now, which horse will go on?"
+  },
+  "47": {
+    "0": "The fight for the early lead is on.",
+    "15": "Who'll get their nose in front?"
+  },
+  "48": {
+    "0": "Now, who will seize the early lead?"
+  },
+  "49": {
+    "0": "Which runner will take the lead?"
+  },
+  "50": {
+    "0": "First comes the fight for position.",
+    "15": "Which horse will get in front?"
+  },
+  "51": {
+    "0": "Who'll take the early lead?"
+  },
+  "52": {
+    "0": "As expected, the leader is",
+    "30": "Second is"
+  },
+  "53": {
+    "0": "Just as expected:",
+    "12": "Goes to the front.",
+    "21": "In pursuit is"
+  },
+  "54": {
+    "0": "As expected, the early leader is",
+    "30": "In second is"
+  },
+  "55": {
+    "0": "As expected, out in front is",
+    "20": "Right behind is"
+  },
+  "56": {
+    "0": "Much as expected:",
+    "18": "Looks for the lead.",
+    "40": "Moves up to challenge."
+  },
+  "57": {
+    "0": "As expected, out in front is",
+    "36": "Next comes"
+  },
+  "58": {
+    "0": "Away sharply:",
+    "16": "Moves up.",
+    "27": "Moving up next is"
+  },
+  "59": {
+    "0": "Quick out of the gate:",
+    "26": "Takes the lead.",
+    "41": "Just behind is",
+    "59": "This one looks set to move up too."
+  },
+  "60": {
+    "0": "Taking the lead is",
+    "20": "Next is",
+    "30": "This one is moving up too."
+  },
+  "61": {
+    "3": "Looks ready to go forward.",
+    "23": "Follows close behind."
+  },
+  "62": {
+    "0": "Then comes",
+    "18": "Farther back:"
+  },
+  "63": {
+    "3": "Settles at the back."
+  },
+  "64": {
+    "3": "Racing from off the pace."
+  },
+  "65": {
+    "3": "Looks set to race off the pace."
+  },
+  "66": {
+    "3": "Looks like this one will sit back."
+  },
+  "67": {
+    "0": "As expected:",
+    "12": "May take the lead."
+  },
+  "68": {
+    "0": "Sure enough, as expected, up goes"
+  },
+  "69": {
+    "3": "Moves up to challenge."
+  },
+  "70": {
+    "0": "In pursuit is"
+  },
+  "71": {
+    "3": "Follows close behind."
+  },
+  "72": {
+    "0": "Next is"
+  },
+  "73": {
+    "3": "Moves forward from this group too."
+  },
+  "74": {
+    "0": "Quick into stride:",
+    "20": "Goes forward."
+  },
+  "75": {
+    "6": "Has gone forward."
+  },
+  "76": {
+    "0": "Taking the lead is"
+  },
+  "77": {
+    "3": "Looks like this one will go forward."
+  },
+  "78": {
+    "0": "Let's go back to the front."
+  },
+  "79": {
+    "0": "Now, from the leader back."
+  },
+  "80": {
+    "0": "Let's have a look from the front."
+  },
+  "81": {
+    "0": "Let's go through the field from the leader again."
+  },
+  "82": {
+    "0": "And the surprise leader is",
+    "18": "That brings a cheer from the crowd."
+  },
+  "83": {
+    "0": "Would you believe it? Out in front is",
+    "18": "The crowd is roaring."
+  },
+  "84": {
+    "0": "Just as most expected, leading is"
+  },
+  "85": {
+    "0": "Out in front is",
+    "10": "Can this one get away from the field?"
+  },
+  "86": {
+    "0": "Taking the early lead is"
+  },
+  "87": {
+    "3": "Takes the early lead."
+  },
+  "88": {
+    "0": "The field is now",
+    "19": "passing behind the big zelkova."
+  },
+  "89": {
+    "0": "Let's go back to the leader again."
+  },
+  "90": {
+    "0": "Let's take another look from the front."
+  },
+  "91": {
+    "6": "Still in front."
+  },
+  "92": {
+    "0": "Still out there:",
+    "17": "This one is setting the pace."
+  },
+  "93": {
+    "6": "Still leads."
+  },
+  "94": {
+    "6": "Surges into the lead."
+  },
+  "95": {
+    "6": "Sets the pace."
+  },
+  "96": {
+    "0": "The lead is between one and two lengths."
+  },
+  "97": {
+    "0": "A lead of two to three lengths."
+  },
+  "98": {
+    "0": "About three and a half lengths clear.",
+    "21": "The leader has broken away."
+  },
+  "99": {
+    "0": "The lead is three to four lengths.",
+    "25": "Out in front alone."
+  },
+  "100": {
+    "0": "The leader has opened a big gap.",
+    "27": "Running alone out in front."
+  },
+  "101": {
+    "0": "The leader is pulling away",
+    "17": "and striding along easily."
+  },
+  "102": {
+    "0": "The leader has opened up a big gap!",
+    "27": "It's a solo run now.",
+    "40": "You can hear the crowd stirring.",
+    "61": "Still no move from the horses behind."
+  },
+  "103": {
+    "0": "Oh, look at that gap to the field.",
+    "23": "It's opened right up.",
+    "40": "The crowd is beginning to stir.",
+    "69": "When will the runners behind make a move?"
+  },
+  "104": {
+    "3": "At the back of the field.",
+    "11": "What can we expect from this position?"
+  },
+  "105": {
+    "0": "Bringing up the rear is",
+    "16": "Whereabouts on the course",
+    "39": "will the move come?"
+  },
+  "106": {
+    "3": "That's where this one sits."
+  },
+  "107": {
+    "0": "Settles in at the back.",
+    "30": "Where will the jockey make a move?"
+  },
+  "108": {
+    "6": "Tracks the leader in second."
+  },
+  "109": {
+    "0": "Up into second:"
+  },
+  "110": {
+    "0": "Holding a good position is"
+  },
+  "111": {
+    "6": "Settles into a good position."
+  },
+  "112": {
+    "0": "From the very back:"
+  },
+  "113": {
+    "0": "At the back of the field:"
+  },
+  "114": {
+    "0": "The field gallops across the vivid green turf."
+  },
+  "115": {
+    "0": "The runners",
+    "7": "go striding across the turf."
+  },
+  "116": {
+    "0": "The field is out there in the rain,",
+    "13": "every runner giving it everything."
+  },
+  "117": {
+    "0": "The field is out there in the snow,",
+    "13": "every runner giving it everything."
+  },
+  "118": {
+    "0": "The whole field",
+    "5": "is facing tough conditions,",
+    "20": "and every runner is giving it everything."
+  },
+  "119": {
+    "0": "The field thunders on, kicking up clouds of dirt."
+  },
+  "120": {
+    "0": "Alongside is"
+  },
+  "121": {
+    "6": "Just behind that one."
+  },
+  "122": {
+    "0": "Alongside that one is"
+  },
+  "123": {
+    "0": "Right alongside is"
+  },
+  "124": {
+    "3": "Also in this group."
+  },
+  "125": {
+    "0": "Right behind is"
+  },
+  "126": {
+    "3": "Just behind."
+  },
+  "127": {
+    "0": "Behind that one is"
+  },
+  "128": {
+    "0": "Then comes"
+  },
+  "129": {
+    "0": "To the outside is"
+  },
+  "130": {
+    "0": "Coming around the outside is"
+  },
+  "131": {
+    "0": "On the inside is"
+  },
+  "132": {
+    "3": "Follows on the inside."
+  },
+  "133": {
+    "3": "Follows that one."
+  },
+  "134": {
+    "0": "Coming up behind is"
+  },
+  "135": {
+    "0": "In pursuit is"
+  },
+  "136": {
+    "0": "After a small gap:"
+  },
+  "137": {
+    "0": "A little farther back:",
+    "14": "Follows them."
+  },
+  "138": {
+    "0": "Then, a little farther back:"
+  },
+  "139": {
+    "0": "And a long way behind:",
+    "24": "That's where this one sits."
+  },
+  "140": {
+    "0": "Moving up past one rival is"
+  },
+  "141": {
+    "6": "Moves ahead of that one."
+  },
+  "142": {
+    "6": "These are the ones in pursuit."
+  },
+  "143": {
+    "3": "Coming on strongly."
+  },
+  "144": {
+    "0": "And here comes",
+    "8": "Moving up."
+  },
+  "145": {
+    "3": "Pulling a little hard."
+  },
+  "146": {
+    "0": "Oh, the jockey is already getting to work."
+  },
+  "147": {
+    "0": "The jockey is getting to work early."
+  },
+  "148": {
+    "0": "About twenty lengths cover the field.",
+    "36": "They're well strung out."
+  },
+  "149": {
+    "0": "About eight lengths cover the field.",
+    "34": "They're all tightly bunched."
+  },
+  "150": {
+    "0": "About ten lengths cover the field.",
+    "36": "They're keeping up a steady pace."
+  },
+  "151": {
+    "0": "The favorite,",
+    "14": "Is out in front."
+  },
+  "152": {
+    "0": "The favorite,",
+    "14": "Is at the very back."
+  },
+  "153": {
+    "0": "The favorite,",
+    "14": "Has latched on to the leading group."
+  },
+  "154": {
+    "0": "The favorite,",
+    "14": "Is sitting toward the back."
+  },
+  "155": {
+    "0": "The favorite,",
+    "14": "Is sitting in midfield."
+  },
+  "156": {
+    "0": "They pass the 800-meter marker."
+  },
+  "157": {
+    "0": "They've passed the 1,000-meter mark."
+  },
+  "158": {
+    "0": "Now the crucial stage, Kyoto's third turn.",
+    "39": "They're coming to the climb.",
+    "66": "And then down the slope.",
+    "95": "The runners make their moves here.",
+    "118": "The pace quickens sharply."
+  },
+  "159": {
+    "0": "The field sweeps around the final turn",
+    "31": "and into the home straight."
+  },
+  "160": {
+    "0": "Now it's a battle down the long straight."
+  },
+  "161": {
+    "0": "And the leader is"
+  },
+  "162": {
+    "0": "They're in the home straight.",
+    "17": "Out in front is"
+  },
+  "163": {
+    "3": "Has opened a big gap to the field."
+  },
+  "164": {
+    "3": "Extends the lead again."
+  },
+  "165": {
+    "3": "Pulls away from the field."
+  },
+  "166": {
+    "0": "In second, here comes",
+    "12": "Gaining fast on the leader."
+  },
+  "167": {
+    "0": "From second, here comes",
+    "12": "Already mounting a challenge.",
+    "37": "They're level!"
+  },
+  "168": {
+    "3": "Comes after the leader."
+  },
+  "169": {
+    "3": "Is finishing strongly."
+  },
+  "170": {
+    "0": "Coming fast on the inside is"
+  },
+  "171": {
+    "3": "Starts to make up ground."
+  },
+  "172": {
+    "0": "Now, here is",
+    "8": "Can this one lead all the way?"
+  },
+  "173": {
+    "0": "Now, here's",
+    "8": "Will the leader be able to hold on?"
+  },
+  "174": {
+    "6": "Still back in the field.",
+    "15": "Can this one get there from here?"
+  },
+  "175": {
+    "6": "Still sitting back.",
+    "15": "When will the jockey ask for the run?"
+  },
+  "176": {
+    "3": "Still hasn't made a move."
+  },
+  "177": {
+    "6": "Has cut into the lead.",
+    "25": "Can this one reel in the leader in one move?"
+  },
+  "178": {
+    "0": "And here comes",
+    "8": "Can this one catch those in front?"
+  },
+  "179": {
+    "3": "In a good position.",
+    "12": "Can this one catch the leader?"
+  },
+  "180": {
+    "3": "In a good position.",
+    "12": "Will this one respond when asked?"
+  },
+  "181": {
+    "0": "Sweeping up on the far outside:",
+    "15": "Coming on strongly."
+  },
+  "182": {
+    "0": "Coming wide outside:",
+    "19": "Still traveling well."
+  },
+  "183": {
+    "3": "Drops back.",
+    "11": "Will this one recover?"
+  },
+  "184": {
+    "0": "At this stage,",
+    "13": "the chasers are closing fast."
+  },
+  "185": {
+    "0": "Four hundred meters left.",
+    "17": "They're climbing the slope.",
+    "40": "There's a long battle still to come."
+  },
+  "186": {
+    "0": "Four hundred meters left.",
+    "17": "How will they handle the long straight?"
+  },
+  "187": {
+    "3": "Can this one keep going?"
+  },
+  "188": {
+    "3": "In front."
+  },
+  "189": {
+    "3": "Has a good position. What can this one do?"
+  },
+  "190": {
+    "3": "Well placed. Can this one keep going?"
+  },
+  "191": {
+    "0": "Now the lead changes hands.",
+    "25": "In front is"
+  },
+  "192": {
+    "0": "The new leader is"
+  },
+  "193": {
+    "0": "Taking over now is"
+  },
+  "194": {
+    "0": "One last drive to the finish.",
+    "15": "Out in front is"
+  },
+  "195": {
+    "0": "Leading is"
+  },
+  "196": {
+    "0": "The leader is trying to go farther clear."
+  },
+  "197": {
+    "0": "The leader is trying to go farther clear."
+  },
+  "198": {
+    "0": "The leader is trying to shake them off."
+  },
+  "199": {
+    "0": "But the chasers are finishing strongly!"
+  },
+  "200": {
+    "0": "The horses behind are picking up too."
+  },
+  "201": {
+    "3": "Leads and is starting to pull away."
+  },
+  "202": {
+    "3": "In front and trying to extend the lead."
+  },
+  "203": {
+    "0": "The gap is three lengths.",
+    "11": "The chasers are still traveling well."
+  },
+  "204": {
+    "0": "About two lengths clear.",
+    "19": "But the horses behind are traveling well."
+  },
+  "205": {
+    "3": "Leads and is about to try to pull away."
+  },
+  "206": {
+    "3": "Out in front."
+  },
+  "207": {
+    "0": "The field has fallen well behind."
+  },
+  "208": {
+    "0": "The leader has left the field well behind."
+  },
+  "209": {
+    "0": "Over three lengths clear.",
+    "19": "The leader keeps pulling away."
+  },
+  "210": {
+    "0": "The lead is at least three lengths.",
+    "19": "And the gap is growing."
+  },
+  "211": {
+    "0": "Three lengths or more to the chasers.",
+    "23": "Is that a safe lead?"
+  },
+  "212": {
+    "0": "The lead is three lengths or more.",
+    "23": "Can the leader hold it?"
+  },
+  "213": {
+    "0": "One to two lengths in front."
+  },
+  "214": {
+    "0": "A lead of two to three lengths.",
+    "25": "But the chasers are coming on strongly."
+  },
+  "215": {
+    "0": "A lead of three to four lengths.",
+    "25": "But the chasers still look dangerous."
+  },
+  "216": {
+    "0": "Now the chasers are closing the gap.",
+    "37": "Can the leader dig in and hold on?"
+  },
+  "217": {
+    "0": "There's very little in it now.",
+    "23": "This is where the leader has to dig in."
+  },
+  "218": {
+    "0": "There's hardly anything between them."
+  },
+  "219": {
+    "0": "And now the leader is",
+    "22": "Running second is"
+  },
+  "220": {
+    "0": "Second is"
+  },
+  "221": {
+    "0": "Can the chaser catch the leader?"
+  },
+  "222": {
+    "3": "Can this one come back again?"
+  },
+  "223": {
+    "0": "Chasing hard."
+  },
+  "224": {
+    "3": "Has nothing left."
+  },
+  "225": {
+    "3": "How much is left for the finish?"
+  },
+  "226": {
+    "0": "Still traveling fairly well.",
+    "23": "Can this one catch the horses ahead?"
+  },
+  "227": {
+    "0": "All out in pursuit."
+  },
+  "228": {
+    "3": "Chasing desperately.",
+    "18": "Can the gap be closed?"
+  },
+  "229": {
+    "0": "Sure enough,",
+    "10": "Is in front."
+  },
+  "230": {
+    "3": "Still back and chasing hard."
+  },
+  "231": {
+    "0": "And here comes",
+    "8": "Finishing in a rush!"
+  },
+  "232": {
+    "3": "Still back in the field."
+  },
+  "233": {
+    "3": "Still behind and looks to be struggling."
+  },
+  "234": {
+    "3": "Moving well and making the run now."
+  },
+  "235": {
+    "3": "Has nothing left."
+  },
+  "236": {
+    "3": "Battling hard."
+  },
+  "237": {
+    "0": "Two hundred meters to go."
+  },
+  "238": {
+    "0": "Two hundred meters left."
+  },
+  "239": {
+    "0": "The leader has opened a big gap."
+  },
+  "240": {
+    "0": "The leader tries to pull away."
+  },
+  "241": {
+    "0": "The field is still behind."
+  },
+  "242": {
+    "3": "Has opened up a big gap.",
+    "30": "What's happening behind?"
+  },
+  "243": {
+    "3": "Still has the advantage.",
+    "26": "What about the chasers?"
+  },
+  "244": {
+    "0": "Pulling away is",
+    "18": "Still finishing strongly."
+  },
+  "245": {
+    "3": "Is there enough left?",
+    "16": "The lead is growing again."
+  },
+  "246": {
+    "0": "The chasers descend all at once!"
+  },
+  "247": {
+    "3": "Closing in."
+  },
+  "248": {
+    "0": "Out in front is"
+  },
+  "249": {
+    "3": "Is in front!"
+  },
+  "250": {
+    "3": "A powerful finish! Still well clear of the field."
+  },
+  "251": {
+    "0": "The leader has opened a big gap.",
+    "23": "Is anyone making up ground?"
+  },
+  "252": {
+    "0": "The leader has opened a big gap.",
+    "27": "How much do the chasers have left?"
+  },
+  "253": {
+    "0": "There's still a gap back to the field.",
+    "25": "Can the leader hold it?"
+  },
+  "254": {
+    "0": "Two lengths clear. Can the leader see it out?"
+  },
+  "255": {
+    "0": "A length clear. Is anyone closing fast?"
+  },
+  "256": {
+    "0": "There's hardly any track left now."
+  },
+  "257": {
+    "0": "But the chasers are going well too!"
+  },
+  "258": {
+    "0": "Coming up fast to challenge is"
+  },
+  "259": {
+    "3": "All out in pursuit."
+  },
+  "260": {
+    "3": "Still traveling well."
+  },
+  "261": {
+    "3": "Can this one keep going?"
+  },
+  "262": {
+    "3": "Chasing hard."
+  },
+  "263": {
+    "3": "Goes clear! Is that enough?"
+  },
+  "264": {
+    "3": "Leads! Can this one hold on?"
+  },
+  "265": {
+    "0": "In second:",
+    "10": "Chasing desperately."
+  },
+  "266": {
+    "0": "Now for the final drive, here comes",
+    "35": "Gaining fast enough to take the lead."
+  },
+  "267": {
+    "0": "Here comes the charge from",
+    "26": "Coming fast to catch the leader."
+  },
+  "268": {
+    "3": "Still behind. This looks tough."
+  },
+  "269": {
+    "0": "Also finishing strongly is"
+  },
+  "270": {
+    "3": "Finishing fast from behind."
+  },
+  "271": {
+    "0": "One hundred meters left."
+  },
+  "272": {
+    "0": "One hundred meters left."
+  },
+  "273": {
+    "0": "One hundred meters to go.",
+    "17": "Three horses fighting it out!"
+  },
+  "274": {
+    "0": "One hundred meters to go.",
+    "13": "Two horses fighting it out!"
+  },
+  "275": {
+    "3": "Gets up in time!"
+  },
+  "276": {
+    "3": "Goes past!"
+  },
+  "277": {
+    "0": "Pulls away from the field in a flash!"
+  },
+  "278": {
+    "3": "Breaks clear!"
+  },
+  "279": {
+    "3": "Pulls farther away!"
+  },
+  "280": {
+    "3": "Trying to hold on."
+  },
+  "281": {
+    "3": "Goes clear!"
+  },
+  "282": {
+    "3": "In front!"
+  },
+  "284": {
+    "3": "In front!"
+  },
+  "285": {
+    "0": "The field is well behind!"
+  },
+  "286": {
+    "0": "What a powerful run."
+  },
+  "287": {
+    "3": "The gap is growing!"
+  },
+  "288": {
+    "0": "Chasing hard is"
+  },
+  "289": {
+    "3": "Has this one won it?"
+  },
+  "290": {
+    "3": "Hanging on!"
+  },
+  "291": {
+    "3": "It looks tough now!"
+  },
+  "292": {
+    "3": "Has this one had enough?"
+  },
+  "293": {
+    "3": "In front!"
+  },
+  "294": {
+    "0": "Surging up is"
+  },
+  "295": {
+    "3": "Giving chase."
+  },
+  "296": {
+    "3": "Closing in!"
+  },
+  "297": {
+    "3": "Hanging right on!"
+  },
+  "298": {
+    "0": "Every bit as strong as expected:"
+  },
+  "299": {
+    "3": "Finds another gear!"
+  },
+  "300": {
+    "3": "Can't quicken!"
+  },
+  "301": {
+    "3": "Just isn't quickening!"
+  },
+  "302": {
+    "0": "Here at last comes"
+  },
+  "303": {
+    "0": "The leaders hit the line in a pack!",
+    "31": "They're across together.",
+    "56": "What a finish!"
+  },
+  "304": {
+    "0": "Three horses hit the line almost together!",
+    "25": "What a close, hard-fought finish!"
+  },
+  "305": {
+    "0": "Two horses charge over the line together!"
+  },
+  "306": {
+    "0": "Two horses drive in almost together!"
+  },
+  "307": {
+    "0": "Flying up the rail, it's"
+  },
+  "308": {
+    "0": "Flying down the far outside, it's"
+  },
+  "309": {
+    "0": "Flying up on the outside, it's"
+  },
+  "310": {
+    "0": "Flying up on the inside, it's"
+  },
+  "311": {
+    "0": "Flying from the back, it's"
+  },
+  "313": {
+    "3": "Crosses the line!"
+  },
+  "314": {
+    "3": "First!"
+  },
+  "315": {
+    "0": "Out in front is",
+    "10": "First across the line!"
+  },
+  "316": {
+    "3": "First!",
+    "13": "Wins decisively!"
+  },
+  "317": {
+    "3": "Crosses the line now!",
+    "20": "In a class of its own!"
+  },
+  "318": {
+    "0": "A perfect run!",
+    "11": "That was a dominant performance!"
+  },
+  "319": {
+    "3": "Wins all alone!",
+    "13": "A runaway victory!"
+  },
+  "320": {
+    "0": "They're locked together at the finish!",
+    "19": "Which one got there?"
+  },
+  "321": {
+    "0": "Just in front:",
+    "12": "Looks to have the edge!"
+  },
+  "322": {
+    "3": "Wins! It's tight for the places."
+  },
+  "323": {
+    "3": "Wins! Second is close."
+  },
+  "324": {
+    "3": "Wins! Second looks to be"
+  },
+  "325": {
+    "3": "Wins. In second is"
+  },
+  "326": {
+    "0": "The pace is clearly strong.",
+    "25": "It's about as fast as it gets."
+  },
+  "327": {
+    "0": "They're going a strong pace.",
+    "21": "This is tough on the front-runners."
+  },
+  "328": {
+    "0": "The pace looks a little quick.",
+    "39": "What will that do to the leaders?"
+  },
+  "329": {
+    "0": "They're going a little quick.",
+    "33": "How will that affect the leaders?"
+  },
+  "330": {
+    "0": "They're going along quite easily.",
+    "25": "It's an exceptionally slow pace."
+  },
+  "331": {
+    "0": "The pace has turned slow.",
+    "31": "That makes it tough for the closers."
+  },
+  "332": {
+    "0": "The pace looks a touch slow.",
+    "33": "What will that mean for those at the back?"
+  },
+  "333": {
+    "0": "The pace is a little slow.",
+    "17": "Can the runners at the back get there?"
+  },
+  "334": {
+    "0": "A fairly even pace so far.",
+    "23": "It shouldn't favor any style."
+  },
+  "335": {
+    "0": "Still out in front is"
+  },
+  "336": {
+    "0": "Holding the lead is"
+  },
+  "337": {
+    "0": "Out in front is"
+  },
+  "338": {
+    "0": "The leader is still"
+  },
+  "339": {
+    "3": "Already in front."
+  },
+  "340": {
+    "0": "And the leader is"
+  },
+  "341": {
+    "0": "Taking over at this point is"
+  },
+  "342": {
+    "0": "And now",
+    "10": "Moves into the lead."
+  },
+  "343": {
+    "0": "About six lengths clear:",
+    "32": "All alone in front."
+  },
+  "344": {
+    "0": "The leader is still hanging on."
+  },
+  "345": {
+    "0": "In second is",
+    "12": "Traveling beautifully."
+  },
+  "346": {
+    "0": "A long way back in second is"
+  },
+  "347": {
+    "3": "There's hardly any gap."
+  },
+  "348": {
+    "0": "Coming up on the inside is"
+  },
+  "349": {
+    "0": "Moving up wide is"
+  },
+  "350": {
+    "0": "In second is"
+  },
+  "351": {
+    "0": "They've changed places up front.",
+    "35": "Has settled in second."
+  },
+  "352": {
+    "0": "Into third:",
+    "12": "Traveling beautifully."
+  },
+  "353": {
+    "0": "Hugging the rail is"
+  },
+  "354": {
+    "0": "Coming through the middle is"
+  },
+  "355": {
+    "0": "Coming around the outside is"
+  },
+  "356": {
+    "0": "Even wider is"
+  },
+  "357": {
+    "0": "Taking the inside route is"
+  },
+  "358": {
+    "0": "After a gap:",
+    "14": "Racing third."
+  },
+  "359": {
+    "3": "In third."
+  },
+  "360": {
+    "3": "At the very back."
+  },
+  "361": {
+    "3": "In second."
+  },
+  "362": {
+    "3": "Tracking the leaders."
+  },
+  "363": {
+    "0": "At the back is"
+  },
+  "364": {
+    "0": "Alongside is"
+  },
+  "365": {
+    "0": "Next to that one is"
+  },
+  "366": {
+    "3": "Just behind that one."
+  },
+  "367": {
+    "0": "On the outside of that one is"
+  },
+  "368": {
+    "0": "On the inside is"
+  },
+  "369": {
+    "3": "Follows them."
+  },
+  "370": {
+    "0": "After a gap:"
+  },
+  "371": {
+    "0": "Farther back:"
+  },
+  "372": {
+    "0": "The field is now",
+    "17": "approaching the first turn."
+  },
+  "373": {
+    "0": "The field is now",
+    "17": "rounding the first turn."
+  },
+  "374": {
+    "0": "The runners have",
+    "17": "entered the first turn."
+  },
+  "375": {
+    "0": "The field is at the first turn",
+    "17": "and they're bending to the left."
+  },
+  "376": {
+    "0": "The field is at the first turn",
+    "17": "and they're bending to the right."
+  },
+  "377": {
+    "0": "The field charges",
+    "17": "into the first turn."
+  },
+  "378": {
+    "0": "The runners are",
+    "17": "coming up to the first turn."
+  },
+  "379": {
+    "0": "The field leaves",
+    "17": "the first turn",
+    "48": "and heads for the second."
+  },
+  "380": {
+    "0": "The runners have",
+    "17": "come around the first turn",
+    "42": "and are heading for the second."
+  },
+  "381": {
+    "0": "They now pass the halfway point",
+    "29": "between the first and second turns."
+  },
+  "382": {
+    "0": "The field leaves the second turn",
+    "17": "and enters the backstretch."
+  },
+  "383": {
+    "0": "They come around the second turn",
+    "31": "and onto the backstretch."
+  },
+  "384": {
+    "0": "The field now comes",
+    "17": "around the second turn",
+    "42": "and onto the backstretch."
+  },
+  "385": {
+    "0": "They're onto the backstretch."
+  },
+  "386": {
+    "0": "The field has left the second turn",
+    "17": "and entered the backstretch."
+  },
+  "387": {
+    "0": "They approach turn three on the first lap."
+  },
+  "388": {
+    "0": "The runners now",
+    "11": "approach the third turn."
+  },
+  "389": {
+    "0": "The field goes",
+    "17": "into the third turn."
+  },
+  "390": {
+    "0": "The runners now",
+    "17": "enter the third turn."
+  },
+  "391": {
+    "0": "Big Swan looms ahead",
+    "25": "as they reach the first home straight."
+  },
+  "392": {
+    "0": "The field has reached",
+    "17": "the home straight for the first time."
+  },
+  "393": {
+    "0": "They round the fourth turn",
+    "25": "onto the home straight for the first time."
+  },
+  "394": {
+    "0": "They've come around the final turn",
+    "25": "and into the home straight."
+  },
+  "395": {
+    "0": "Into the straight now.",
+    "23": "It's a short one here."
+  },
+  "396": {
+    "0": "Into the short straight.",
+    "17": "Can the chasers get there?"
+  },
+  "397": {
+    "0": "They're into the short straight.",
+    "23": "Now the jockeys can show what they can do."
+  },
+  "398": {
+    "0": "Fuchu's straight is 526 meters.",
+    "19": "Now the real fight begins."
+  },
+  "399": {
+    "0": "They swing around the fourth turn.",
+    "23": "Here we go."
+  },
+  "400": {
+    "0": "They come around the fourth turn",
+    "21": "and straighten for home."
+  },
+  "401": {
+    "0": "Now the battle down the straight begins."
+  },
+  "402": {
+    "0": "They're into the straight.",
+    "23": "This is where the race is decided!"
+  },
+  "403": {
+    "0": "Around the fourth turn they come",
+    "25": "and into the straight."
+  },
+  "404": {
+    "0": "They're now coming",
+    "17": "past the main grandstand."
+  },
+  "405": {
+    "0": "The field now",
+    "17": "sweeps past the main grandstand."
+  },
+  "406": {
+    "0": "The runners are now",
+    "17": "passing the main grandstand."
+  },
+  "407": {
+    "0": "And now they're into",
+    "27": "the false straight."
+  },
+  "408": {
+    "0": "They're about to enter Doncaster's",
+    "27": "famously long turn."
+  },
+  "409": {
+    "0": "Around the final turn",
+    "21": "and into the long, long straight."
+  },
+  "410": {
+    "0": "They round Tattenham Corner",
+    "29": "and turn into the long straight."
+  },
+  "411": {
+    "0": "The field takes",
+    "25": "Santa Anita's famous hillside course",
+    "44": "and sweeps gently downhill."
+  },
+  "412": {
+    "0": "Here they come to the turn",
+    "27": "on the short course."
+  },
+  "413": {
+    "0": "The field rounds the bend",
+    "27": "on the medium course."
+  },
+  "414": {
+    "0": "The field comes to the bend",
+    "23": "on the long course."
+  },
+  "415": {
+    "0": "Still to load is",
+    "10": "Was reluctant to go in...",
+    "37": "All right, goes in now."
+  },
+  "416": {
+    "0": "Oh, here we go.",
+    "10": "Having trouble going into the gate.",
+    "43": "Will this one go in?"
+  },
+  "417": {
+    "0": "It's all right. Last to load is",
+    "22": "Goes in. They're all loaded."
+  },
+  "418": {
+    "0": "Last to load, from the widest draw,",
+    "24": "Goes in. They're set."
+  },
+  "419": {
+    "0": "Oh, one horse has pulled up."
+  },
+  "420": {
+    "3": "Has gone wrong!",
+    "14": "That's a serious development."
+  },
+  "421": {
+    "0": "Oh, has one pulled up?",
+    "26": "Yes, out of the race."
+  },
+  "422": {
+    "0": "Oh, has one gone wrong?",
+    "30": "Drops right back."
+  },
+  "423": {
+    "0": "Oh, has one gone wrong?",
+    "30": "The jockey is easing up.",
+    "66": "Has gone wrong and looks to be pulling up."
+  },
+  "424": {
+    "0": "That's a serious development.",
+    "31": "It could change the shape of this race."
+  },
+  "425": {
+    "0": "There's a stir in the crowd.",
+    "9": "How will this affect the race?"
+  },
+  "426": {
+    "0": "The first horse onto the track.",
+    "35": "The fans have high hopes for this one."
+  },
+  "427": {
+    "0": "Here comes the next horse.",
+    "31": "The public has made this one the favorite."
+  },
+  "428": {
+    "0": "Next out is the second favorite.",
+    "43": "Can this one get the better",
+    "64": "of the market leader?"
+  },
+  "429": {
+    "0": "Third in the betting.",
+    "25": "Going for the win from there."
+  },
+  "430": {
+    "0": "Next onto the track.",
+    "23": "Fourth in the betting."
+  },
+  "431": {
+    "0": "Next out is the fifth favorite."
+  },
+  "432": {
+    "0": "Sixth in the betting and aiming to win."
+  },
+  "433": {
+    "0": "Here comes the next horse.",
+    "31": "The fans have high hopes for this one."
+  },
+  "434": {
+    "0": "The big crowd has come down in favor",
+    "21": "of last year's two-year-old champion.",
+    "50": "There's a title to defend here."
+  },
+  "435": {
+    "0": "The public has another favorite,",
+    "23": "and this two-year-old champion",
+    "46": "will be determined to prove them wrong."
+  },
+  "436": {
+    "0": "The fans are looking to",
+    "21": "the champion two-year-old filly",
+    "50": "to win the Oka Sho.",
+    "75": "Can she deliver?"
+  },
+  "437": {
+    "0": "The champion two-year-old filly is back",
+    "29": "here at Hanshin for cherry blossom season.",
+    "58": "Just look how she's grown."
+  },
+  "438": {
+    "0": "Some champion two-year-old fillies",
+    "33": "go on to thrive at three and beyond.",
+    "62": "Others fade out of the picture.",
+    "95": "Which kind will this one be?"
+  },
+  "439": {
+    "0": "This year's Satsuki Sho winner is different.",
+    "33": "Unbeaten and already a mile champion.",
+    "56": "Will anyone come along",
+    "83": "who can beat this one?"
+  },
+  "440": {
+    "0": "This year's leading three-year-old is different.",
+    "39": "There's already a Satsuki Sho win",
+    "62": "and a three-year-old mile title.",
+    "87": "Can this one sweep the spring Grade 1s here?"
+  },
+  "441": {
+    "0": "Here comes the unbeaten Satsuki Sho winner,",
+    "31": "the overwhelming choice of the crowd.",
+    "68": "Can this one win a second Classic unbeaten?"
+  },
+  "442": {
+    "0": "Here comes today's star.",
+    "35": "Among this year's three-year-olds,",
+    "70": "only this one can win the Triple Crown.",
+    "91": "The second leg is first."
+  },
+  "443": {
+    "0": "The public has another favorite,",
+    "19": "and the Derby crown is still to play for.",
+    "48": "The Satsuki Sho winner has pride at stake."
+  },
+  "444": {
+    "0": "The big crowd fancies the two-year-old champion.",
+    "39": "The Satsuki Sho slipped away. The Derby can't.",
+    "78": "Can the champion return to the top here?"
+  },
+  "445": {
+    "0": "Here comes the two-year-old champion.",
+    "33": "The Satsuki Sho got away. The Derby mustn't.",
+    "72": "This is the chance to take the crown."
+  },
+  "446": {
+    "0": "Here comes the Oka Sho winner.",
+    "27": "Only she can win both fillies' Classics.",
+    "62": "She looks ready to claim the second."
+  },
+  "447": {
+    "0": "The Oka Sho winner strides onto the track.",
+    "25": "The public has another favorite.",
+    "50": "She alone can complete the double."
+  },
+  "448": {
+    "0": "About fifty days since her Oka Sho triumph.",
+    "31": "How will she handle the extra half-mile?",
+    "60": "The distance is the hurdle to the double."
+  },
+  "449": {
+    "0": "She's lost favoritism, and as Oka Sho winner,",
+    "31": "she can't afford defeat on this stage.",
+    "58": "Can she win her second Classic?"
+  },
+  "450": {
+    "0": "The crowd backs the champion two-year-old filly.",
+    "31": "She'll be out to put her Oka Sho defeat behind her.",
+    "68": "She can't let this one get away."
+  },
+  "451": {
+    "0": "Last year's champion two-year-old filly",
+    "17": "takes on 2,400 meters here at Fuchu,",
+    "52": "a punishing distance for a filly."
+  },
+  "452": {
+    "0": "Here comes the winner of the first two legs.",
+    "21": "The crowd is on its feet.",
+    "40": "It's time for the final leg.",
+    "57": "These fans are desperate to see",
+    "86": "history made before their own eyes."
+  },
+  "453": {
+    "0": "A Triple Crown is hard to win.",
+    "31": "Just look at the betting.",
+    "42": "The spring double winner is only second choice.",
+    "79": "The opposition is worthy of the challenge.",
+    "106": "Win here, and this will be",
+    "119": "a Triple Crown champion of real quality."
+  },
+  "454": {
+    "0": "The Triple Crown is within reach.",
+    "21": "Now comes the toughest rival yet.",
+    "44": "Go and win that Triple Crown on merit!"
+  },
+  "455": {
+    "0": "Winning the first two legs",
+    "9": "doesn't guarantee a Triple Crown.",
+    "48": "The crowd knows that.",
+    "83": "The horse knows it better than anyone.",
+    "114": "The odds have drifted.",
+    "135": "The Triple Crown is still the target."
+  },
+  "456": {
+    "0": "The Derby winner is the clear favorite.",
+    "29": "A win here would make it",
+    "42": "two Classics.",
+    "69": "The fans believe it can happen."
+  },
+  "457": {
+    "0": "Here comes the Derby winner.",
+    "27": "Another horse is favored in the betting.",
+    "60": "The champion's pride is on the line in this second Classic bid."
+  },
+  "458": {
+    "0": "The Satsuki Sho winner is the clear favorite.",
+    "27": "The Derby slipped away. A win here",
+    "64": "would still make it two Classics."
+  },
+  "459": {
+    "0": "Here comes the Satsuki Sho winner.",
+    "25": "The Derby winner has history against them here.",
+    "42": "The Kikuka Sho has favored Satsuki Sho winners.",
+    "71": "With that omen in their favor,",
+    "94": "another Classic is the target."
+  },
+  "460": {
+    "0": "For a spring Classic winner,",
+    "27": "the Kikuka Sho is a prize worth chasing.",
+    "60": "Can this one earn a second Classic on merit?"
+  },
+  "461": {
+    "0": "The public has another favorite.",
+    "19": "A second Classic is still there to win.",
+    "42": "Will we see a powerful finish in the Kikuka Sho?"
+  },
+  "462": {
+    "0": "The spring Classic winner",
+    "23": "can't afford to lose here.",
+    "56": "A second Classic would prove this one's class."
+  },
+  "463": {
+    "0": "No more second places!",
+    "21": "The Satsuki Sho and the Derby",
+    "38": "both ended in the frustration of second.",
+    "65": "Here's the chance to let it all out at Yodo."
+  },
+  "464": {
+    "0": "Don't underestimate this one.",
+    "33": "Second in both the Satsuki Sho and the Derby,",
+    "72": "a good horse with a quiet shot at the crown."
+  },
+  "465": {
+    "0": "The crowd has another favorite.",
+    "23": "She'll fight for that Fillies' Triple Crown.",
+    "50": "Can she follow her dam into the history books?"
+  },
+  "466": {
+    "0": "Here she comes now.",
+    "19": "The crowd gives her a huge welcome.",
+    "50": "She's going for the Fillies' Triple Crown."
+  },
+  "467": {
+    "0": "The Fillies' Triple Crown is within reach.",
+    "19": "Now comes her biggest trial.",
+    "42": "She can lose the betting. She can't lose this race."
+  },
+  "468": {
+    "0": "Winning the first two legs",
+    "9": "doesn't guarantee a Triple Crown.",
+    "48": "The crowd knows that.",
+    "69": "And this filly",
+    "82": "knows it better than anyone.",
+    "109": "The odds have drifted.",
+    "130": "She hasn't given up on the Triple Crown."
+  },
+  "469": {
+    "0": "The Oaks winner is the clear favorite.",
+    "29": "She's the leading three-year-old filly.",
+    "60": "She can't let her generation beat her here."
+  },
+  "470": {
+    "0": "Here comes the Oaks winner.",
+    "27": "Another filly is favored in the betting.",
+    "60": "The three-year-old queen has pride at stake",
+    "87": "as she bids for a second Classic."
+  },
+  "471": {
+    "0": "Has the crowd forgotten her spring crown?",
+    "39": "The Oaks winner is a complete outsider.",
+    "72": "She can prove that verdict wrong",
+    "93": "by showing her class and winning a second Classic."
+  },
+  "472": {
+    "0": "Here comes the Oka Sho winner.",
+    "19": "She has filled out over the summer.",
+    "56": "Now the clear favorite bids for a second Classic."
+  },
+  "473": {
+    "0": "Here comes the Oka Sho winner.",
+    "25": "She's looking to put her Oaks defeat behind her",
+    "58": "with a second Classic win."
+  },
+  "474": {
+    "0": "The Oka Sho winner is a complete outsider.",
+    "31": "She's out to upset the betting",
+    "50": "and take her second Classic."
+  },
+  "475": {
+    "0": "No more second places!",
+    "21": "The Oka Sho and the Oaks",
+    "38": "both ended in the frustration of second.",
+    "65": "Here's her chance to let it all out at Yodo."
+  },
+  "476": {
+    "0": "Don't underestimate this filly.",
+    "33": "Second in both the Oka Sho and the Oaks,",
+    "72": "she's got a quiet shot at the crown."
+  },
+  "477": {
+    "0": "Ever since winning the Satsuki Sho,",
+    "19": "this horse has been aimed at this race.",
+    "54": "In a test of speed, this one can't afford to lose."
+  },
+  "478": {
+    "0": "The Satsuki Sho winner is today's star.",
+    "27": "After that dazzling win,",
+    "50": "will that speed carry this one over the mile?"
+  },
+  "479": {
+    "0": "Here comes the Satsuki Sho winner.",
+    "25": "For the pride of a Classic winner,",
+    "56": "this one will do anything to avoid defeat."
+  },
+  "480": {
+    "0": "Here comes the Oka Sho winner.",
+    "25": "From Hanshin to Tokyo, a different stage.",
+    "50": "Against the colts,",
+    "61": "can she show us that turn of foot again?"
+  },
+  "481": {
+    "0": "A month after her brilliant Oka Sho win,",
+    "31": "she's back over a mile.",
+    "60": "The colts will put her ability to the test."
+  },
+  "482": {
+    "0": "A month after her Fillies' Triple Crown,",
+    "25": "she's back to show she's the true queen.",
+    "44": "Here she is again at Yodo.",
+    "65": "How will she run against older horses?"
+  },
+  "483": {
+    "0": "The favorite is, of course,",
+    "13": "the older mare who swept the Fillies' Triple Crown.",
+    "40": "She's ready to defend her title here.",
+    "61": "She still has plenty left,",
+    "70": "and she isn't about to give up that crown."
+  },
+  "484": {
+    "0": "All eyes are on her.",
+    "27": "The Fillies' Triple Crown winner takes on her elders.",
+    "54": "A win here would put her",
+    "81": "at the top of the division in name and in fact."
+  },
+  "485": {
+    "0": "Here comes the Fillies' Triple Crown winner.",
+    "21": "A new crop of three-year-olds is coming for her.",
+    "50": "Can she defend her place",
+    "73": "at the top of the division?"
+  },
+  "486": {
+    "0": "This older mare won the Fillies' Triple Crown.",
+    "29": "She's surprisingly unfancied here.",
+    "42": "Will she run the way",
+    "71": "the betting suggests?",
+    "100": "Her Triple Crown pride is at stake.",
+    "131": "She can't give in here!"
+  },
+  "487": {
+    "0": "Here comes this year's two-time Classic winner.",
+    "33": "She missed out on the Triple Crown.",
+    "58": "Can she beat her elders to become the true queen?"
+  },
+  "488": {
+    "0": "Here comes the former two-time Classic winner.",
+    "27": "A new crop of three-year-olds is coming for her.",
+    "56": "Can she defend her place",
+    "79": "at the top of the division?"
+  },
+  "489": {
+    "0": "This year's Oaks winner is today's favorite.",
+    "33": "Older horses will put her ability to the test."
+  },
+  "490": {
+    "0": "A former Oaks winner is today's favorite.",
+    "35": "Here's her chance to show",
+    "58": "the class of an older champion."
+  },
+  "491": {
+    "0": "This year's Oaks winner",
+    "19": "is second in the betting.",
+    "44": "A win here would put her top of the division."
+  },
+  "492": {
+    "0": "The former Oaks winner is second favorite.",
+    "29": "She'll go for the win",
+    "40": "and show the younger horses what class looks like."
+  },
+  "493": {
+    "0": "Here comes this year's Oaks winner.",
+    "27": "Can she repeat her Fuchu win here at Yodo?"
+  },
+  "494": {
+    "0": "The former Oaks winner is third favorite.",
+    "29": "With her Oaks-winning pride on the line,",
+    "58": "she takes on tough opposition."
+  },
+  "495": {
+    "0": "This year's Oka Sho winner is today's favorite.",
+    "31": "Older horses will put her ability to the test."
+  },
+  "496": {
+    "0": "A former Oka Sho winner is today's favorite.",
+    "33": "She'll want to show the younger ones her class."
+  },
+  "497": {
+    "0": "This year's Oka Sho winner",
+    "17": "is second in the betting.",
+    "42": "A win here would put her top of the division."
+  },
+  "498": {
+    "0": "The former Oka Sho winner is second favorite.",
+    "27": "She'll go for the win",
+    "38": "and show the younger horses what class looks like."
+  },
+  "499": {
+    "0": "Here comes this year's Oka Sho winner.",
+    "25": "How will she handle the longer distance?"
+  },
+  "500": {
+    "0": "The former Oka Sho winner is third favorite.",
+    "27": "This is a strong field.",
+    "50": "She'll want to show her Oka Sho-winning class."
+  },
+  "501": {
+    "0": "The autumn's three-year-old queen",
+    "15": "is bidding for another title on that form.",
+    "48": "She's favored ahead of the older horses."
+  },
+  "502": {
+    "0": "Second favorite is this year's Shuka Sho winner.",
+    "27": "That brilliant win is still fresh in our minds.",
+    "60": "Can she carry that momentum into today?"
+  },
+  "503": {
+    "0": "Here comes this year's Shuka Sho winner.",
+    "25": "She isn't the favorite,",
+    "50": "and nobody in the field is in better form."
+  },
+  "504": {
+    "0": "A serious challenger from overseas",
+    "31": "lines up in this year's Victoria Mile.",
+    "60": "Can she use that world-class speed",
+    "81": "to take the crown?"
+  },
+  "505": {
+    "0": "Will this be the spring champion?",
+    "37": "The red-hot favorite",
+    "48": "will look to fly across Fuchu's turf."
+  },
+  "506": {
+    "0": "She's the star of the older mares' division.",
+    "39": "She'll fight to be crowned spring champion!"
+  },
+  "507": {
+    "0": "From far overseas",
+    "15": "comes a serious challenger.",
+    "38": "The Japanese runners have plenty to fear."
+  },
+  "508": {
+    "0": "Don't overlook her.",
+    "31": "Second favorite and aiming for the spring crown."
+  },
+  "509": {
+    "0": "Here comes last year's Triple Crown winner.",
+    "29": "On the stage where the Triple Crown was sealed,",
+    "52": "this one bids to lead the older division."
+  },
+  "510": {
+    "0": "Here comes last year's Horse of the Year.",
+    "27": "Taking on the best older horses to win it again."
+  },
+  "511": {
+    "0": "Last year's champion three-year-old filly",
+    "23": "has taken on the challenge.",
+    "48": "Against top colts and horses,",
+    "77": "what kind of run can she produce?"
+  },
+  "512": {
+    "0": "Here comes last year's champion three-year-old colt.",
+    "31": "First, a bid to lead the older division."
+  },
+  "513": {
+    "0": "The winner of the Tenno Sho (Spring)",
+    "25": "takes on a different distance",
+    "42": "in a bid to sweep both editions of the Tenno Sho.",
+    "75": "Can this one live up to the crowd's hopes?"
+  },
+  "514": {
+    "0": "The spring Tenno Sho winner",
+    "15": "isn't the favorite here.",
+    "46": "With a sweep of the two races at stake,",
+    "75": "this one will give everything today."
+  },
+  "515": {
+    "0": "This is the horse to watch this year.",
+    "33": "A Triple Crown winner as of last week's Kikuka Sho,",
+    "60": "back out again in the Tenno Sho.",
+    "91": "How will a second start in as many weeks",
+    "118": "turn out?"
+  },
+  "516": {
+    "0": "A three-year-old with two Classic wins",
+    "23": "lines up in the Tenno Sho (Autumn).",
+    "40": "Seasoned older runners will test this one."
+  },
+  "517": {
+    "0": "This year's Derby winner",
+    "19": "has come to the Tenno Sho.",
+    "48": "Can this one show that class against older horses?",
+    "87": "The result could tell us",
+    "108": "how strong this entire generation is."
+  },
+  "518": {
+    "0": "This year's Satsuki Sho winner",
+    "17": "has been aimed at the Tenno Sho.",
+    "44": "The distance poses no problem.",
+    "67": "Can this one get past the older horses?"
+  },
+  "519": {
+    "0": "This is a bid for a place in history.",
+    "23": "The Tenno Sho (Spring), the Takarazuka Kinen,",
+    "52": "the Tenno Sho (Autumn) and the Japan Cup",
+    "87": "have all been won this year.",
+    "100": "Can this one sweep the senior distance Grade 1s?"
+  },
+  "520": {
+    "0": "Here comes a mare for the history books.",
+    "25": "Can she beat a field of top males",
+    "54": "and complete the Autumn Senior Triple Crown?",
+    "79": "Watch what she does here."
+  },
+  "521": {
+    "0": "The undisputed champion strides onto the track.",
+    "33": "With the Autumn Senior Triple Crown at stake,",
+    "58": "it's a run at Nakayama to close the year.",
+    "83": "Keep your eyes on this one."
+  },
+  "522": {
+    "0": "She's proven her class beyond any doubt.",
+    "27": "With the Autumn Senior Triple Crown at stake,",
+    "52": "the queen takes on the Grand Prix."
+  },
+  "523": {
+    "0": "There's no doubting this one's ability.",
+    "35": "Can the Autumn Senior Triple Crown be completed?",
+    "58": "Keep your eyes on this one."
+  },
+  "524": {
+    "0": "Here comes the spring Grand Prix winner.",
+    "37": "Can this one win here",
+    "50": "and sweep the two Grand Prix races?"
+  },
+  "525": {
+    "0": "Listen to that roar",
+    "15": "rolling around the stands.",
+    "42": "The Triple Crown winner is here at Nakayama!",
+    "77": "Will this Grand Prix",
+    "104": "be another easy win?"
+  },
+  "526": {
+    "0": "The best of this year's three-year-olds.",
+    "35": "Against the older runners,",
+    "50": "can this one do justice to the Triple Crown?",
+    "79": "A Grand Prix win is the target."
+  },
+  "527": {
+    "0": "Here comes the Triple Crown winner.",
+    "19": "That achievement",
+    "38": "has lost none of its shine.",
+    "59": "A win here would be a reminder of that class."
+  },
+  "528": {
+    "0": "Perhaps no runner has drawn more attention",
+    "27": "than this one this year.",
+    "48": "With four fillies' crowns to her name,",
+    "77": "she takes on top male runners.",
+    "98": "How far can she go?"
+  },
+  "529": {
+    "0": "Here comes the Fillies' Triple Crown winner.",
+    "33": "She's taking on older males.",
+    "60": "How will she fare against them?",
+    "85": "Can she make the Grand Prix dream come true?"
+  },
+  "530": {
+    "0": "Here comes this year's Fillies' Triple Crown winner.",
+    "35": "She's the best of her generation.",
+    "54": "Can she be the star of the Grand Prix?"
+  },
+  "531": {
+    "0": "The Fillies' Triple Crown winner",
+    "13": "takes on the Grand Prix.",
+    "34": "She'll go for the win",
+    "47": "to show why she's the queen."
+  },
+  "532": {
+    "0": "Here comes the European Triple Crown winner.",
+    "27": "Europe has already been conquered.",
+    "54": "This champion can't afford to lose here in Japan!"
+  },
+  "533": {
+    "0": "The European Triple Crown winner is back.",
+    "33": "This horse has conquered the world.",
+    "54": "Now there's a reputation to defend in Japan."
+  },
+  "534": {
+    "0": "The Triple Crown winner takes on the world.",
+    "23": "Here at Fuchu, the scene of that Derby win,",
+    "52": "Japan's best takes aim at the world's best."
+  },
+  "535": {
+    "0": "Fillies often have a difficult time",
+    "27": "against leading male runners.",
+    "46": "Three-year-olds can also struggle",
+    "67": "against older horses.",
+    "90": "She already has four fillies' crowns.",
+    "119": "Those numbers may not",
+    "138": "apply to a horse like her."
+  },
+  "536": {
+    "0": "The Fillies' Triple Crown winner takes on the world.",
+    "31": "This is world-class opposition.",
+    "50": "She carries two kilos less than the males.",
+    "81": "That may let her match them or go one better."
+  },
+  "537": {
+    "0": "A three-year-old filly takes on the world.",
+    "31": "An ordinary horse would struggle here.",
+    "58": "She's the Fillies' Triple Crown winner.",
+    "93": "She has every chance of matching them or better."
+  },
+  "538": {
+    "0": "For a moment, the Fuchu crowd falls silent.",
+    "35": "Here comes the European Triple Crown winner.",
+    "70": "With a claim to being the world's best,",
+    "95": "this one can't afford to lose here."
+  },
+  "539": {
+    "0": "Here's a horse Japan is proud of,",
+    "21": "back to face the world's best again.",
+    "48": "With the European Triple Crown to this one's name,",
+    "85": "the home crowd is hoping for a win in Japan too."
+  },
+  "540": {
+    "0": "The Japanese crowd roars a welcome.",
+    "31": "The European Triple Crown winner is home.",
+    "60": "This horse has conquered the world.",
+    "81": "There's a reputation to defend in Japan."
+  },
+  "541": {
+    "0": "Here comes Japan's Arc winner.",
+    "31": "Let's see that brilliant Longchamp run",
+    "58": "one more time!"
+  },
+  "542": {
+    "0": "Here's a runner to watch.",
+    "15": "Among the wins is the world-class Prix de l'Arc.",
+    "48": "Over the same classic distance,",
+    "81": "we can expect a big run."
+  },
+  "543": {
+    "0": "Here comes this year's Prix de l'Arc winner.",
+    "29": "The same 2,400 meters on turf,",
+    "68": "a chance to show Japan's fans",
+    "99": "that world-class finishing speed."
+  },
+  "544": {
+    "0": "Here's a horse that reached the top in America.",
+    "33": "Back at Fuchu,",
+    "54": "over the same 2,400 meters on turf,",
+    "79": "we hope to see that ability again."
+  },
+  "545": {
+    "0": "Here comes America's best turf horse this year.",
+    "37": "Over the Breeders' Cup Turf distance,",
+    "60": "can that world-class finishing speed",
+    "77": "impress the Japanese fans too?"
+  },
+  "546": {
+    "0": "Take a look at this.",
+    "19": "A winner of two legs of Europe's Triple Crown",
+    "38": "is here at Fuchu.",
+    "59": "After the long trip,",
+    "80": "can this one run to form?"
+  },
+  "547": {
+    "0": "This year's European double winner",
+    "25": "didn't come from Europe.",
+    "48": "This is a horse Japan can be proud of.",
+    "73": "Back home, this one is here to win."
+  },
+  "548": {
+    "0": "Here comes this year's Derby winner.",
+    "33": "Down the Fuchu straight where it all happened,",
+    "62": "can this one lead the field home again?"
+  },
+  "549": {
+    "0": "The Kikuka Sho crowned this three-year-old",
+    "25": "the best of the generation. Now it's the world.",
+    "60": "Let's see what this one can do."
+  },
+  "550": {
+    "0": "Here comes the Satsuki Sho winner.",
+    "25": "With the speed that won that race,",
+    "56": "this one takes on the world's best."
+  },
+  "551": {
+    "0": "An American Triple Crown winner from the home of dirt racing",
+    "33": "has come to Japan.",
+    "58": "With a claim to being the world's best on dirt,",
+    "89": "this one can't afford to lose here."
+  },
+  "552": {
+    "0": "Everyone here knows this year's",
+    "25": "American Triple Crown winner.",
+    "56": "Will the finishing speed that won the crown",
+    "77": "be on show for Japanese fans too?",
+    "110": "This one can't afford to lose here."
+  },
+  "553": {
+    "0": "Here's a horse Japan can be proud of,",
+    "19": "back to meet the world's best again.",
+    "48": "With the American Triple Crown on the record,",
+    "81": "the home fans are hoping for a win in Japan too."
+  },
+  "554": {
+    "0": "The American Triple Crown winner is home.",
+    "31": "This horse has represented Japan on the world stage.",
+    "66": "There's a reputation to defend at home."
+  },
+  "555": {
+    "0": "A winner of two legs of America's Triple Crown",
+    "33": "has come to Japan from the home of dirt racing.",
+    "58": "We'd all love a Japanese winner today.",
+    "91": "We'd also love to see",
+    "106": "this one's ability for ourselves."
+  },
+  "556": {
+    "0": "America's two-time Classic winner is home.",
+    "31": "A horse that reached the top in America",
+    "62": "has a reputation to defend here in Japan."
+  },
+  "557": {
+    "0": "With plenty of fans from home,",
+    "37": "the Kentucky Derby winner",
+    "62": "has come across the ocean.",
+    "87": "The Japanese runners face a real threat."
+  },
+  "558": {
+    "0": "Here's a horse Japan can be proud of.",
+    "21": "The Kentucky Derby winner is here.",
+    "54": "The speed that took on the world",
+    "75": "will be on show here at Nigawa."
+  },
+  "559": {
+    "0": "In the Breeders' Cup Classic,",
+    "17": "this horse beat America's best.",
+    "36": "The dirt hero is home.",
+    "67": "Can this one send the overseas runners packing again?"
+  },
+  "560": {
+    "0": "America's dirt champion is here at Nigawa.",
+    "37": "That Breeders' Cup Classic performance",
+    "66": "is still fresh in our minds.",
+    "85": "Now this one is ready for the Japan Cup Dirt."
+  },
+  "561": {
+    "0": "Everyone in these stands",
+    "17": "remembers the thrill",
+    "46": "of that Dubai World Cup win.",
+    "59": "Let's feel it again!"
+  },
+  "562": {
+    "0": "After winning the Takamatsunomiya Kinen,",
+    "23": "can this one win here too?",
+    "40": "A spring sprint Grade 1 double is at stake."
+  },
+  "563": {
+    "0": "Last year's champion sprinter",
+    "33": "can hardly afford to lose here."
+  },
+  "564": {
+    "0": "The Champions Mile winner returns home.",
+    "37": "This one won't want to lose on home turf.",
+    "66": "Can the Asia Mile Challenge",
+    "93": "be won today?"
+  },
+  "565": {
+    "0": "Japan's champion miler",
+    "37": "is back at Fuchu.",
+    "52": "Can this one win the Yasuda Kinen",
+    "69": "and complete a clean sweep",
+    "96": "of the Asia Mile Challenge?"
+  },
+  "566": {
+    "0": "And here is the winner",
+    "35": "of the Champions Mile.",
+    "44": "Can this one win",
+    "71": "the Asia Mile Challenge?"
+  },
+  "567": {
+    "0": "Asia's champion miler",
+    "35": "is here at Fuchu.",
+    "50": "Can this one win the Yasuda Kinen",
+    "67": "and complete a clean sweep",
+    "94": "of the Asia Mile Challenge?"
+  },
+  "568": {
+    "0": "Coming in off a Sprinters Stakes win,",
+    "37": "this one is after another sprint Grade 1.",
+    "68": "The sprint crown is there to defend!"
+  },
+  "569": {
+    "0": "There's a stir in the crowd.",
+    "45": "This year's Yasuda Kinen winner is here.",
+    "78": "There's a mile crown to defend at Yodo!"
+  },
+  "570": {
+    "0": "Here comes last year's champion sprinter.",
+    "31": "It's a bid for the title again.",
+    "62": "With that in mind,",
+    "75": "this is a race to win."
+  },
+  "571": {
+    "0": "Carrying that spring form into today,",
+    "21": "this one is after another sprint Grade 1.",
+    "46": "Can the sprint crown be defended?"
+  },
+  "572": {
+    "0": "With the spring Takamatsunomiya Kinen won,",
+    "21": "a win here would settle",
+    "48": "who the best active sprinter is.",
+    "85": "There's every chance of it today."
+  },
+  "573": {
+    "0": "Here comes last year's dirt champion.",
+    "37": "Win here and Dubai comes into view!"
+  },
+  "574": {
+    "0": "Here's Japan's representative this year!",
+    "31": "Last year's champion dirt horse",
+    "68": "takes on the world's best."
+  },
+  "575": {
+    "0": "The Breeders' Cup Juvenile winner",
+    "29": "strides onto the track.",
+    "44": "Can the two-year-old champion reach",
+    "77": "the top of American racing?"
+  },
+  "576": {
+    "0": "First comes a bid for the double.",
+    "17": "To stay in the hunt for the Triple Crown,",
+    "44": "this one has to win here."
+  },
+  "577": {
+    "0": "Just two weeks since the Kentucky Derby,",
+    "31": "and the distance is much the same.",
+    "64": "The Preakness Stakes",
+    "81": "often sees the same runners stay on top.",
+    "120": "That's why so many have won the first two legs.",
+    "151": "Can this one",
+    "170": "do it too?"
+  },
+  "578": {
+    "0": "Here comes the Triple Crown bid!",
+    "23": "All America, and the world,",
+    "44": "are watching this horse.",
+    "67": "Can this one pull it off?"
+  },
+  "579": {
+    "0": "In America,",
+    "13": "plenty of horses win the first two legs.",
+    "44": "The Triple Crown itself",
+    "65": "takes a very special horse.",
+    "88": "Racing in such quick succession",
+    "103": "takes more out of a horse than you might think.",
+    "138": "Can this one",
+    "157": "win all three?"
+  },
+  "580": {
+    "0": "After missing out in the Preakness,",
+    "35": "there's one way to put it behind.",
+    "56": "Win a second Classic.",
+    "79": "The Derby winner has pride at stake."
+  },
+  "581": {
+    "0": "The runner in the best form",
+    "25": "won the Preakness Stakes.",
+    "48": "Here comes that horse,",
+    "63": "going for a second Classic."
+  },
+  "582": {
+    "0": "All eyes are on this horse.",
+    "33": "The English and Irish Derbies",
+    "56": "have already been won.",
+    "83": "Now it's a test against older horses.",
+    "100": "Can a win here set up",
+    "113": "a bid for the European Triple Crown?"
+  },
+  "583": {
+    "0": "All eyes are on the Epsom Derby winner.",
+    "39": "The weight allowance helps the three-year-olds.",
+    "76": "Can a win here set up a Triple Crown bid?"
+  },
+  "584": {
+    "0": "The French Derby",
+    "25": "and the Irish Derby are already won.",
+    "52": "This could be the world's best three-year-old.",
+    "91": "Now the true test",
+    "112": "of that ability is here."
+  },
+  "585": {
+    "0": "Here comes the French Derby winner.",
+    "31": "Representing one of racing's great nations,",
+    "64": "what kind of performance can we expect?"
+  },
+  "586": {
+    "0": "In the best form right now",
+    "23": "there's a good case",
+    "30": "for this Irish Derby winner.",
+    "65": "A win here could make this one",
+    "76": "the best horse in Europe."
+  },
+  "587": {
+    "0": "The time has come.",
+    "13": "With two legs of the European Triple Crown won,",
+    "32": "this is the final test.",
+    "55": "Can this one cross first",
+    "80": "and earn a place in history?"
+  },
+  "588": {
+    "0": "The English and Irish Derbies",
+    "23": "were both won by this horse."
+  },
+  "589": {
+    "0": "The French and Irish Derbies",
+    "23": "were both won by this horse."
+  },
+  "590": {
+    "0": "The winner of the Derby itself",
+    "29": "has come onto the track.",
+    "44": "As Derby champion from racing's birthplace,",
+    "75": "there's a reputation to defend today."
+  },
+  "591": {
+    "0": "The French Derby winner has everyone's attention.",
+    "39": "Representing the host nation,",
+    "64": "this one can't afford",
+    "101": "to disappoint here."
+  },
+  "592": {
+    "0": "Here comes the Irish Derby winner.",
+    "37": "On the strength of a Derby won against top horses,",
+    "72": "this one has sights set on Europe",
+    "85": "and then on the world."
+  },
+  "593": {
+    "0": "Here comes the best horse in Europe.",
+    "27": "About two months since the King George VI and Queen Elizabeth Stakes.",
+    "60": "Against strong rivals, can this one",
+    "91": "win back the title of best in the world?"
+  },
+  "594": {
+    "0": "Here comes this year's Arc winner.",
+    "23": "Having reached the top in Europe,",
+    "50": "this one has sights set on America",
+    "79": "and then on the world."
+  },
+  "595": {
+    "0": "The crowd has pinned its hopes",
+    "29": "on this year's American Triple Crown winner.",
+    "52": "Here comes that champion.",
+    "67": "The world is watching this performance."
+  },
+  "596": {
+    "0": "Here comes an American double Classic winner.",
+    "25": "The Triple Crown got away.",
+    "46": "This one can turn that disappointment",
+    "67": "into a fresh prize here."
+  },
+  "597": {
+    "0": "The last few Grade 1 runs",
+    "21": "have brought second place in succession.",
+    "44": "It's about time for a title."
+  },
+  "598": {
+    "0": "This one won last time in record time.",
+    "27": "Can that form",
+    "38": "carry through to another win here?"
+  },
+  "599": {
+    "0": "Back again already!",
+    "21": "Has that tough race taken anything out?",
+    "44": "Keep an eye on this one."
+  },
+  "600": {
+    "0": "This one comes straight here without a prep.",
+    "27": "How will skipping that run work out?",
+    "60": "Will it pay off? Let's see."
+  },
+  "601": {
+    "0": "The public has made this one the favorite,",
+    "29": "still unbeaten going into the Satsuki Sho.",
+    "66": "Can this one take a Grade 1 right away?"
+  },
+  "602": {
+    "0": "The crowd overwhelmingly backs this horse.",
+    "31": "It's the strongest chance in the first Classic.",
+    "64": "Can this one deliver?"
+  },
+  "603": {
+    "0": "A favorite on the biggest stage.",
+    "35": "Can this one give the cheering fans",
+    "56": "a win in the first leg?"
+  },
+  "604": {
+    "0": "On ability, this horse can match",
+    "33": "the favorite stride for stride.",
+    "56": "This is today's other star."
+  },
+  "605": {
+    "0": "The stands are starting to buzz.",
+    "39": "The overwhelming favorite",
+    "64": "is making an entrance.",
+    "93": "How much ability will we see today?"
+  },
+  "606": {
+    "0": "This year's Japanese Derby looks wide open.",
+    "35": "Of all the leading three-year-olds,",
+    "62": "this is the one the crowd has backed."
+  },
+  "607": {
+    "0": "This autumn's most improved horse",
+    "23": "has been made the favorite.",
+    "46": "Can that progress bring a first big title?"
+  },
+  "608": {
+    "0": "Everyone knows how good this one is.",
+    "29": "The champion without a crown",
+    "42": "is favored on the big stage.",
+    "73": "Can this one finally win a Grade 1?"
+  },
+  "609": {
+    "0": "Here comes today's star.",
+    "27": "There's good reason for the favoritism.",
+    "56": "Can that turn of foot light up the Yodo straight?"
+  },
+  "610": {
+    "0": "Here's the second favorite.",
+    "23": "A Kikuka Sho win would put this one",
+    "62": "right in the autumn Grade 1 picture."
+  },
+  "611": {
+    "0": "Here comes the unbeaten queen.",
+    "35": "Can this filly keep her record spotless",
+    "50": "and take the Oka Sho",
+    "65": "with ease too?"
+  },
+  "612": {
+    "0": "A huge favorite in the betting.",
+    "25": "Here she comes.",
+    "42": "For the first fillies' Classic this year,",
+    "65": "she's plainly the one to beat."
+  },
+  "613": {
+    "0": "Cherry blossoms drift over Hanshin.",
+    "19": "Everything is ready for a coronation.",
+    "44": "Here comes the clear favorite."
+  },
+  "614": {
+    "0": "Second favorite is the filly from Kanto.",
+    "35": "She's aiming for the Oka Sho crown,",
+    "60": "then the next Grade 1",
+    "77": "at Fuchu."
+  },
+  "615": {
+    "0": "The overwhelming public choice.",
+    "31": "A senior horse with pride to defend!"
+  },
+  "616": {
+    "0": "Ahead of the seasoned older horses,",
+    "23": "a three-year-old is the clear favorite.",
+    "50": "Can this one live up to those hopes?"
+  },
+  "617": {
+    "0": "On form and in the betting,",
+    "23": "this is the one to beat."
+  },
+  "618": {
+    "0": "Don't forget her.",
+    "25": "Second favorite and chasing the crown."
+  },
+  "619": {
+    "0": "Kansai has pinned its hopes on this horse.",
+    "31": "The aim is the starring role today.",
+    "50": "This one has the ability to take it."
+  },
+  "620": {
+    "0": "The fans have made this one second favorite.",
+    "31": "This could be a breakthrough at a mile."
+  },
+  "621": {
+    "0": "This late-blooming filly",
+    "21": "bids for a major title while still unbeaten.",
+    "52": "Ahead of all the established stars,",
+    "83": "she's the clear favorite."
+  },
+  "622": {
+    "0": "The Shuka Sho is wide open.",
+    "15": "Of all the contenders, the crowd's choice",
+    "54": "was this filly."
+  },
+  "623": {
+    "0": "A chance at a first major title",
+    "31": "has finally come.",
+    "54": "Here comes the second favorite!"
+  },
+  "624": {
+    "0": "Here's today's second favorite.",
+    "23": "Over 2,000 meters on the turf at Yodo,",
+    "56": "she aims for the autumn crown."
+  },
+  "625": {
+    "0": "Here comes the unbeaten hero.",
+    "23": "With the winning streak still going,",
+    "46": "this one steps onto the turf at Yodo."
+  },
+  "626": {
+    "0": "The clear favorite in the historic Tenno Sho.",
+    "39": "The crowd's roar echoes around the stands.",
+    "70": "This is the horse closest to the title of best."
+  },
+  "627": {
+    "0": "Miho's leading contender",
+    "15": "has come over to Kansai.",
+    "40": "The long trip is no obstacle.",
+    "63": "The spring Tenno Sho is the target!"
+  },
+  "628": {
+    "0": "The champion without a crown is the favorite.",
+    "37": "To finally win a Grade 1,",
+    "60": "this one takes on a long 3,200 meters."
+  },
+  "629": {
+    "0": "A lot of fans",
+    "15": "are hoping to see this one take the crown.",
+    "42": "Will that first Grade 1 come today?",
+    "61": "Here's the second favorite."
+  },
+  "630": {
+    "0": "The overwhelming favorite.",
+    "31": "A run to match that support",
+    "52": "would prove who the best active horse is.",
+    "71": "This is a race to win."
+  },
+  "631": {
+    "0": "The champion without a crown is in the autumn Tenno Sho.",
+    "31": "Favored to land that long-awaited first Grade 1,",
+    "70": "this horse draws a louder roar from the crowd."
+  },
+  "632": {
+    "0": "Here comes the second favorite.",
+    "21": "The bid here is for a long-awaited first Grade 1."
+  },
+  "633": {
+    "0": "Second in the betting,",
+    "13": "and quietly eyeing the Tenno Sho title."
+  },
+  "634": {
+    "0": "The roar nearly shakes the stands.",
+    "25": "Among the stars elected by the fans,",
+    "62": "this is the overwhelming favorite.",
+    "79": "Can this one deliver for those fans?"
+  },
+  "635": {
+    "0": "This visitor from overseas",
+    "23": "is the Grand Prix favorite.",
+    "48": "Can this one show us world-class ability?"
+  },
+  "636": {
+    "0": "What will we see from this world-class horse?",
+    "39": "Here comes the second favorite."
+  },
+  "637": {
+    "0": "Listen to that great roar.",
+    "27": "The fans are watching this horse.",
+    "66": "Even in this field of stars,",
+    "87": "the support has been overwhelming.",
+    "112": "Can this one live up to it?"
+  },
+  "638": {
+    "0": "A strong field for the spring Grand Prix.",
+    "31": "Many fans are dreaming of this one's first Grade 1.",
+    "68": "With that long-awaited title in sight,",
+    "85": "this horse is ready to run."
+  },
+  "639": {
+    "0": "In a field of stars elected by the fans,",
+    "29": "this one was made second favorite.",
+    "52": "There's a dream to chase too,",
+    "79": "a first Grade 1 title."
+  },
+  "640": {
+    "0": "This visitor from overseas",
+    "23": "is the favorite for the race.",
+    "48": "Are we about to see",
+    "71": "what world-class ability looks like?"
+  },
+  "641": {
+    "0": "Ahead of all these leading international runners,",
+    "25": "the clear favorite",
+    "40": "is Japan's leading contender.",
+    "75": "Can this one live up to those hopes?"
+  },
+  "642": {
+    "0": "In this year's Japan Cup,",
+    "23": "the American visitor is the favorite.",
+    "56": "Can the Japanese runners",
+    "71": "rise to the challenge?"
+  },
+  "643": {
+    "0": "From all the way across Europe",
+    "21": "comes the strongest rival.",
+    "46": "How will the Japanese horses respond?"
+  },
+  "644": {
+    "0": "Japan's representative is the second favorite.",
+    "29": "On home ground,",
+    "44": "we're hoping for a big run."
+  },
+  "645": {
+    "0": "Second favorite and going for the win.",
+    "27": "Can this one show us",
+    "48": "the quality of European racing?"
+  },
+  "646": {
+    "0": "The strong American visitor is second favorite.",
+    "43": "Can this one show Japanese fans that ability?"
+  },
+  "647": {
+    "0": "This has been the target from the start.",
+    "23": "The preparation was all for today.",
+    "40": "The Japanese horses",
+    "65": "face a serious threat."
+  },
+  "648": {
+    "0": "A serious challenger from overseas",
+    "29": "lines up in this year's Yasuda Kinen.",
+    "58": "The betting tells the story.",
+    "79": "The crowd knows how good this horse is."
+  },
+  "649": {
+    "0": "This year's overwhelming favorite.",
+    "35": "Connections are supremely confident at a mile."
+  },
+  "650": {
+    "0": "This year's favorite",
+    "23": "is a proven horse chasing a first Grade 1.",
+    "60": "Over a mile on the Fuchu turf,",
+    "81": "this one will give everything."
+  },
+  "651": {
+    "0": "A strong contender has come from overseas.",
+    "27": "The Japanese runners have plenty to fear."
+  },
+  "652": {
+    "0": "Here comes the second favorite.",
+    "21": "A Grade 1 has eluded this horse so far.",
+    "56": "The ability is there.",
+    "75": "Today could be the day",
+    "84": "that dream comes true over a mile."
+  },
+  "653": {
+    "0": "The strong challenger from overseas",
+    "25": "is favored ahead of Japan's milers.",
+    "54": "A clear first choice in the betting."
+  },
+  "654": {
+    "0": "The crowd has given this one overwhelming support.",
+    "21": "Here comes the favorite.",
+    "42": "Will the performance match the betting?"
+  },
+  "655": {
+    "0": "Here comes the favorite.",
+    "27": "A first Grade 1 is at stake over this mile.",
+    "64": "With the fans behind this horse,",
+    "97": "it's time to chase that dream."
+  },
+  "656": {
+    "0": "Here comes the second favorite.",
+    "39": "That long-awaited first Grade 1",
+    "58": "could come over 1,600 meters on the Kyoto turf."
+  },
+  "657": {
+    "0": "All the way to Japan",
+    "17": "for about seventy seconds of glory.",
+    "44": "This one has come a long way.",
+    "67": "The biggest threat to the Japanese horses",
+    "92": "is the favorite today."
+  },
+  "658": {
+    "0": "Overwhelming favoritism",
+    "19": "tells you what this horse has achieved.",
+    "44": "Once again today,",
+    "55": "can the performance match that support?"
+  },
+  "659": {
+    "0": "With the crowd's backing,",
+    "21": "here comes one of the fastest active sprinters.",
+    "48": "Can that speed win the crown?"
+  },
+  "660": {
+    "0": "The contender from overseas",
+    "25": "is second favorite.",
+    "50": "This one has serious speed."
+  },
+  "661": {
+    "0": "This year's leading sprinter",
+    "35": "is here at Chukyo.",
+    "56": "The overwhelming favorite has plenty to live up to."
+  },
+  "662": {
+    "0": "The regional star is favored in a JRA Grade 1.",
+    "53": "The home fans have high hopes",
+    "78": "of a result they can be proud of."
+  },
+  "663": {
+    "0": "Here comes the favorite.",
+    "27": "This winter dirt race",
+    "60": "is just the place to show what this horse can do."
+  },
+  "664": {
+    "0": "For the title of Japan's best on dirt,",
+    "21": "a serious challenger comes from regional racing.",
+    "60": "This horse has the class",
+    "71": "to threaten the JRA runners."
+  },
+  "665": {
+    "0": "The crowd has given overwhelming support",
+    "27": "to this horse.",
+    "44": "What kind of performance",
+    "67": "will this one give us today?"
+  },
+  "666": {
+    "0": "Of all these young horses,",
+    "23": "the crowd has made this one the favorite.",
+    "56": "Can the first Grade 1 run be a winning one?"
+  },
+  "667": {
+    "0": "Here's another horse with a promising future.",
+    "37": "Will we get a glimpse",
+    "56": "of how much potential there is here?"
+  },
+  "668": {
+    "0": "There's already a queen's air",
+    "17": "about this young filly.",
+    "40": "She's the overwhelming favorite.",
+    "69": "Will she be the first star",
+    "102": "of this generation?"
+  },
+  "669": {
+    "0": "All eyes turn",
+    "19": "to the favorite.",
+    "42": "With fighting spirit behind that youthful look,",
+    "69": "this horse could win today",
+    "82": "and shine in next year's Grade 1s."
+  },
+  "670": {
+    "0": "On ability,",
+    "11": "this one can match the favorite.",
+    "42": "Keep an eye here as well."
+  },
+  "671": {
+    "0": "A field as strong",
+    "25": "as any top Grade 1 overseas.",
+    "46": "It's a distinction to be favorite among them.",
+    "81": "A win would add real prestige."
+  },
+  "672": {
+    "0": "One of Europe's finest",
+    "15": "is here in Japan, and on dirt.",
+    "48": "What kind of performance",
+    "73": "will this one give us?"
+  },
+  "673": {
+    "0": "This strong runner from the home of dirt racing",
+    "35": "is the favorite, as expected.",
+    "60": "This one can hardly afford to lose here."
+  },
+  "674": {
+    "0": "The best dirt horse to come out of regional racing",
+    "33": "is favored ahead of the world's best.",
+    "70": "We hope to see a run to match that support."
+  },
+  "675": {
+    "0": "This horse is second favorite.",
+    "31": "On the dirt back home in Japan,",
+    "54": "there's pride to defend against the visitors."
+  },
+  "676": {
+    "0": "Here comes the second favorite.",
+    "21": "Even in a dirt race,",
+    "44": "you can't dismiss a proven European horse."
+  },
+  "677": {
+    "0": "Dirt is this one's specialty!",
+    "19": "A proven American runner",
+    "44": "goes for the win as second favorite."
+  },
+  "678": {
+    "0": "With this race as the target,",
+    "23": "this one has come a long way from overseas.",
+    "46": "Second favorite today."
+  },
+  "679": {
+    "0": "The regional representative is second favorite.",
+    "27": "On a stage that suits this horse perfectly,",
+    "54": "let's hope for a big performance."
+  },
+  "680": {
+    "0": "Here comes the favorite.",
+    "27": "Everyone knows how good this one is.",
+    "52": "A win would",
+    "59": "reward all that support."
+  },
+  "681": {
+    "0": "Here comes today's second favorite.",
+    "25": "The crowd prefers another,",
+    "42": "and this horse still intends to win."
+  },
+  "682": {
+    "0": "A Grade 1 winner is out to add",
+    "23": "another Grade 1 to the record today."
+  },
+  "683": {
+    "0": "A convincing win last time.",
+    "11": "Now that form could bring a Grade 1."
+  },
+  "684": {
+    "0": "This one has come from regional racing.",
+    "33": "There's something about that build",
+    "50": "that you can't ignore."
+  },
+  "685": {
+    "0": "All the way from overseas,",
+    "21": "here's a runner to watch.",
+    "46": "What kind of run",
+    "53": "will this one show us today?"
+  },
+  "686": {
+    "0": "A threat to the horses at the top of the betting.",
+    "23": "There's an ominous air about this one.",
+    "58": "It would be a mistake to overlook this horse."
+  },
+  "687": {
+    "0": "One of the best from this part of the world",
+    "21": "comes out before the Japanese fans.",
+    "48": "Keep an eye on this one too."
+  },
+  "688": {
+    "0": "One of the best from regional racing",
+    "21": "comes out before the crowd.",
+    "44": "Keep an eye on this one too."
+  },
+  "689": {
+    "0": "A bold challenger from regional racing.",
+    "31": "A great hope for the regional fans."
+  },
+  "690": {
+    "0": "The stable got the inside draw it wanted.",
+    "25": "Can this one get well clear in front today?"
+  },
+  "691": {
+    "0": "From gate one, on the rail,",
+    "25": "this horse will look for a clean run to a good spot."
+  },
+  "692": {
+    "0": "What will the inside draw mean here?",
+    "37": "Can this one get",
+    "56": "the run the stable was hoping for?"
+  },
+  "693": {
+    "0": "Little attention on a big stage,",
+    "35": "though the jockey could make something happen."
+  },
+  "694": {
+    "0": "The betting hasn't been kind.",
+    "25": "The ability has always been there.",
+    "48": "This one is a genuine threat."
+  },
+  "695": {
+    "0": "Some support in the betting,",
+    "21": "and too much ability to overlook."
+  },
+  "696": {
+    "0": "The biggest dark horse in the race",
+    "25": "may be this one.",
+    "46": "An attractive pick for long-shot players."
+  },
+  "697": {
+    "0": "An outsider with untapped potential.",
+    "35": "This one might be worth a chance."
+  },
+  "698": {
+    "0": "There's something of the great bay horses",
+    "27": "in this one.",
+    "54": "We're hoping for a good run."
+  },
+  "699": {
+    "0": "With that jet-black coat and calm bearing,",
+    "29": "this one looks ready to make something happen."
+  },
+  "700": {
+    "0": "That chestnut coat",
+    "13": "looks even finer on the big stage."
+  },
+  "701": {
+    "0": "A white horse in a Grade 1!",
+    "33": "That pure white coat really stands out."
+  },
+  "702": {
+    "0": "What a beautiful flaxen chestnut.",
+    "23": "That coat shines amid the heat of a Grade 1."
+  },
+  "703": {
+    "0": "Racing has seen some legendary grays.",
+    "17": "It's enough to raise hopes here."
+  },
+  "704": {
+    "0": "At seven, this one is showing no sign of decline.",
+    "31": "Coming off a win last time,",
+    "48": "another Grade 1 is the target."
+  },
+  "705": {
+    "0": "Last time out",
+    "9": "this horse just missed the win.",
+    "34": "Here's the chance to make amends on the big stage."
+  },
+  "706": {
+    "0": "Beaten last time out,",
+    "23": "and still too good to write off.",
+    "54": "At seven, this horse is going as well as ever."
+  },
+  "707": {
+    "0": "Will this horse set the pace out in front?",
+    "37": "How freely this one leads",
+    "58": "may decide the race."
+  },
+  "708": {
+    "0": "With a good position and an even rhythm,",
+    "31": "this one has a real chance."
+  },
+  "709": {
+    "0": "This horse's turn of foot",
+    "25": "is as good as any.",
+    "58": "Will that finishing speed come out in the straight?"
+  },
+  "710": {
+    "0": "Will we see a big charge from the back?",
+    "35": "Watch what the jockey does with the reins."
+  },
+  "711": {
+    "0": "The crowd hasn't fancied this one.",
+    "25": "On ability, there's nothing between them."
+  },
+  "712": {
+    "0": "Some support in the betting,",
+    "21": "and the people around this horse",
+    "34": "sound genuinely confident.",
+    "65": "We could see a big run."
+  },
+  "713": {
+    "0": "Not drawing much attention,",
+    "19": "and a genuine threat if things fall right."
+  },
+  "714": {
+    "0": "An outsider looking for a way through",
+    "35": "to beat the fancied horses to the places."
+  },
+  "715": {
+    "0": "Here comes another capable bay.",
+    "29": "We're hoping for a good run."
+  },
+  "716": {
+    "0": "That jet-black body",
+    "19": "is full of power."
+  },
+  "717": {
+    "0": "That beautiful chestnut coat",
+    "21": "belongs on a stage like this."
+  },
+  "718": {
+    "0": "That beautiful flaxen chestnut",
+    "25": "belongs on a stage like this."
+  },
+  "719": {
+    "0": "A white horse comes out in a Grade 1.",
+    "25": "That pure white coat really stands out."
+  },
+  "720": {
+    "0": "That gray coat really catches the eye.",
+    "35": "There's plenty of ability to go with it."
+  },
+  "721": {
+    "0": "This seven-year-old was strong last time.",
+    "25": "Here's a chance for an even bigger performance."
+  },
+  "722": {
+    "0": "Coming off a win last time,",
+    "23": "this one aims for a major title."
+  },
+  "723": {
+    "0": "There's plenty of experience",
+    "17": "to draw on for a good run here."
+  },
+  "724": {
+    "0": "A slow pace would suit this front-runner,",
+    "31": "with a chance to hold on to the finish."
+  },
+  "725": {
+    "0": "In a good spot, then clear in the straight.",
+    "23": "Can that winning formula work again today?"
+  },
+  "726": {
+    "0": "If it comes down to finishing speed,",
+    "39": "this one could make it count!"
+  },
+  "727": {
+    "0": "Can we expect a big charge down the straight?",
+    "33": "Watch what the jockey does with the reins."
+  },
+  "728": {
+    "0": "Some support in the betting,",
+    "31": "and this one won't settle for a supporting role."
+  },
+  "729": {
+    "0": "Unfancied in the betting,",
+    "25": "though this one is here to steal the show."
+  },
+  "730": {
+    "0": "The betting hasn't been kind.",
+    "19": "Here's a chance to turn that into motivation."
+  },
+  "731": {
+    "0": "A complete outsider on the board,",
+    "37": "and out to finish as high as possible."
+  },
+  "732": {
+    "0": "A fine thoroughbred with a handsome bay coat.",
+    "37": "It looks even better on a Grade 1 stage."
+  },
+  "733": {
+    "0": "That jet-black coat looks finer than ever.",
+    "29": "Like a black bullet,",
+    "46": "this one will go after the leaders."
+  },
+  "734": {
+    "0": "What a beautiful chestnut.",
+    "19": "That coat shines amid the heat of a Grade 1."
+  },
+  "735": {
+    "0": "A white horse makes a striking Grade 1 entrance.",
+    "31": "Will we see a white flash down the straight?"
+  },
+  "736": {
+    "0": "The great grays live on in racing lore.",
+    "31": "Can this one carry on their legend?"
+  },
+  "737": {
+    "0": "This one may be in the best form of all.",
+    "27": "A fine win last time, even at seven.",
+    "58": "There might be more improvement to come."
+  },
+  "738": {
+    "0": "A fine win last time.",
+    "23": "Can this one carry that form into today?"
+  },
+  "739": {
+    "0": "That good run last time",
+    "15": "is still fresh in our minds.",
+    "34": "There's every reason to hope for another."
+  },
+  "740": {
+    "0": "Last time out,",
+    "9": "this horse just missed the win.",
+    "30": "Now it's the big race. This one has to deliver."
+  },
+  "741": {
+    "0": "With a lesson learned from that last defeat,",
+    "21": "we're hoping for a better run here."
+  },
+  "742": {
+    "0": "The wide draw is tough for a front-runner.",
+    "33": "Watch how this one goes for the lead."
+  },
+  "743": {
+    "0": "This wide draw makes it harder to sit near the pace.",
+    "35": "Position in running will be crucial."
+  },
+  "744": {
+    "0": "Unfancied in the betting,",
+    "25": "and a threat even to the favorites.",
+    "52": "This horse has too much ability to overlook."
+  },
+  "745": {
+    "0": "An outsider strides onto the track with confidence.",
+    "37": "This one will give it everything."
+  },
+  "746": {
+    "0": "Last time out,",
+    "7": "a fine run gave no hint of this horse's age.",
+    "44": "Let's see that youthful stride again!"
+  },
+  "747": {
+    "0": "A comfortable winner last time.",
+    "27": "How far can this one go on this stage?"
+  },
+  "748": {
+    "0": "Last time out,",
+    "9": "this horse ran with the energy of a youngster.",
+    "38": "There's every reason to hope for a big run here."
+  },
+  "749": {
+    "0": "After a narrow defeat last time,",
+    "11": "this one has a score to settle.",
+    "28": "Here's a chance to shake up the big race."
+  },
+  "750": {
+    "0": "The result last time",
+    "13": "could hardly have been satisfying.",
+    "42": "Can this one bounce back on the big stage?"
+  },
+  "751": {
+    "0": "Even at this age,",
+    "35": "the youthful form keeps coming.",
+    "58": "This seven-year-old is one to watch."
+  },
+  "752": {
+    "0": "Beaten last time,",
+    "23": "and still too good to write off."
+  },
+  "753": {
+    "0": "This is the first run in a while.",
+    "31": "What kind of form",
+    "38": "will we see today?"
+  },
+  "754": {
+    "0": "Here come the runners onto the track."
+  },
+  "755": {
+    "0": "It's time for the runners to come onto the track."
+  },
+  "756": {
+    "0": "The race is about to begin."
+  },
+  "757": {
+    "0": "It's time for the fanfare."
+  },
+  "758": {
+    "0": "They're about to start."
+  },
+  "759": {
+    "0": "After last week's Oka Sho,",
+    "19": "it's the colts' first Classic, the Satsuki Sho.",
+    "56": "They say the fastest horse",
+    "77": "wins this race.",
+    "98": "Who will come out on top",
+    "127": "over 2,000 meters at Nakayama?"
+  },
+  "760": {
+    "0": "Owners, trainers, jockeys.",
+    "19": "Everyone in racing",
+    "40": "dreams of winning this race once.",
+    "73": "It takes ability and a great deal of luck",
+    "104": "to claim this crown.",
+    "129": "The pinnacle of Japanese racing,",
+    "146": "the Tokyo Yushun, the Japanese Derby,",
+    "169": "is about to begin."
+  },
+  "761": {
+    "0": "The Kikuka Sho brings the Classics to a close.",
+    "34": "It's 3,000 meters on the turf at Yodo.",
+    "57": "Of the Triple Crown races, they say",
+    "92": "this one goes to the strongest horse.",
+    "107": "Who will win it",
+    "124": "and take the title",
+    "151": "of best in the generation?"
+  },
+  "762": {
+    "0": "The first Classic for three-year-old fillies.",
+    "27": "The Oka Sho heralds spring at Hanshin.",
+    "66": "The youthful fillies",
+    "97": "are chasing the crown,",
+    "112": "up that Hanshin hill again this year."
+  },
+  "763": {
+    "0": "Over a punishing 2,400 meters on the Fuchu turf,",
+    "37": "these fillies take on the challenge.",
+    "56": "What drama",
+    "73": "will this year's race bring?",
+    "110": "For the title of Japan's best three-year-old filly,",
+    "135": "the Yushun Himba, the Japanese Oaks, is about to begin."
+  },
+  "764": {
+    "0": "Here at Kyoto,",
+    "11": "it's the final big race for three-year-old fillies.",
+    "40": "The summer has brought out more",
+    "73": "in these talented fillies.",
+    "94": "The Grade 1 Shuka Sho is about to begin."
+  },
+  "765": {
+    "0": "At Tokyo Racecourse,",
+    "13": "the three-year-olds race for the mile crown.",
+    "38": "Down this long straight,",
+    "53": "they'll find out just how fast they can go.",
+    "90": "The Grade 1",
+    "101": "NHK Mile Cup is about to start."
+  },
+  "766": {
+    "0": "They've come for the title of best active horse.",
+    "25": "Strong runners from east and west are at Kyoto.",
+    "56": "Will a seasoned contender take the crown",
+    "93": "or a rising star?",
+    "110": "The pinnacle for older horses,",
+    "129": "the Tenno Sho (Spring) is about to start."
+  },
+  "767": {
+    "0": "From milers to stayers,",
+    "21": "the leading horses are here.",
+    "42": "Fuchu's turf 2,000 takes speed and stamina.",
+    "81": "You need both to win.",
+    "108": "The Tenno Sho (Autumn) is about to start."
+  },
+  "768": {
+    "0": "The stars of the first half of the season",
+    "39": "have come together here at Hanshin.",
+    "68": "Your dream, and mine, is running here.",
+    "101": "The spring Grand Prix",
+    "116": "Takarazuka Kinen is about to begin."
+  },
+  "769": {
+    "0": "This year's Grade 1 racing",
+    "21": "comes to a close with this race.",
+    "50": "All year long",
+    "59": "these stars have lit up the turf.",
+    "94": "Now they're gathered at wintry Nakayama.",
+    "119": "The culmination of the Japanese season,",
+    "142": "the dream Grand Prix, the Arima Kinen, is about to begin."
+  },
+  "770": {
+    "0": "Over 2,400 meters on the Tokyo turf,",
+    "33": "the world's best meet again this year.",
+    "60": "Against the top runners from overseas,",
+    "87": "here's a chance",
+    "102": "for the Japanese horses to show their strength.",
+    "133": "The international Grade 1",
+    "156": "Japan Cup is about to start."
+  },
+  "771": {
+    "0": "Over 1,800 meters on the Hanshin dirt,",
+    "31": "strong runners from around the world have come.",
+    "60": "Japan's best dirt horses",
+    "93": "have a chance here",
+    "112": "to show what they can do.",
+    "137": "The international",
+    "154": "Japan Cup Dirt is about to start."
+  },
+  "772": {
+    "0": "There's still a chill at Tokyo Racecourse.",
+    "25": "The top horses have gathered again",
+    "50": "to race for the title of Japan's best on dirt.",
+    "77": "They'll go to post shortly.",
+    "94": "The Grade 1 February Stakes",
+    "115": "is about to begin."
+  },
+  "773": {
+    "0": "After last week's fillies' Grade 1,",
+    "23": "this week it's the Asahi Hai Futurity Stakes.",
+    "46": "Speed, talent,",
+    "61": "and maturity all matter here.",
+    "94": "Who will win this race",
+    "125": "and become the horse to watch next spring?"
+  },
+  "774": {
+    "0": "At Hanshin Racecourse,",
+    "11": "the start is drawing near.",
+    "40": "The Hanshin Juvenile Fillies crowns the best at two.",
+    "77": "It's the same turf mile as the Oka Sho.",
+    "108": "The result could tell us plenty",
+    "139": "about next year's Classics."
+  },
+  "775": {
+    "0": "Over 1,600 meters on the Tokyo turf,",
+    "27": "these fillies and mares have pride at stake.",
+    "62": "Who will be crowned",
+    "91": "the champion of the spring?",
+    "108": "The Grade 1 Victoria Mile",
+    "132": "is about to start."
+  },
+  "776": {
+    "0": "At Kyoto Racecourse,",
+    "15": "the Grade 1 Queen Elizabeth II Cup is about to start.",
+    "48": "Can the three-year-olds carry their Shuka Sho form",
+    "85": "past the older mares?",
+    "112": "Or will those older mares",
+    "133": "show the younger ones the difference in class?"
+  },
+  "777": {
+    "0": "The Grade 1 Takamatsunomiya Kinen is upon us.",
+    "33": "Here at Chukyo Racecourse,",
+    "54": "it's a lightning six furlongs on turf.",
+    "91": "Who will emerge",
+    "128": "as this year's leading sprinter?"
+  },
+  "778": {
+    "0": "The sprinters are racing for the title of fastest.",
+    "37": "They've gathered here at Nakayama.",
+    "66": "Blink and you'll miss it,",
+    "87": "a lightning six furlongs on turf.",
+    "106": "The Grade 1 Sprinters Stakes is about to start."
+  },
+  "779": {
+    "0": "Here at Tokyo Racecourse",
+    "13": "it's time for today's feature race.",
+    "50": "Down the long Fuchu straight,",
+    "77": "we could see another fierce finish.",
+    "108": "For the spring mile crown,",
+    "133": "the Grade 1 Yasuda Kinen is about to begin."
+  },
+  "780": {
+    "0": "Over 1,600 meters on the Kyoto turf,",
+    "27": "from sprinters to middle-distance stars,",
+    "58": "seasoned horses with speed are here.",
+    "91": "For Japan's autumn mile crown,",
+    "120": "the Mile Championship is about to begin."
+  },
+  "781": {
+    "0": "At Meydan, with the desert all around,",
+    "33": "another fierce race is about to begin.",
+    "66": "Dirt champions from across the world",
+    "87": "race with national pride on the line.",
+    "110": "For the title of the world's best on dirt,",
+    "133": "the Dubai World Cup.",
+    "150": "Who will come out on top?",
+    "173": "The start is just moments away."
+  },
+  "782": {
+    "0": "On one of the world's greatest stages,",
+    "19": "the finest horses from their countries have gathered.",
+    "54": "Another exceptional field this year.",
+    "81": "Let's enjoy two and a half minutes at the very top.",
+    "110": "Over 2,400 meters at Longchamp, the Arc",
+    "147": "is about to begin."
+  },
+  "783": {
+    "0": "The climax of Europe's summer season.",
+    "27": "It's the King George VI and Queen Elizabeth Stakes.",
+    "54": "Fine horses from around the world have gathered.",
+    "79": "The start is just moments away."
+  },
+  "784": {
+    "0": "Across the Epsom Downs,",
+    "15": "another crop of fine young horses will race.",
+    "48": "One of the most revered races in the world,",
+    "85": "the dream of everyone in racing.",
+    "110": "Steeped in history, the Derby",
+    "135": "is about to start."
+  },
+  "785": {
+    "0": "In America, the home of dirt racing,",
+    "33": "it's the pinnacle of racing on turf.",
+    "50": "From all around the world,",
+    "85": "the stars of the turf have gathered.",
+    "108": "Who will fortune favor?",
+    "147": "The Breeders' Cup Turf is about to start."
+  },
+  "786": {
+    "0": "American racing's great festival,",
+    "19": "the Breeders' Cup,",
+    "40": "has reached its main event.",
+    "73": "The world's finest dirt runners",
+    "102": "race for the title of the best.",
+    "127": "The climax of the year,",
+    "154": "the Breeders' Cup Classic, is about to start."
+  },
+  "787": {
+    "0": "The first leg of America's Triple Crown, the Kentucky Derby.",
+    "41": "Another exceptional field is here.",
+    "74": "It's the Run for the Roses.",
+    "101": "For American racing's greatest honor,",
+    "132": "the start is just moments away."
+  },
+  "788": {
+    "0": "The second leg of America's Triple Crown.",
+    "21": "The Preakness Stakes over 1,900 meters.",
+    "48": "Just two weeks since the Kentucky Derby.",
+    "79": "A demanding schedule like that",
+    "110": "takes strength and resolve.",
+    "143": "Let's hope for a performance to remember.",
+    "180": "The start is just moments away."
+  },
+  "789": {
+    "0": "We've reached the last leg of America's Triple Crown.",
+    "35": "The Belmont Stakes.",
+    "48": "Tired legs and a longer distance",
+    "77": "stand in these young horses' way.",
+    "108": "For the honor of wearing",
+    "133": "the white carnations,",
+    "152": "the race is about to begin."
+  },
+  "790": {
+    "0": "For the title of queen of the turf,",
+    "15": "the Breeders' Cup Filly & Mare Turf.",
+    "44": "Grace, beauty, and speed above all.",
+    "79": "Who will win it",
+    "114": "and take the crown as the best of her division?",
+    "131": "The start is just moments away."
+  },
+  "791": {
+    "0": "These two-year-old fillies are still young,",
+    "35": "and they'll give it everything.",
+    "52": "Over 1,700 meters on dirt,",
+    "69": "it's the Breeders' Cup Juvenile Fillies.",
+    "98": "With next year's Kentucky Oaks in sight,",
+    "135": "this is a race they can hardly afford to lose."
+  },
+  "792": {
+    "0": "A two-year-old champion will be crowned here,",
+    "29": "on the road to the Classics.",
+    "50": "From America and far beyond,",
+    "73": "young horses from around the world seek this prize.",
+    "110": "The Breeders' Cup Juvenile",
+    "129": "is about to begin."
+  },
+  "793": {
+    "0": "On Breeders' Cup Day,",
+    "27": "we've reached the second half.",
+    "48": "To cap America's sprint season,",
+    "81": "the speed horses of the world are here.",
+    "116": "For the title of fastest, the Breeders' Cup Sprint",
+    "149": "is about to begin."
+  },
+  "794": {
+    "0": "The action is heating up",
+    "25": "on Breeders' Cup Day.",
+    "50": "Next, the Breeders' Cup Mile, for the turf mile crown.",
+    "89": "The world's best milers",
+    "116": "will race for the title.",
+    "137": "They're about to start."
+  },
+  "795": {
+    "0": "Another jewel in American racing's great festival.",
+    "31": "For the title of the best of their division,",
+    "46": "the Breeders' Cup Ladies' Classic.",
+    "71": "On the biggest stage,",
+    "86": "these fillies and mares race with pride on the line.",
+    "113": "A splendid contest is about to begin."
+  },
+  "796": {
+    "0": "Over a mile",
+    "15": "they'll match speed and power.",
+    "46": "Who will be crowned America's",
+    "81": "best dirt miler?",
+    "106": "The Breeders' Cup Dirt Mile",
+    "123": "is about to start."
+  },
+  "797": {
+    "0": "From all around the world,",
+    "13": "these swift fillies and mares have gathered.",
+    "48": "Who will be crowned",
+    "83": "the fastest female sprinter in America?",
+    "108": "The Breeders' Cup Filly & Mare Sprint",
+    "137": "is about to start."
+  },
+  "798": {
+    "0": "For the two-year-old turf title,",
+    "19": "young horses have come from around the world.",
+    "52": "Who's about to become",
+    "79": "the next turf star?",
+    "104": "The Breeders' Cup Juvenile Turf",
+    "129": "is about to start."
+  },
+  "799": {
+    "0": "These fillies are new to racing.",
+    "27": "They come for the two-year-old turf crown.",
+    "53": "With next year in view,",
+    "66": "this is a chance to get things moving.",
+    "94": "The Breeders' Cup Juvenile Fillies Turf",
+    "129": "is about to begin."
+  },
+  "800": {
+    "0": "These speed horses",
+    "17": "are looking to go one step higher.",
+    "42": "Who will be crowned",
+    "73": "the top sprinter on turf?",
+    "98": "The Breeders' Cup Turf Sprint",
+    "119": "is about to start."
+  },
+  "801": {
+    "0": "We're at Asahikawa Racecourse",
+    "21": "for an inter-association graded race.",
+    "48": "The race is about to start."
+  },
+  "802": {
+    "0": "We're at Urawa Racecourse",
+    "21": "for an inter-association graded race.",
+    "48": "The race is about to start."
+  },
+  "803": {
+    "0": "We're at Oi Racecourse",
+    "21": "for an inter-association graded race.",
+    "48": "The race is about to start."
+  },
+  "804": {
+    "0": "We're at Kanazawa Racecourse",
+    "21": "for an inter-association graded race.",
+    "48": "The race is about to start."
+  },
+  "805": {
+    "0": "We're at Kawasaki Racecourse",
+    "21": "for an inter-association graded race.",
+    "48": "The race is about to start."
+  },
+  "806": {
+    "0": "We're at Kochi Racecourse",
+    "21": "for an inter-association graded race.",
+    "48": "The race is about to start."
+  },
+  "807": {
+    "0": "We're at Saga Racecourse",
+    "21": "for an inter-association graded race.",
+    "48": "The race is about to start."
+  },
+  "808": {
+    "0": "We're at Nagoya Racecourse",
+    "23": "for an inter-association graded race.",
+    "50": "The race is about to start."
+  },
+  "809": {
+    "0": "We're at Funabashi Racecourse",
+    "21": "for an inter-association graded race.",
+    "48": "The race is about to start."
+  },
+  "810": {
+    "0": "We're at Morioka Racecourse",
+    "21": "for an inter-association graded race.",
+    "48": "The race is about to start."
+  },
+  "811": {
+    "0": "We're at Mombetsu Racecourse",
+    "21": "for an inter-association graded race.",
+    "48": "The race is about to start."
+  },
+  "812": {
+    "0": "We're at Sonoda Racecourse",
+    "21": "for an inter-association graded race.",
+    "48": "The race is about to start."
+  },
+  "813": {
+    "0": "We're at Aqueduct in the United States",
+    "37": "for an international graded race.",
+    "64": "The race is about to start."
+  },
+  "814": {
+    "0": "We're at Arlington Park in the United States",
+    "39": "for an international graded race.",
+    "66": "The race is about to start."
+  },
+  "815": {
+    "0": "We're at Woodbine in Canada",
+    "37": "for an international graded race.",
+    "64": "The race is about to start."
+  },
+  "816": {
+    "0": "We're in the United States,",
+    "17": "at Oaklawn Park,",
+    "46": "for an international graded race.",
+    "73": "The race is about to start."
+  },
+  "817": {
+    "0": "We're in the United States,",
+    "17": "at Gulfstream Park,",
+    "50": "for an international graded race.",
+    "77": "The race is about to start."
+  },
+  "818": {
+    "0": "We're at Keeneland in the United States",
+    "39": "for an international graded race.",
+    "66": "The race is about to start."
+  },
+  "819": {
+    "0": "We're at Saratoga in the United States",
+    "35": "for an international graded race.",
+    "62": "The race is about to start."
+  },
+  "820": {
+    "0": "We're at Santa Anita in the United States",
+    "39": "for an international graded race.",
+    "66": "The race is about to start."
+  },
+  "821": {
+    "0": "We're in the United States,",
+    "17": "at Turfway Park,",
+    "46": "for an international graded race.",
+    "73": "The race is about to start."
+  },
+  "822": {
+    "0": "We're in the United States,",
+    "17": "at Churchill Downs,",
+    "46": "for an international graded race.",
+    "73": "The race is about to start."
+  },
+  "823": {
+    "0": "We're at Del Mar in the United States",
+    "35": "for an international graded race.",
+    "62": "The race is about to start."
+  },
+  "824": {
+    "0": "We're in the United States,",
+    "17": "at Hollywood Park,",
+    "44": "for an international graded race.",
+    "71": "The race is about to start."
+  },
+  "825": {
+    "0": "We're at Pimlico in the United States",
+    "35": "for an international graded race.",
+    "62": "The race is about to start."
+  },
+  "826": {
+    "0": "We're in the United States,",
+    "17": "at Belmont Park,",
+    "44": "for an international graded race.",
+    "71": "The race is about to start."
+  },
+  "827": {
+    "0": "We're in the United States,",
+    "17": "at Monmouth Park,",
+    "42": "for an international graded race.",
+    "69": "The race is about to start."
+  },
+  "828": {
+    "0": "We're in the United States,",
+    "17": "at Louisiana Downs,",
+    "46": "for an international graded race.",
+    "73": "The race is about to start."
+  },
+  "829": {
+    "0": "We're in the United States,",
+    "17": "at Laurel Park,",
+    "42": "for an international graded race.",
+    "69": "The race is about to start."
+  },
+  "830": {
+    "0": "We're in the United States,",
+    "17": "at Fair Grounds,",
+    "44": "for an international graded race.",
+    "71": "The race is about to start."
+  },
+  "831": {
+    "0": "We're at Sha Tin in Hong Kong",
+    "33": "for an international graded race.",
+    "60": "The race is about to start."
+  },
+  "832": {
+    "0": "We're at the Curragh in Ireland",
+    "35": "for an international graded race.",
+    "62": "The race is about to start."
+  },
+  "833": {
+    "0": "We're in Ireland,",
+    "21": "at Leopardstown,",
+    "46": "for an international graded race.",
+    "73": "The race is about to start."
+  },
+  "834": {
+    "0": "We're at Ascot in England",
+    "37": "for an international graded race.",
+    "64": "The race is about to start."
+  },
+  "835": {
+    "0": "We're in England,",
+    "17": "at Epsom Downs,",
+    "44": "for an international graded race.",
+    "71": "The race is about to start."
+  },
+  "836": {
+    "0": "We're at Goodwood in England",
+    "39": "for an international graded race.",
+    "66": "The race is about to start."
+  },
+  "837": {
+    "0": "We're in England,",
+    "17": "at Sandown Park,",
+    "44": "for an international graded race.",
+    "71": "The race is about to start."
+  },
+  "838": {
+    "0": "We're at Doncaster in England",
+    "39": "for an international graded race.",
+    "66": "The race is about to start."
+  },
+  "839": {
+    "0": "We're at Newbury in England",
+    "37": "for an international graded race.",
+    "64": "The race is about to start."
+  },
+  "840": {
+    "0": "We're in England,",
+    "17": "at Newmarket,",
+    "44": "for an international graded race.",
+    "71": "The race is about to start."
+  },
+  "841": {
+    "0": "We're in England,",
+    "17": "at Haydock Park,",
+    "44": "for an international graded race.",
+    "71": "The race is about to start."
+  },
+  "842": {
+    "0": "We're at York in England",
+    "33": "for an international graded race.",
+    "60": "The race is about to start."
+  },
+  "843": {
+    "0": "We're at Saint-Cloud in France",
+    "37": "for an international graded race.",
+    "64": "The race is about to start."
+  },
+  "844": {
+    "0": "We're at Chantilly in France",
+    "39": "for an international graded race.",
+    "66": "The race is about to start."
+  },
+  "845": {
+    "0": "We're at Deauville in France",
+    "37": "for an international graded race.",
+    "64": "The race is about to start."
+  },
+  "846": {
+    "0": "We're in France,",
+    "17": "at Maisons-Laffitte,",
+    "44": "for an international graded race.",
+    "71": "The race is about to start."
+  },
+  "847": {
+    "0": "We're at Longchamp in France",
+    "37": "for an international graded race.",
+    "64": "The race is about to start."
+  },
+  "848": {
+    "0": "We're in Germany,",
+    "15": "at Baden-Baden,",
+    "42": "for an international graded race.",
+    "69": "The race is about to start."
+  },
+  "849": {
+    "0": "We're at Muelheim in Germany",
+    "39": "for an international graded race.",
+    "66": "The race is about to start."
+  },
+  "850": {
+    "0": "We're at Hamburg in Germany",
+    "35": "for an international graded race.",
+    "62": "The race is about to start."
+  },
+  "851": {
+    "0": "We're at Kranji in Singapore",
+    "39": "for an international graded race.",
+    "66": "The race is about to start."
+  },
+  "852": {
+    "0": "We're in Australia,",
+    "23": "at Moonee Valley,",
+    "48": "for an international graded race.",
+    "75": "The race is about to start."
+  },
+  "853": {
+    "0": "We're in Australia,",
+    "23": "at Flemington,",
+    "46": "for an international graded race.",
+    "73": "The race is about to start."
+  },
+  "854": {
+    "0": "We're at Meydan in Dubai",
+    "33": "for an international graded race.",
+    "60": "The race is about to start."
+  },
+  "855": {
+    "0": "We're bringing you an inter-association graded race.",
+    "27": "The race is about to start."
+  },
+  "856": {
+    "0": "We're at Sapporo Racecourse",
+    "21": "for an inter-association graded race.",
+    "48": "The race is about to start."
+  },
+  "857": {
+    "0": "We're at Mizusawa Racecourse",
+    "21": "for an inter-association graded race.",
+    "48": "The race is about to start."
+  },
+  "858": {
+    "0": "The horses you entered",
+    "21": "will race at the course you selected.",
+    "58": "The race is about to start."
+  },
+  "859": {
+    "0": "It looks as though we'll need a photo."
+  },
+  "860": {
+    "3": "Wins the European Triple Crown!",
+    "28": "A new page",
+    "41": "in the history of horse racing!"
+  },
+  "861": {
+    "3": "Has won two legs of the European Triple Crown!",
+    "24": "Only the Arc remains.",
+    "51": "One win away from the European Triple Crown!"
+  },
+  "862": {
+    "3": "What an achievement!",
+    "14": "That longer distance was no obstacle.",
+    "39": "A brilliant sweep of the English Triple Crown!"
+  },
+  "863": {
+    "3": "Wins the American Quadruple Crown,",
+    "22": "at the top of the generation!",
+    "47": "The next target is the top of the world!"
+  },
+  "864": {
+    "3": "Wins New York's Triple Tiara!",
+    "30": "The three-year-old queen is crowned today!"
+  },
+  "865": {
+    "3": "Finally completes the great feat",
+    "30": "of winning America's Triple Crown!",
+    "47": "At the top of this year's three-year-olds is"
+  },
+  "866": {
+    "3": "Has done it!",
+    "16": "Two legs of America's Triple Crown!",
+    "35": "At the Belmont Stakes,",
+    "58": "it's a bid for all three!"
+  },
+  "867": {
+    "3": "Has won the Japanese, English, and Irish Derbies!",
+    "40": "Such a dominant performance",
+    "55": "makes this one the world's best three-year-old!"
+  },
+  "868": {
+    "3": "What strength!",
+    "10": "That's two national Derbies!",
+    "41": "Europe's best three-year-old",
+    "64": "surely has to be this one!"
+  },
+  "869": {
+    "3": "What strength!",
+    "22": "After the English and Irish Oaks, another win here!",
+    "57": "She's Europe's leading three-year-old filly!"
+  },
+  "870": {
+    "3": "Has done it!",
+    "16": "After the Japan Cup,",
+    "37": "another win in Hong Kong!",
+    "66": "Asia's best is"
+  },
+  "871": {
+    "3": "What a show of strength!",
+    "26": "After the Japan Cup, another win in Hong Kong!",
+    "61": "The storm sweeping Asia has a name."
+  },
+  "872": {
+    "3": "After the Arc,",
+    "24": "a win in the Breeders' Cup Turf as well!",
+    "59": "A true world champion on turf!"
+  },
+  "873": {
+    "3": "After the Sussex Stakes",
+    "16": "and the Prix Jacques Le Marois,",
+    "43": "a sweep of the mile series!",
+    "64": "Here is Europe's champion miler!"
+  },
+  "874": {
+    "3": "Has swept the Asia Mile Challenge!",
+    "38": "A clean sweep!",
+    "49": "Asia has its champion miler.",
+    "80": "Another great horse is made!"
+  },
+  "875": {
+    "3": "After the JBC Classic",
+    "20": "and the Japan Cup Dirt,",
+    "45": "a win in the Tokyo Daishoten too!"
+  },
+  "876": {
+    "3": "Was expected to win here.",
+    "22": "A solid start on the way to the main target."
+  },
+  "877": {
+    "0": "Against top runners from around the world,",
+    "19": "that was a brilliant win.",
+    "45": "Japan can be proud of this horse!"
+  },
+  "878": {
+    "3": "Brilliant!",
+    "12": "What a performance!"
+  },
+  "879": {
+    "3": "A fine win!",
+    "20": "The overseas horses couldn't get the better",
+    "59": "of that fully proven ability!"
+  },
+  "880": {
+    "3": "Brilliant!",
+    "12": "What a performance!"
+  },
+  "881": {
+    "3": "An excellent run!",
+    "16": "On the big stage,",
+    "25": "that showed the strength of Japanese racing."
+  },
+  "882": {
+    "0": "The winner is",
+    "14": "A fine victory!"
+  },
+  "883": {
+    "0": "The JRA runners proved too strong!",
+    "27": "The winner is"
+  },
+  "884": {
+    "0": "Has beaten the best of the JRA runners.",
+    "32": "What a strong horse!"
+  },
+  "885": {
+    "3": "Unbeatable!",
+    "10": "The class of the world's best",
+    "23": "was there for everyone to see.",
+    "54": "The Japanese runners were well beaten!"
+  },
+  "886": {
+    "3": "What an overwhelming display!",
+    "18": "That's what world-class looks like!",
+    "39": "The Japanese runners had no answer!"
+  },
+  "887": {
+    "3": "Wins in style!",
+    "16": "The Japanese runners were beaten by the world's best."
+  },
+  "888": {
+    "3": "Has done it!",
+    "16": "The pride of regional racing has beaten the JRA horses!"
+  },
+  "889": {
+    "3": "A fine win!",
+    "16": "And that completes",
+    "51": "the European Colts' Mile Triple Crown!",
+    "66": "A horse for the history books!"
+  },
+  "890": {
+    "3": "Wins the Coronation Stakes",
+    "26": "and completes",
+    "53": "the European Fillies' Mile Triple Crown!"
+  },
+  "891": {
+    "0": "The English Triple Crown goes to",
+    "34": "A new page in racing history",
+    "69": "was written today!"
+  },
+  "892": {
+    "3": "Wins the English Fillies' Triple Crown!",
+    "34": "An achievement for the history books!"
+  },
+  "893": {
+    "0": "The French Triple Crown goes to",
+    "28": "A great achievement in French racing history!"
+  },
+  "894": {
+    "3": "Delivers the French Fillies' Triple Crown!",
+    "38": "A filly for the history books!"
+  },
+  "895": {
+    "3": "Wins the Triple Crown!",
+    "14": "This one led the way",
+    "37": "right down the Classic trail!",
+    "60": "An achievement that will go down in racing history!"
+  },
+  "896": {
+    "3": "Wins the first two Classics!",
+    "14": "Only the autumn Kikuka Sho remains.",
+    "37": "One step from the Triple Crown dream!"
+  },
+  "897": {
+    "3": "Another crown after the Fillies' Triple Crown!",
+    "30": "No filly or mare can match her now!",
+    "51": "She's truly the queen!"
+  },
+  "898": {
+    "3": "Finally, the Fillies' Triple Crown is hers!",
+    "28": "A filly for the history books!"
+  },
+  "899": {
+    "3": "Two fillies' Classics won!",
+    "18": "Only the Shuka Sho remains!",
+    "43": "The Fillies' Triple Crown is within reach!"
+  },
+  "900": {
+    "3": "After the autumn Tenno Sho and the Japan Cup,",
+    "36": "a sweep of the Autumn Senior Triple Crown!"
+  },
+  "901": {
+    "0": "The final Grade 1 of the year goes this way too!",
+    "31": "After the Takarazuka Kinen, a sweep of the Grand Prix races!"
+  },
+  "902": {
+    "3": "Sweeps the spring and autumn Tenno Sho!",
+    "32": "Right before our eyes,",
+    "51": "a new legend is born!"
+  },
+  "903": {
+    "3": "Wins the spring Yasuda Kinen and autumn Mile Championship,",
+    "38": "at the top of Japan's mile division!"
+  },
+  "904": {
+    "3": "After the spring Takamatsunomiya Kinen,",
+    "24": "a win in the autumn Sprinters Stakes.",
+    "51": "Japan has its champion sprinter!"
+  },
+  "905": {
+    "3": "What a performance!",
+    "30": "That showed a real difference in class."
+  },
+  "906": {
+    "3": "Wins easily!",
+    "14": "The rest of the field never got close!"
+  },
+  "907": {
+    "3": "A fine Grade 1 win to reward the favorite's supporters!"
+  },
+  "908": {
+    "0": "The jockey has pulled it off!",
+    "21": "On the big Grade 1 stage,",
+    "36": "those nerves of steel were on full display!",
+    "71": "The winner is"
+  },
+  "909": {
+    "3": "What a turn of foot!",
+    "14": "That was a devastating finish!"
+  },
+  "910": {
+    "3": "A fine first Grade 1 win!",
+    "27": "Couldn't live up to the betting support!"
+  },
+  "911": {
+    "0": "What a surprise!",
+    "22": "There's no question about it.",
+    "39": "Would you believe it?"
+  },
+  "912": {
+    "0": "The jockey",
+    "5": "has done it!",
+    "20": "What a jockey to have on an outsider!",
+    "49": "The winner is"
+  },
+  "913": {
+    "0": "What a surprise!",
+    "15": "The winner is",
+    "29": "That's sent a stir through the crowd!"
+  },
+  "914": {
+    "3": "That's how a champion wins!",
+    "14": "The Triple Crown is looking closer!"
+  },
+  "915": {
+    "3": "Was expected to win here!",
+    "28": "The Fillies' Triple Crown is looking closer!"
+  },
+  "916": {
+    "3": "Wins the trial in style.",
+    "24": "That raises hopes for the big race."
+  },
+  "917": {
+    "0": "First, a win in the prep.",
+    "28": "This one was expected to win here.",
+    "49": "We can look forward to the big race now!"
+  },
+  "918": {
+    "3": "Back-to-back wins!",
+    "10": "The momentum just keeps building!"
+  },
+  "919": {
+    "3": "Three wins in a row!",
+    "12": "There's no stopping this one!"
+  },
+  "920": {
+    "3": "Back-to-back wins!",
+    "10": "This form is the real thing!"
+  },
+  "921": {
+    "3": "A fine win!"
+  },
+  "922": {
+    "0": "The favorite has delivered!",
+    "26": "Brilliant!"
+  },
+  "923": {
+    "0": "A fine win from"
+  },
+  "924": {
+    "0": "The winner is"
+  },
+  "925": {
+    "0": "The winner is",
+    "14": "The race goes to"
+  },
+  "926": {
+    "3": "Pulled up.",
+    "12": "The jockey has dismounted."
+  },
+  "927": {
+    "3": "Misses out by the narrowest of margins!"
+  },
+  "928": {
+    "3": "Only manages third!"
+  },
+  "929": {
+    "3": "It was close.",
+    "14": "This one probably only made the frame."
+  },
+  "930": {
+    "3": "It was close.",
+    "14": "Did this one even make the frame?"
+  },
+  "931": {
+    "3": "Only manages second!",
+    "16": "At least that salvages some pride."
+  },
+  "932": {
+    "3": "Beaten!",
+    "16": "At best,",
+    "25": "this one was in the fight for third."
+  },
+  "933": {
+    "3": "Beaten!",
+    "16": "Just makes the frame."
+  },
+  "934": {
+    "3": "Well beaten!",
+    "14": "Finishes out of the frame."
+  },
+  "935": {
+    "0": "That was a close one.",
+    "19": "Let's look at the finish again",
+    "42": "on the replay."
+  },
+  "936": {
+    "0": "(Lead horse No. %s %s)"
+  },
+  "937": {
+    "0": "(Lead horse No. %s %s)"
+  },
+  "938": {
+    "0": "(Lead horse No. %s %s)"
+  },
+  "939": {
+    "0": "(Lead horse No. %s)"
+  },
+  "940": {
+    "0": "In this race,",
+    "11": "the owner has a first Grade 1 win at stake."
+  },
+  "941": {
+    "0": "In this race,",
+    "11": "the owner has an overseas Grade 1 win at stake."
+  },
+  "942": {
+    "0": "In this race,",
+    "11": "can the owner pull off a sweep of the world's Grade 1s?",
+    "58": "The world is watching."
+  },
+  "943": {
+    "0": "In this race,",
+    "11": "can the owner win every domestic Grade 1,",
+    "44": "a feat nobody has managed before?",
+    "73": "All eyes are on this one."
+  },
+  "944": {
+    "3": "Can this one live up to those hopes?"
+  },
+  "945": {
+    "3": "Here's the chance to live up to those hopes."
+  },
+  "946": {
+    "3": "An outsider in the betting with big hopes riding on this one."
+  },
+  "947": {
+    "3": "A win here",
+    "26": "would complete the Triple Crown.",
+    "41": "Are we about to see history?"
+  },
+  "948": {
+    "3": "A win here",
+    "26": "would complete the Fillies' Triple Crown.",
+    "45": "Are we about to see history?"
+  },
+  "949": {
+    "3": "A win here",
+    "26": "would complete the European Triple Crown.",
+    "45": "Can a new page be written in racing history?"
+  },
+  "950": {
+    "3": "A win here",
+    "26": "would complete the American Triple Crown.",
+    "45": "Are we about to see history?"
+  },
+  "951": {
+    "3": "A win here",
+    "26": "would complete New York's Triple Tiara.",
+    "57": "Are we about to see history?"
+  },
+  "952": {
+    "3": "A win here",
+    "26": "would complete the English Triple Crown.",
+    "49": "Are we about to see history?"
+  },
+  "953": {
+    "3": "A win here",
+    "26": "would complete a sweep of the Asia Mile Challenge.",
+    "69": "Are we about to see history?"
+  },
+  "954": {
+    "3": "A win here",
+    "26": "would complete the European Colts' Mile Triple Crown.",
+    "55": "Are we about to see history?"
+  },
+  "955": {
+    "3": "A win here",
+    "26": "would complete the European Fillies' Mile Triple Crown.",
+    "55": "Are we about to see history?"
+  },
+  "956": {
+    "3": "A win here",
+    "26": "would complete the English Fillies' Triple Crown.",
+    "53": "Are we about to see history?"
+  },
+  "957": {
+    "3": "A win here",
+    "26": "would complete the French Triple Crown.",
+    "49": "Are we about to see history?"
+  },
+  "958": {
+    "3": "A win here",
+    "26": "would complete the French Fillies' Triple Crown.",
+    "53": "Are we about to see history?"
+  },
+  "959": {
+    "0": "The Derby winner",
+    "14": "runs for the first time this autumn.",
+    "21": "Even after a layoff, this one is expected to win."
+  },
+  "960": {
+    "0": "The Satsuki Sho winner",
+    "12": "runs for the first time this autumn.",
+    "19": "All eyes are on that performance."
+  },
+  "961": {
+    "0": "And here she is,",
+    "23": "the Oaks winner.",
+    "37": "What can she do first time out this autumn?"
+  },
+  "962": {
+    "0": "The Oka Sho winner",
+    "12": "makes her first start of the autumn here."
+  },
+  "963": {
+    "0": "The Derby winner has come here for this race.",
+    "44": "All eyes are on that performance."
+  },
+  "964": {
+    "0": "In this race,",
+    "17": "the reigning and former Derby winners meet,",
+    "42": "and that match has everyone's attention."
+  },
+  "965": {
+    "0": "There are no Grade 1 winners in this race.",
+    "25": "Whoever wins",
+    "44": "will take a first Grade 1."
+  },
+  "966": {
+    "3": "It's been a while since the last run.",
+    "36": "How will this one go?"
+  },
+  "967": {
+    "3": "Back after a long break.",
+    "44": "What kind of performance will we see today?"
+  },
+  "968": {
+    "3": "A winner last time.",
+    "16": "Can this one make it two in a row?"
+  },
+  "969": {
+    "3": "A good run last time.",
+    "16": "Can this one back it up here?"
+  },
+  "970": {
+    "3": "Disappointed the backers last time.",
+    "38": "What can we expect today?"
+  },
+  "971": {
+    "3": "Well beaten last time.",
+    "32": "What can we expect today?"
+  },
+  "972": {
+    "0": "Behind that one is"
+  },
+  "973": {
+    "3": "Looks ready to go forward."
+  },
+  "974": {
+    "3": "Well placed and going after the leader."
+  },
+  "975": {
+    "3": "A good position. What comes next?"
+  },
+  "976": {
+    "3": "Has found a good position."
+  },
+  "977": {
+    "3": "How will this position work out?"
+  },
+  "978": {
+    "3": "Can this one get there from here?"
+  },
+  "979": {
+    "3": "Racing a long way back."
+  },
+  "980": {
+    "3": "A fine win in this race."
+  },
+  "981": {
+    "0": "When this foal stood for the first time,",
+    "35": "they say dawn broke through the clouds.",
+    "70": "Perhaps that light foretold a Grade 1 win."
+  },
+  "982": {
+    "0": "At the moment this horse was born,",
+    "21": "they say a great thunderclap rang out.",
+    "48": "Perhaps it was a sign of a Grade 1 win to come."
+  },
+  "983": {
+    "0": "At the moment this horse was born,",
+    "21": "they say a great shooting star crossed the sky.",
+    "60": "Perhaps it was a sign of a Grade 1 win to come."
+  },
+  "984": {
+    "0": "This horse was born on a day of fierce storms.",
+    "39": "Can this one follow those great parents",
+    "58": "and take racing by storm?"
+  },
+  "985": {
+    "0": "An older brother won the Satsuki Sho.",
+    "19": "The attention has been there since the debut.",
+    "52": "Can both siblings win the Satsuki Sho?"
+  },
+  "986": {
+    "0": "An older sister won the Satsuki Sho.",
+    "19": "The attention has been there since the debut.",
+    "52": "Can this one follow her to a Satsuki Sho win?"
+  },
+  "987": {
+    "0": "Her older sister won the Oka Sho.",
+    "19": "The attention has been there since her debut.",
+    "52": "Can both sisters win the Oka Sho?"
+  },
+  "988": {
+    "0": "On the stage where the sire once ran,",
+    "23": "now here comes his offspring.",
+    "50": "Can both sire and offspring win the Derby?"
+  },
+  "989": {
+    "0": "An older brother won the Derby.",
+    "21": "The attention has been there since the debut.",
+    "54": "Can both siblings win the Derby?"
+  },
+  "990": {
+    "0": "An older sister won the Derby.",
+    "21": "The attention has been there since the debut.",
+    "54": "Can this one follow her to a Derby win?"
+  },
+  "991": {
+    "0": "Years after her mother's win in the Oaks,",
+    "21": "the daughter bids to win it too.",
+    "66": "Here she is at Fuchu.",
+    "87": "Can she carry on that line of great fillies?"
+  },
+  "992": {
+    "0": "Her older sister won the Oaks.",
+    "21": "The attention has been there since her debut.",
+    "54": "Can she follow her sister to an Oaks win?"
+  },
+  "993": {
+    "0": "A bid for the Triple Crown!",
+    "19": "The sire pulled off that feat.",
+    "40": "Can his offspring do the same?",
+    "67": "The fans are dreaming of a family Triple Crown!"
+  },
+  "994": {
+    "0": "Both siblings could win the Kikuka Sho.",
+    "35": "Can this one follow a great older brother?"
+  },
+  "995": {
+    "0": "Both siblings could win the Kikuka Sho.",
+    "35": "Can this one follow a great older sister?"
+  },
+  "996": {
+    "0": "A bid for the Fillies' Triple Crown!",
+    "23": "Her dam pulled off that feat.",
+    "44": "Can the daughter do the same?",
+    "71": "The fans are dreaming of both winning the crown!"
+  },
+  "997": {
+    "0": "This one's tactics could decide the race.",
+    "35": "Will this horse take the lead as expected?"
+  },
+  "998": {
+    "0": "On the big Grade 1 stage,",
+    "13": "can this one lead all the way?"
+  },
+  "999": {
+    "0": "The plan is probably to race close to the pace.",
+    "31": "Then go clear in the straight."
+  },
+  "1000": {
+    "0": "Well known for racing close to the pace.",
+    "27": "This one will sit handy and look to break clear."
+  },
+  "1001": {
+    "0": "That famous turn of foot.",
+    "15": "Will we see it again today?"
+  },
+  "1002": {
+    "0": "On the big Grade 1 stage,",
+    "15": "this one is out to sweep past them late."
+  },
+  "1003": {
+    "0": "A big charge in the straight is this one's style.",
+    "31": "It all comes down to that finishing speed."
+  },
+  "1004": {
+    "0": "Renowned for a strong finish.",
+    "17": "Will we see a big charge from the back?"
+  },
+  "1005": {
+    "0": "On the big Grade 1 stage,",
+    "13": "the fans have made this one the favorite."
+  },
+  "1006": {
+    "0": "This horse is the favorite.",
+    "35": "Can this one live up to those hopes?"
+  },
+  "1007": {
+    "0": "Here comes the second favorite.",
+    "23": "With the fans behind this horse, the aim is to win."
+  },
+  "1008": {
+    "0": "This is today's second favorite.",
+    "29": "All eyes are on that performance."
+  },
+  "1009": {
+    "0": "Here comes a Grade 1 winner,",
+    "23": "bidding for another crown."
+  },
+  "1010": {
+    "0": "In a bid for another Grade 1,",
+    "25": "this one is worth watching."
+  },
+  "1011": {
+    "0": "On the big Grade 1 stage,",
+    "13": "what kind of run will we see from this one?"
+  },
+  "1012": {
+    "0": "It's the big Grade 1 stage.",
+    "19": "This one won't be intimidated."
+  },
+  "1013": {
+    "0": "Here's another runner quietly",
+    "21": "eyeing a Grade 1 victory."
+  },
+  "1014": {
+    "0": "It's time for the big Grade 1.",
+    "19": "Connections have high hopes."
+  },
+  "1015": {
+    "0": "The hunger for a Grade 1 win",
+    "23": "is just as strong in this stable."
+  },
+  "1016": {
+    "0": "The jockey is a top-class rider overseas.",
+    "35": "There's every chance of an upset.",
+    "60": "The favorites have reason to worry."
+  },
+  "1017": {
+    "0": "The jockey made a name in regional racing.",
+    "31": "There's every chance of an upset.",
+    "56": "The favorites have reason to worry."
+  },
+  "1018": {
+    "0": "The jockey thrives on the big stage.",
+    "37": "There's likely an upset in mind."
+  },
+  "1019": {
+    "0": "The jockey excels on outsiders.",
+    "21": "There's every chance of an upset."
+  },
+  "1020": {
+    "0": "The jockey has a reputation with fillies and mares.",
+    "29": "An upset is the aim here."
+  },
+  "1021": {
+    "0": "The jockey has a reputation on dirt.",
+    "33": "An upset is the aim here."
+  },
+  "1022": {
+    "0": "The jockey has a reputation on turf.",
+    "27": "An upset is the aim here."
+  }
+}

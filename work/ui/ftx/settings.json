@@ -1,0 +1,864 @@
+{
+  "217-00.png": {
+    "archive_member": 217,
+    "page": 0,
+    "width": 512,
+    "height": 512,
+    "labels": [
+      {
+        "id": "settings.watch",
+        "x": 5,
+        "y": 5,
+        "width": 93,
+        "height": 12,
+        "sample_x": 281,
+        "sample_y": 10,
+        "font_size": 11,
+        "color": "#f4edd6",
+        "padding": 0,
+        "max_lines": 1,
+        "align": "left"
+      },
+      {
+        "id": "settings.g1",
+        "x": 106,
+        "y": 5,
+        "width": 23,
+        "height": 12,
+        "sample_x": 281,
+        "sample_y": 10,
+        "font_size": 11,
+        "color": "#f4edd6",
+        "padding": 0,
+        "max_lines": 1,
+        "align": "left"
+      },
+      {
+        "id": "settings.g23",
+        "x": 131,
+        "y": 5,
+        "width": 31,
+        "height": 12,
+        "sample_x": 281,
+        "sample_y": 10,
+        "font_size": 11,
+        "color": "#f4edd6",
+        "padding": 0,
+        "max_lines": 1,
+        "align": "left"
+      },
+      {
+        "id": "settings.open",
+        "x": 164,
+        "y": 5,
+        "width": 23,
+        "height": 12,
+        "sample_x": 281,
+        "sample_y": 10,
+        "font_size": 11,
+        "color": "#f4edd6",
+        "padding": 0,
+        "max_lines": 1,
+        "align": "left"
+      },
+      {
+        "id": "settings.class",
+        "x": 190,
+        "y": 5,
+        "width": 27,
+        "height": 12,
+        "sample_x": 281,
+        "sample_y": 10,
+        "font_size": 11,
+        "color": "#f4edd6",
+        "padding": 0,
+        "max_lines": 1,
+        "align": "left"
+      },
+      {
+        "id": "settings.maiden",
+        "x": 219,
+        "y": 5,
+        "width": 25,
+        "height": 12,
+        "sample_x": 281,
+        "sample_y": 10,
+        "font_size": 11,
+        "color": "#f4edd6",
+        "padding": 0,
+        "max_lines": 1,
+        "align": "left"
+      },
+      {
+        "id": "settings.debut",
+        "x": 246,
+        "y": 5,
+        "width": 32,
+        "height": 12,
+        "sample_x": 281,
+        "sample_y": 10,
+        "font_size": 11,
+        "color": "#f4edd6",
+        "padding": 0,
+        "max_lines": 1,
+        "align": "left"
+      },
+      {
+        "id": "settings.display",
+        "x": 6,
+        "y": 110,
+        "width": 64,
+        "height": 12,
+        "sample_x": 120,
+        "sample_y": 115,
+        "font_size": 11,
+        "color": "#f4edd6",
+        "padding": 1,
+        "max_lines": 1,
+        "align": "left"
+      },
+      {
+        "id": "settings.sound",
+        "x": 6,
+        "y": 208,
+        "width": 64,
+        "height": 12,
+        "sample_x": 120,
+        "sample_y": 213,
+        "font_size": 11,
+        "color": "#f4edd6",
+        "padding": 1,
+        "max_lines": 1,
+        "align": "left"
+      },
+      {
+        "id": "settings.monthly",
+        "x": 18,
+        "y": 123,
+        "width": 83,
+        "height": 12,
+        "sample_x": 143,
+        "sample_y": 128,
+        "font_size": 11,
+        "color": "#3f4e12",
+        "padding": 1,
+        "max_lines": 1,
+        "align": "left"
+      },
+      {
+        "id": "settings.race_results",
+        "x": 18,
+        "y": 136,
+        "width": 83,
+        "height": 12,
+        "sample_x": 143,
+        "sample_y": 141,
+        "font_size": 11,
+        "color": "#3f4e12",
+        "padding": 1,
+        "max_lines": 1,
+        "align": "left"
+      },
+      {
+        "id": "settings.racing_news",
+        "x": 18,
+        "y": 148,
+        "width": 83,
+        "height": 12,
+        "sample_x": 143,
+        "sample_y": 153,
+        "font_size": 11,
+        "color": "#3f4e12",
+        "padding": 1,
+        "max_lines": 1,
+        "align": "left"
+      },
+      {
+        "id": "settings.tutorial",
+        "x": 18,
+        "y": 161,
+        "width": 83,
+        "height": 12,
+        "sample_x": 143,
+        "sample_y": 166,
+        "font_size": 11,
+        "color": "#3f4e12",
+        "padding": 1,
+        "max_lines": 1,
+        "align": "left"
+      },
+      {
+        "id": "settings.horse_names",
+        "x": 18,
+        "y": 173,
+        "width": 83,
+        "height": 12,
+        "sample_x": 143,
+        "sample_y": 178,
+        "font_size": 11,
+        "color": "#3f4e12",
+        "padding": 1,
+        "max_lines": 1,
+        "align": "left"
+      },
+      {
+        "id": "settings.message",
+        "x": 18,
+        "y": 185,
+        "width": 83,
+        "height": 12,
+        "sample_x": 143,
+        "sample_y": 190,
+        "font_size": 11,
+        "color": "#3f4e12",
+        "padding": 1,
+        "max_lines": 1,
+        "align": "left"
+      },
+      {
+        "id": "settings.music",
+        "x": 18,
+        "y": 222,
+        "width": 83,
+        "height": 12,
+        "sample_x": 143,
+        "sample_y": 227,
+        "font_size": 11,
+        "color": "#3f4e12",
+        "padding": 1,
+        "max_lines": 1,
+        "align": "left"
+      },
+      {
+        "id": "settings.sfx",
+        "x": 18,
+        "y": 234,
+        "width": 83,
+        "height": 12,
+        "sample_x": 143,
+        "sample_y": 239,
+        "font_size": 11,
+        "color": "#3f4e12",
+        "padding": 1,
+        "max_lines": 1,
+        "align": "left"
+      },
+      {
+        "id": "settings.commentary",
+        "x": 18,
+        "y": 246,
+        "width": 83,
+        "height": 12,
+        "sample_x": 143,
+        "sample_y": 251,
+        "font_size": 11,
+        "color": "#3f4e12",
+        "padding": 1,
+        "max_lines": 1,
+        "align": "left"
+      },
+      {
+        "id": "settings.display",
+        "x": 4,
+        "y": 268,
+        "width": 65,
+        "height": 19,
+        "font_size": 12,
+        "ink": [
+          40,
+          35,
+          27,
+          255
+        ],
+        "outline": [
+          202,
+          199,
+          182,
+          180
+        ],
+        "align": "center",
+        "stroke": 1
+      },
+      {
+        "id": "settings.sound",
+        "x": 4,
+        "y": 287,
+        "width": 65,
+        "height": 18,
+        "font_size": 12,
+        "ink": [
+          40,
+          35,
+          27,
+          255
+        ],
+        "outline": [
+          202,
+          199,
+          182,
+          180
+        ],
+        "align": "center",
+        "stroke": 1
+      },
+      {
+        "id": "settings.screen",
+        "x": 4,
+        "y": 305,
+        "width": 65,
+        "height": 19,
+        "font_size": 12,
+        "ink": [
+          40,
+          35,
+          27,
+          255
+        ],
+        "outline": [
+          202,
+          199,
+          182,
+          180
+        ],
+        "align": "center",
+        "stroke": 1
+      },
+      {
+        "id": "settings.done",
+        "x": 4,
+        "y": 324,
+        "width": 65,
+        "height": 20,
+        "font_size": 12,
+        "ink": [
+          40,
+          35,
+          27,
+          255
+        ],
+        "outline": [
+          202,
+          199,
+          182,
+          180
+        ],
+        "align": "center",
+        "stroke": 1
+      },
+      {
+        "id": "settings.show",
+        "x": 73,
+        "y": 268,
+        "width": 44,
+        "height": 16,
+        "font_size": 12,
+        "ink": [
+          40,
+          35,
+          27,
+          255
+        ],
+        "outline": [
+          202,
+          199,
+          182,
+          180
+        ],
+        "align": "center",
+        "stroke": 1
+      },
+      {
+        "id": "settings.hide",
+        "x": 119,
+        "y": 268,
+        "width": 46,
+        "height": 16,
+        "font_size": 12,
+        "ink": [
+          40,
+          35,
+          27,
+          255
+        ],
+        "outline": [
+          202,
+          199,
+          182,
+          180
+        ],
+        "align": "center",
+        "stroke": 1
+      },
+      {
+        "id": "settings.wait",
+        "x": 166,
+        "y": 268,
+        "width": 44,
+        "height": 16,
+        "font_size": 12,
+        "ink": [
+          40,
+          35,
+          27,
+          255
+        ],
+        "outline": [
+          202,
+          199,
+          182,
+          180
+        ],
+        "align": "center",
+        "stroke": 1
+      },
+      {
+        "id": "settings.kana",
+        "x": 73,
+        "y": 284,
+        "width": 46,
+        "height": 12,
+        "font_size": 12,
+        "ink": [
+          40,
+          35,
+          27,
+          255
+        ],
+        "outline": [
+          202,
+          199,
+          182,
+          180
+        ],
+        "align": "center",
+        "stroke": 1
+      },
+      {
+        "id": "settings.latin",
+        "x": 120,
+        "y": 284,
+        "width": 44,
+        "height": 12,
+        "font_size": 12,
+        "ink": [
+          40,
+          35,
+          27,
+          255
+        ],
+        "outline": [
+          202,
+          199,
+          182,
+          180
+        ],
+        "align": "center",
+        "stroke": 1
+      },
+      {
+        "id": "settings.large",
+        "x": 203,
+        "y": 284,
+        "width": 14,
+        "height": 12,
+        "font_size": 12,
+        "ink": [
+          40,
+          35,
+          27,
+          255
+        ],
+        "outline": [
+          202,
+          199,
+          182,
+          180
+        ],
+        "align": "center",
+        "stroke": 1
+      },
+      {
+        "id": "settings.small",
+        "x": 217,
+        "y": 284,
+        "width": 15,
+        "height": 12,
+        "font_size": 12,
+        "ink": [
+          40,
+          35,
+          27,
+          255
+        ],
+        "outline": [
+          202,
+          199,
+          182,
+          180
+        ],
+        "align": "center",
+        "stroke": 1
+      },
+      {
+        "id": "settings.normal",
+        "x": 73,
+        "y": 296,
+        "width": 44,
+        "height": 12,
+        "font_size": 12,
+        "ink": [
+          40,
+          35,
+          27,
+          255
+        ],
+        "outline": [
+          202,
+          199,
+          182,
+          180
+        ],
+        "align": "center",
+        "stroke": 1
+      },
+      {
+        "id": "settings.fast",
+        "x": 119,
+        "y": 296,
+        "width": 44,
+        "height": 12,
+        "font_size": 12,
+        "ink": [
+          40,
+          35,
+          27,
+          255
+        ],
+        "outline": [
+          202,
+          199,
+          182,
+          180
+        ],
+        "align": "center",
+        "stroke": 1
+      },
+      {
+        "id": "settings.stereo",
+        "x": 73,
+        "y": 308,
+        "width": 45,
+        "height": 13,
+        "font_size": 12,
+        "ink": [
+          40,
+          35,
+          27,
+          255
+        ],
+        "outline": [
+          202,
+          199,
+          182,
+          180
+        ],
+        "align": "center",
+        "stroke": 1
+      },
+      {
+        "id": "settings.mono",
+        "x": 119,
+        "y": 308,
+        "width": 45,
+        "height": 13,
+        "font_size": 12,
+        "ink": [
+          40,
+          35,
+          27,
+          255
+        ],
+        "outline": [
+          202,
+          199,
+          182,
+          180
+        ],
+        "align": "center",
+        "stroke": 1
+      }
+    ]
+  },
+  "217-01.png": {
+    "archive_member": 217,
+    "page": 1,
+    "width": 128,
+    "height": 128,
+    "labels": [
+      {
+        "id": "settings.race_horses",
+        "x": 0,
+        "y": 0,
+        "width": 30,
+        "height": 13,
+        "font_size": 11,
+        "ink": [
+          62,
+          69,
+          27,
+          255
+        ],
+        "outline": [
+          187,
+          197,
+          85,
+          200
+        ],
+        "align": "center",
+        "stroke": 1
+      },
+      {
+        "id": "settings.jra",
+        "x": 0,
+        "y": 13,
+        "width": 30,
+        "height": 14,
+        "font_size": 11,
+        "ink": [
+          62,
+          69,
+          27,
+          255
+        ],
+        "outline": [
+          187,
+          197,
+          85,
+          200
+        ],
+        "align": "center",
+        "stroke": 1
+      },
+      {
+        "id": "settings.nar",
+        "x": 0,
+        "y": 50,
+        "width": 30,
+        "height": 13,
+        "font_size": 11,
+        "ink": [
+          62,
+          69,
+          27,
+          255
+        ],
+        "outline": [
+          187,
+          197,
+          85,
+          200
+        ],
+        "align": "center",
+        "stroke": 1
+      },
+      {
+        "id": "settings.overseas",
+        "x": 0,
+        "y": 63,
+        "width": 30,
+        "height": 12,
+        "font_size": 11,
+        "ink": [
+          62,
+          69,
+          27,
+          255
+        ],
+        "outline": [
+          187,
+          197,
+          85,
+          200
+        ],
+        "align": "center",
+        "stroke": 1
+      },
+      {
+        "id": "settings.post_parade",
+        "x": 0,
+        "y": 75,
+        "width": 66,
+        "height": 15,
+        "font_size": 11,
+        "ink": [
+          62,
+          69,
+          27,
+          255
+        ],
+        "outline": [
+          187,
+          197,
+          85,
+          200
+        ],
+        "align": "center",
+        "stroke": 1
+      },
+      {
+        "id": "settings.runners",
+        "x": 30,
+        "y": 0,
+        "width": 45,
+        "height": 13,
+        "font_size": 11,
+        "ink": [
+          62,
+          69,
+          27,
+          255
+        ],
+        "outline": [
+          187,
+          197,
+          85,
+          200
+        ],
+        "align": "center",
+        "stroke": 1
+      },
+      {
+        "id": "settings.owned",
+        "x": 30,
+        "y": 13,
+        "width": 45,
+        "height": 13,
+        "font_size": 11,
+        "ink": [
+          62,
+          69,
+          27,
+          255
+        ],
+        "outline": [
+          187,
+          197,
+          85,
+          200
+        ],
+        "align": "center",
+        "stroke": 1
+      },
+      {
+        "id": "settings.club",
+        "x": 30,
+        "y": 26,
+        "width": 45,
+        "height": 14,
+        "font_size": 11,
+        "ink": [
+          62,
+          69,
+          27,
+          255
+        ],
+        "outline": [
+          187,
+          197,
+          85,
+          200
+        ],
+        "align": "center",
+        "stroke": 1
+      },
+      {
+        "id": "settings.other",
+        "x": 30,
+        "y": 40,
+        "width": 45,
+        "height": 10,
+        "font_size": 11,
+        "ink": [
+          62,
+          69,
+          27,
+          255
+        ],
+        "outline": [
+          187,
+          197,
+          85,
+          200
+        ],
+        "align": "center",
+        "stroke": 0
+      },
+      {
+        "id": "settings.owned",
+        "x": 30,
+        "y": 50,
+        "width": 45,
+        "height": 13,
+        "font_size": 11,
+        "ink": [
+          62,
+          69,
+          27,
+          255
+        ],
+        "outline": [
+          187,
+          197,
+          85,
+          200
+        ],
+        "align": "center",
+        "stroke": 1
+      },
+      {
+        "id": "settings.owned",
+        "x": 30,
+        "y": 63,
+        "width": 45,
+        "height": 12,
+        "font_size": 11,
+        "ink": [
+          62,
+          69,
+          27,
+          255
+        ],
+        "outline": [
+          187,
+          197,
+          85,
+          200
+        ],
+        "align": "center",
+        "stroke": 1
+      }
+    ],
+    "all_visible_pixels_are_text": true
+  },
+  "217-02.png": {
+    "archive_member": 217,
+    "page": 2,
+    "width": 512,
+    "height": 256,
+    "labels": [
+      {
+        "id": "settings.brightness_notice",
+        "x": 80,
+        "y": 201,
+        "width": 240,
+        "height": 30,
+        "font_size": 13,
+        "align": "center",
+        "color": "#eee6c8",
+        "sample_x": 318,
+        "max_lines": 2,
+        "padding": 1
+      }
+    ]
+  }
+}

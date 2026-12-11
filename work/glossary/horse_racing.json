@@ -1,0 +1,472 @@
+{
+  "scope": "Winning Post 7 2013 PSP English preview",
+  "style": "Use internationally familiar race terms and official English names for real horses and races whenever a primary source provides them.",
+  "entries": [
+    {
+      "jp": "競走馬",
+      "en": "racehorse"
+    },
+    {
+      "jp": "騎手",
+      "en": "jockey"
+    },
+    {
+      "jp": "調教師",
+      "en": "trainer"
+    },
+    {
+      "jp": "馬主",
+      "en": "owner"
+    },
+    {
+      "jp": "種牡馬",
+      "en": "sire",
+      "note": "Use stallion in sex and status descriptions."
+    },
+    {
+      "jp": "繁殖牝馬",
+      "en": "broodmare"
+    },
+    {
+      "jp": "幼駒",
+      "en": "young horse",
+      "note": "Use foal only when age or a specific UI category supports it."
+    },
+    {
+      "jp": "馬体重",
+      "en": "body weight"
+    },
+    {
+      "jp": "斤量",
+      "en": "weight carried"
+    },
+    {
+      "jp": "出馬登録",
+      "en": "race entry"
+    },
+    {
+      "jp": "重賞",
+      "en": "stakes race",
+      "note": "Use graded stakes when grade is explicit."
+    },
+    {
+      "jp": "関東",
+      "en": "Kanto"
+    },
+    {
+      "jp": "関西",
+      "en": "Kansai"
+    },
+    {
+      "jp": "鳳凰ファーム",
+      "en": "Houou Farm",
+      "role": "Breeding farm in Shizunai",
+      "note": "Working romanization. The farm report names it in Shizunai.",
+      "source": "WP7MSG B60.054"
+    },
+    {
+      "jp": "ジェンティルドンナ",
+      "en": "Gentildonna",
+      "role": "racehorse",
+      "source": "https://www.jra.go.jp/gallery/3minmeiba/horse38/index.html"
+    },
+    {
+      "jp": "安田五月",
+      "en": "Satsuki Yasuda",
+      "role": "New Game guide",
+      "note": "English reading is provisional. Her opening register is friendly and polite.",
+      "source": "work/ui/v0.1.0-new-game-intro.png"
+    },
+    {
+      "jp": "姫神ノエル",
+      "en": "Noel Himegami",
+      "role": "DLC secretary on PSP",
+      "note": "English name order is provisional. Voice and characterization are pending scene review.",
+      "source": "https://www.gamecity.ne.jp/media/mix/keiba/2013/03/52-ps3psp-winning-post-7-2013.html"
+    },
+    {
+      "jp": "穂高秋",
+      "en": "Aki Hotaka",
+      "role": "Former jockey and Yu's sister",
+      "note": "Provisional reading. Use Aki where the script gives the first name only.",
+      "source": "https://www.gamecity.ne.jp/media/mix/keiba/2013/08/58-winning-post-7-2013.html"
+    },
+    {
+      "jp": "穂高優",
+      "en": "Yu Hotaka",
+      "role": "Former trainer and Aki's sister",
+      "note": "Provisional reading. Use Yu where the script gives the first name only.",
+      "source": "https://www.gamecity.ne.jp/media/mix/keiba/2013/08/58-winning-post-7-2013.html"
+    },
+    {
+      "jp": "天城綾",
+      "en": "Aya Amagi",
+      "role": "Secretary",
+      "note": "Use Amagi where the script gives the surname only.",
+      "source": "DATA/_ROOT/HU_SC.WP7 record 2968"
+    },
+    {
+      "jp": "如月英里子",
+      "en": "Eriko Kisaragi",
+      "role": "Secretary and former riding instructor",
+      "note": "The setup cards give her reading in katakana and describe her as direct and capable.",
+      "source": "DATA/MAIN/InitFc2.ftx page 3 and DATA/MAIN/InitFc2_2014.ftx page 3"
+    },
+    {
+      "jp": "霧島ミカ",
+      "en": "Mika Kirishima",
+      "role": "Secretary",
+      "note": "Use Mika where the script gives the first name only.",
+      "source": "DATA/_ROOT/HU_SC.WP7 record 2990"
+    },
+    {
+      "jp": "手塚芳雄",
+      "en": "Yoshio Tezuka",
+      "role": "Breeding adviser and Minami's father",
+      "note": "Given-name reading is provisional. Use Tezuka where the script gives the surname only.",
+      "source": "https://www.gamecity.ne.jp/media/mix/keiba/2013/08/58-winning-post-7-2013.html"
+    },
+    {
+      "jp": "手塚みなみ",
+      "en": "Minami Tezuka",
+      "role": "Yoshio's daughter",
+      "note": "Use Minami where the script gives the first name only.",
+      "source": "DATA/_ROOT/HU_PE.WP7 record 2131"
+    },
+    {
+      "jp": "相沢友里",
+      "en": "Yuri Aizawa",
+      "role": "Retired trainer and filly specialist",
+      "note": "Given-name reading is provisional.",
+      "source": "https://www.gamecity.ne.jp/media/mix/keiba/2013/08/58-winning-post-7-2013.html"
+    },
+    {
+      "jp": "中田省二",
+      "en": "Shoji Nakata",
+      "role": "Former trainer known for handling quirky horses",
+      "note": "Given-name reading is provisional. Stock personnel record 85 confirms the written name.",
+      "source": "https://www.gamecity.ne.jp/media/mix/keiba/2013/08/58-winning-post-7-2013.html"
+    },
+    {
+      "jp": "結城江奈",
+      "en": "Ena Yuki",
+      "role": "Owner and fan of gray horses",
+      "note": "Reading is provisional. Use Ena for her first-name self-reference.",
+      "source": "DATA/_ROOT/HU_PE.WP7 record 2121"
+    },
+    {
+      "jp": "井坂修三郎",
+      "en": "Shuzaburo Isaka",
+      "role": "Racing commentator",
+      "note": "Reading is provisional. Use Isaka in surname-only references.",
+      "source": "DATA/_ROOT/HU_PE.WP7 record 64"
+    },
+    {
+      "jp": "トウショウボーイ",
+      "en": "Tosho Boy",
+      "role": "racehorse",
+      "note": "Use the Flying Horse for his nickname when 天馬 refers to him specifically.",
+      "source": "https://www.jbis.jp/horse/0000061253/pedigree/broodmare/"
+    },
+    {
+      "jp": "ハイペリオン",
+      "en": "Hyperion",
+      "role": "racehorse",
+      "source": "https://www.jra.go.jp/datafile/dendo/horse12.html"
+    },
+    {
+      "jp": "シンボリルドルフ",
+      "en": "Symboli Rudolf",
+      "role": "racehorse",
+      "source": "https://www.jra.go.jp/gallery/3minmeiba/horse22/index.html"
+    },
+    {
+      "jp": "メジロマックイーン",
+      "en": "Mejiro McQueen",
+      "role": "racehorse",
+      "source": "https://www.jra.go.jp/gallery/3minmeiba/horse41/index.html"
+    },
+    {
+      "jp": "栗原美穂",
+      "en": "Miho Kurihara",
+      "note": "Reading is provisional. Keep the original form of address in dialogue.",
+      "source": "DATA/_ROOT/HU_PE.WP7 record 2110"
+    },
+    {
+      "jp": "高天原麗華",
+      "en": "Reika Takamagahara",
+      "note": "Reading is provisional. Keep the original form of address in dialogue.",
+      "source": "DATA/_ROOT/HU_PE.WP7 record 2120"
+    },
+    {
+      "jp": "雪野",
+      "en": "Yukino",
+      "role": "Owner",
+      "note": "Use the surname in dialogue. The source gives the full name 雪野純生. The reading for the given name is unresolved.",
+      "source": "DATA/_ROOT/HU_PE.WP7 record 74"
+    },
+    {
+      "jp": "有馬桜子",
+      "en": "Sakurako Arima",
+      "note": "Use Sakurako in given-name address.",
+      "source": "https://www.gamecity.ne.jp/nol/press/index2007.htm"
+    },
+    {
+      "jp": "コースポ",
+      "en": "Koei Sports",
+      "role": "Racing newspaper",
+      "note": "Matches the English in-game ticker and newspaper masthead. Kospo is the shortened romanization used in earlier drafts.",
+      "source": "https://www.gamecity.ne.jp/regist_c/user/wp7/fan/"
+    },
+    {
+      "jp": "椎野ハルカ",
+      "en": "Haruka Shiino",
+      "role": "Kospo racing reporter",
+      "note": "The publisher describes an energetic and optimistic reporter. WP6 writes her given name in hiragana. The English surname is provisional.",
+      "source": "https://www.gamecity.ne.jp/products/products/ee/new/wp6/wp6pk/character.htm"
+    },
+    {
+      "jp": "安田千六",
+      "en": "Senroku Yasuda",
+      "role": "Kospo editor-in-chief",
+      "note": "The publisher describes a demanding editor under deadline pressure. The given-name reading is provisional.",
+      "source": "https://www.gamecity.ne.jp/products/products/ee/new/wp6/wp6pk/character.htm"
+    },
+    {
+      "jp": "遠山ひより",
+      "en": "Hiyori Toyama",
+      "role": "Farm holiday guest and Winning Post World crossover character",
+      "note": "Working family-name romanization. B44.216 uses katakana for the given name.",
+      "source": "https://www.gamecity.ne.jp/media/mix/keiba/2012/03/winning-post-7-2012.html"
+    },
+    {
+      "jp": "白嶺",
+      "en": "Shiramine",
+      "role": "Visitor who offers to buy Gold Charms",
+      "note": "Working surname reading. The scene addresses the visitor by surname.",
+      "source": "WP7MSG B45.158–164"
+    },
+    {
+      "jp": "柿崎由紀",
+      "en": "Yuki Kakizaki",
+      "role": "Retired jockey and overseas racing coordinator",
+      "note": "Working reading. Use Runaway Girl for the nickname in B45.259 and B45.267 to preserve the joke about front-running and leaving in a hurry.",
+      "source": "https://www.gamecity.ne.jp/media/mix/keiba/2012/03/winning-post-7-2012.html"
+    },
+    {
+      "jp": "司馬藤吉郎",
+      "en": "Tokichiro Shiba",
+      "role": "Retired trainer and Winning Post World crossover character",
+      "note": "Use Shiba in surname-only dialogue and Grand Marshal for the title in B45.310. The existing English catalog uses Tokichiro Shiba.",
+      "source": "https://www.gamecity.ne.jp/media/mix/keiba/2012/03/winning-post-7-2012.html"
+    },
+    {
+      "jp": "大原佳子",
+      "en": "Yoshiko Ohara",
+      "role": "Farm holiday guest and Winning Post crossover character",
+      "note": "Yoshiko is the working given-name reading.",
+      "source": "https://www.gamecity.ne.jp/media/mix/keiba/2012/03/winning-post-7-2012.html"
+    },
+    {
+      "jp": "風間優",
+      "en": "Yu Kazama",
+      "role": "Shun's mother and farm holiday guest",
+      "note": "Working reading. B44.222 identifies Shun as her son.",
+      "source": "WP7MSG B44.216 and B44.222"
+    },
+    {
+      "jp": "風間駿",
+      "en": "Shun Kazama",
+      "role": "Farm manager candidate",
+      "note": "Provisional reading. He trained as a farmhand in America and was introduced by Senroku Yasuda.",
+      "source": "WP7MSG B21.098–099"
+    },
+    {
+      "jp": "高松凱旋",
+      "en": "Gaisen Takamatsu",
+      "role": "Veterinarian and farm manager candidate",
+      "note": "WP7MSG B21.107–108 describes a health-conscious licensed veterinarian. The gameplay report gives the reading.",
+      "source": "https://note.com/foxkitsunekon/n/nb18317efa682"
+    },
+    {
+      "jp": "緒河源",
+      "en": "Gen Ogawa",
+      "role": "Farm manager candidate",
+      "note": "Provisional reading. Known as capable and demanding. The recommendation brings Ogawa back from retirement.",
+      "source": "WP7MSG B21.109–110"
+    },
+    {
+      "jp": "篠原宏美",
+      "en": "Hiromi Shinohara",
+      "role": "Former jockey and trainer",
+      "note": "Provisional reading. The dialogue in B21.121 uses the variant 篠原広美 and recommends Shinohara for starting young horses.",
+      "source": "WP7MSG B21.121"
+    },
+    {
+      "jp": "牧野若葉",
+      "en": "Wakaba Makino",
+      "role": "Farm manager candidate",
+      "note": "Working romanization. The daughter of Ena Yuki's farm manager, she is shy and has worked on the farm since childhood.",
+      "source": "WP7MSG B21.129–152"
+    },
+    {
+      "jp": "佐伯玲子",
+      "en": "Reiko Saeki",
+      "role": "Horse owner",
+      "note": "Working reading. A former legislative aide and owner's secretary with a wide circle of racing contacts. Use Saeki for surname-only address.",
+      "source": "WP7MSG B22.232–267"
+    },
+    {
+      "jp": "穂高サクラ",
+      "en": "Sakura Hotaka",
+      "role": "Farm manager candidate",
+      "note": "A member of the Hotaka farm family. Use Hotaka for surname-only address.",
+      "source": "WP7MSG B43.217 and https://www.gamecity.ne.jp/media/mix/keiba/2011/12/-winning-post-7.html"
+    },
+    {
+      "jp": "萱野晶子",
+      "en": "Akiko Kayano",
+      "role": "Horse photographer",
+      "note": "Akiko is the working given-name reading. Use Kayano for surname-only address.",
+      "source": "WP7MSG B43.233 and https://www.gamecity.ne.jp/media/mix/keiba/2011/12/-winning-post-7.html"
+    },
+    {
+      "jp": "壬生竹雄",
+      "en": "Takeo Mibu",
+      "role": "Retired trainer",
+      "note": "Known as the Alchemist of the Turf for training bargain horses into winners. Use Mr. Mibu when addressed respectfully.",
+      "source": "WP7MSG B43.292-314"
+    },
+    {
+      "jp": "宝塚菊夫",
+      "en": "Kikuo Takarazuka",
+      "role": "Farm manager and former horse owner's secretary",
+      "note": "The publisher's later feature confirms the family name reading. The given-name reading is provisional. WP7MSG B22.235 describes his career and B22.289 shows his familiar, teasing voice.",
+      "source": "https://www.gamecity.ne.jp/winningpost10/2024/features/03.html"
+    },
+    {
+      "jp": "西村里咲",
+      "en": "Risa Nishimura",
+      "role": "Kospo reporter",
+      "note": "Risa is the working reading. The publisher identifies her as a new hire in WP6.",
+      "source": "https://www.gamecity.ne.jp/products/products/ee/new/wp6/wp6pk/character.htm"
+    },
+    {
+      "jp": "樫本桃子",
+      "en": "Momoko Kashimoto",
+      "role": "Racing coordinator who advises the owner on a European farm",
+      "note": "The English reading is provisional. Use Kashimoto in surname-only address.",
+      "source": "WP7MSG B02.153–164"
+    },
+    {
+      "jp": "結",
+      "en": "Yui",
+      "role": "Training-center news byline",
+      "note": "The stock byline has one character. Yui is a provisional reading.",
+      "source": "WP7MSG B15.364"
+    },
+    {
+      "jp": "ウルトラ競馬",
+      "en": "Ultra Racing",
+      "note": "Working title. B02.115 identifies Sakurako Arima with it.",
+      "source": "WP7MSG B02.115"
+    },
+    {
+      "jp": "踊る大穴予想",
+      "en": "Dancing Longshot Picks",
+      "note": "Working title. B02.138 identifies Shuzaburo Isaka with it.",
+      "source": "WP7MSG B02.138"
+    },
+    {
+      "jp": "短期免許",
+      "en": "short-term license",
+      "note": "The dictionary and linked UI heading use Short-Term License.",
+      "source": "https://japanracing.jp/_news2015/150206.html"
+    },
+    {
+      "jp": "精武万作",
+      "en": "Mansaku Seibu",
+      "role": "Retired jockey and Champion Jockey crossover guest",
+      "note": "Koei Tecmo gives the reading Seibu Mansaku. In B45 he speaks boisterously and visits the farm after leaving racing.",
+      "source": "https://gw.gamecity.ne.jp/winningpost9/story_chara.html"
+    },
+    {
+      "jp": "飛田一平",
+      "en": "Ippei Tobita",
+      "role": "Champion Jockey guest",
+      "note": "Working reading matches the Koei Tecmo Wiki. Koei Tecmo identifies him as a Champion Jockey crossover guest and B41.129 has him introduce himself.",
+      "source": "https://www.gamecity.ne.jp/media/mix/keiba/2012/03/winning-post-7-2012.html"
+    },
+    {
+      "jp": "織月恵里奈",
+      "en": "Erina Orizuki",
+      "role": "Owner in the Orizuki Group",
+      "note": "Working given-name reading. Keep the established Orizuki spelling in dialogue and in the Group name.",
+      "source": "WP7MSG B42.029 and B42.048"
+    },
+    {
+      "jp": "牧野双葉",
+      "en": "Futaba Makino",
+      "role": "Farmhand and farm manager candidate",
+      "note": "Working reading. Use Futaba for the given-name address in B42.102. B42.093-103 identifies her as the farm manager's younger sister.",
+      "source": "WP7MSG B42.093-103"
+    },
+    {
+      "jp": "相馬蘭子",
+      "en": "Ranko Soma",
+      "role": "Owner and lender",
+      "note": "Working given-name reading. The family name follows the existing script; B43.053 identifies her as Yuriko's aunt.",
+      "source": "WP7MSG B43.051-054"
+    },
+    {
+      "jp": "相馬百合子",
+      "en": "Yuriko Soma",
+      "role": "Owner and niece of Ranko Soma",
+      "note": "Use Yuriko for the given-name address in B43.053.",
+      "source": "WP7MSG B43.053"
+    },
+    {
+      "jp": "臼井洋寿",
+      "en": "Hirotoshi Usui",
+      "role": "Owner and auction bidder",
+      "source": "Stock personnel record, ウスイヒロトシ"
+    },
+    {
+      "jp": "藤山和昭",
+      "en": "Kazuaki Fujiyama",
+      "role": "Farm manager",
+      "source": "Stock personnel record, フジヤマカズアキ"
+    },
+    {
+      "jp": "岡崎茂雄",
+      "en": "Shigeo Okazaki",
+      "role": "Alphan representative and auction bidder",
+      "note": "Working reading of the fictional given name.",
+      "source": "https://winning-post5.xn--1-td6bm19b.com/5-jinbutu.html"
+    },
+    {
+      "jp": "アルファン",
+      "en": "Alphan",
+      "role": "Racing club",
+      "source": "Stock owner record"
+    },
+    {
+      "jp": "マイネルルーブル",
+      "en": "Meiner Louvre",
+      "note": "Romanized from the game’s farm card."
+    },
+    {
+      "jp": "鳳",
+      "en": "Otori",
+      "role": "Owner",
+      "note": "Use the surname in dialogue. Stock record 75 gives the full name 鳳雅将.",
+      "source": "https://www.gamecity.ne.jp/media/mix/keiba/2018/01/124-100winning-post-2018.html"
+    },
+    {
+      "jp": "大平",
+      "en": "Taihei Stud Farm",
+      "note": "Farm label on the Bellona Sport '82 auction card. The JRA lists Taihei as the breeder of Bellona Sport's 1982 filly, Lovesick Blues.",
+      "source": "https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude101982104068%2FD9"
+    }
+  ]
+}

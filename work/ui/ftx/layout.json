@@ -1,0 +1,32 @@
+{
+  "084-02.png": {
+    "archive_member": 84,
+    "path": "DATA/MAIN/title.ftx",
+    "page": 2,
+    "width": 256,
+    "height": 512,
+    "labels": [
+      {"id": "main.continue", "jp": "続きから", "x": 2, "y": 6, "width": 67, "height": 18},
+      {"id": "main.new_game", "jp": "初めから", "x": 3, "y": 32, "width": 67, "height": 17},
+      {"id": "main.versus", "jp": "対戦レース", "x": 4, "y": 58, "width": 83, "height": 17},
+      {"id": "main.edit", "jp": "エディット", "x": 4, "y": 84, "width": 83, "height": 17},
+      {"id": "main.options", "jp": "オプション", "x": 5, "y": 110, "width": 83, "height": 17},
+      {"id": "options.display_adjustment", "jp": "画面調整", "x": 6, "y": 188, "width": 68, "height": 17},
+      {"id": "options.memory_card", "jp": "メモリーカード(PS2)", "x": 7, "y": 211, "width": 129, "height": 20},
+      {"id": "options.link_data", "jp": "データ連動", "x": 7, "y": 240, "width": 85, "height": 17},
+      {"id": "options.bonuses", "jp": "ゲーム特典", "x": 8, "y": 266, "width": 85, "height": 17},
+      {"id": "options.install", "jp": "インストール", "x": 9, "y": 292, "width": 99, "height": 17}
+    ]
+  },
+  "503-00.png": {
+    "archive_member": 503,
+    "path": "DATA/MAIN/start.ftx",
+    "page": 0,
+    "width": 512,
+    "height": 256,
+    "labels": [
+      {"id": "title.genre", "jp": "競馬シミュレーションゲーム", "x": 242, "y": 25, "width": 84, "height": 11},
+      {"id": "title.publisher", "jp": "コーエーテクモゲームス", "x": 165, "y": 245, "width": 122, "height": 11}
+    ]
+  }
+}

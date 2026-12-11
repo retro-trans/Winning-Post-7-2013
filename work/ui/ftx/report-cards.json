@@ -1,0 +1,8725 @@
+{
+  "236-00.png": {
+    "archive_member": 236,
+    "page": 0,
+    "width": 256,
+    "height": 128,
+    "labels": [
+      {
+        "id": "report.leading",
+        "x": 8,
+        "y": 24,
+        "width": 92,
+        "height": 17,
+        "font_size": 14,
+        "align": "left",
+        "sample_x": 118,
+        "padding": 1,
+        "max_lines": 1,
+        "color": "#435518"
+      },
+      {
+        "id": "report.stable_runners",
+        "x": 8,
+        "y": 41,
+        "width": 104,
+        "height": 18,
+        "font_size": 14,
+        "align": "left",
+        "sample_x": 118,
+        "padding": 1,
+        "max_lines": 1,
+        "color": "#435518"
+      }
+    ]
+  },
+  "313-00.png": {
+    "archive_member": 313,
+    "page": 0,
+    "width": 256,
+    "height": 128,
+    "labels": [
+      {
+        "id": "report.horses_bred",
+        "x": 8,
+        "y": 24,
+        "width": 92,
+        "height": 17,
+        "font_size": 14,
+        "align": "left",
+        "sample_x": 118,
+        "padding": 1,
+        "max_lines": 1,
+        "color": "#435518"
+      }
+    ]
+  },
+  "263-00.png": {
+    "archive_member": 263,
+    "page": 0,
+    "width": 512,
+    "height": 256,
+    "labels": [
+      {
+        "id": "report.horse",
+        "x": 7,
+        "y": 7,
+        "width": 100,
+        "height": 17,
+        "font_size": 14,
+        "align": "left",
+        "sample_x": 346,
+        "padding": 1,
+        "max_lines": 1,
+        "color": "#435518"
+      },
+      {
+        "id": "report.sex_age",
+        "x": 156,
+        "y": 7,
+        "width": 38,
+        "height": 17,
+        "font_size": 14,
+        "align": "left",
+        "sample_x": 346,
+        "padding": 1,
+        "max_lines": 1,
+        "color": "#435518"
+      },
+      {
+        "id": "report.stable",
+        "x": 195,
+        "y": 7,
+        "width": 37,
+        "height": 17,
+        "font_size": 14,
+        "align": "left",
+        "sample_x": 346,
+        "padding": 1,
+        "max_lines": 1,
+        "color": "#435518"
+      },
+      {
+        "id": "report.major_wins",
+        "x": 233,
+        "y": 7,
+        "width": 111,
+        "height": 17,
+        "font_size": 14,
+        "align": "left",
+        "sample_x": 346,
+        "padding": 1,
+        "max_lines": 1,
+        "color": "#435518"
+      }
+    ]
+  },
+  "277-00.png": {
+    "archive_member": 277,
+    "page": 0,
+    "width": 512,
+    "height": 256,
+    "labels": [
+      {
+        "id": "report.terms",
+        "x": 149,
+        "y": 87,
+        "width": 118,
+        "height": 19,
+        "font_size": 14,
+        "align": "left",
+        "sample_x": 285,
+        "padding": 1,
+        "max_lines": 1,
+        "color": "#514522"
+      },
+      {
+        "id": "report.short_terms",
+        "x": 338,
+        "y": 0,
+        "width": 54,
+        "height": 20,
+        "font_size": 14,
+        "align": "left",
+        "ink": [
+          67,
+          85,
+          24,
+          255
+        ],
+        "outline": [
+          194,
+          203,
+          94,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "report.card_horse",
+        "x": 338,
+        "y": 20,
+        "width": 49,
+        "height": 20,
+        "font_size": 14,
+        "align": "left",
+        "ink": [
+          67,
+          85,
+          24,
+          255
+        ],
+        "outline": [
+          194,
+          203,
+          94,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "report.card_sex",
+        "x": 338,
+        "y": 40,
+        "width": 47,
+        "height": 20,
+        "font_size": 14,
+        "align": "left",
+        "ink": [
+          67,
+          85,
+          24,
+          255
+        ],
+        "outline": [
+          194,
+          203,
+          94,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "report.card_foaled",
+        "x": 338,
+        "y": 60,
+        "width": 48,
+        "height": 20,
+        "font_size": 14,
+        "align": "left",
+        "ink": [
+          67,
+          85,
+          24,
+          255
+        ],
+        "outline": [
+          194,
+          203,
+          94,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "report.card_status",
+        "x": 338,
+        "y": 80,
+        "width": 48,
+        "height": 20,
+        "font_size": 14,
+        "align": "left",
+        "ink": [
+          67,
+          85,
+          24,
+          255
+        ],
+        "outline": [
+          194,
+          203,
+          94,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "report.card_buy",
+        "x": 338,
+        "y": 100,
+        "width": 45,
+        "height": 20,
+        "font_size": 14,
+        "align": "left",
+        "ink": [
+          67,
+          85,
+          24,
+          255
+        ],
+        "outline": [
+          194,
+          203,
+          94,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "report.confirmed",
+        "x": 398,
+        "y": 21,
+        "width": 20,
+        "height": 21,
+        "font_size": 11,
+        "align": "center",
+        "ink": [
+          211,
+          40,
+          40,
+          255
+        ],
+        "outline": [
+          255,
+          253,
+          238,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "report.buy_button",
+        "x": 396,
+        "y": 45,
+        "width": 28,
+        "height": 11,
+        "font_size": 10,
+        "align": "center",
+        "sample_x": 395,
+        "padding": 1,
+        "max_lines": 1,
+        "color": "#435518"
+      }
+    ]
+  },
+  "332-00.png": {
+    "archive_member": 332,
+    "page": 0,
+    "width": 512,
+    "height": 512,
+    "labels": [
+      {
+        "id": "report.age_2",
+        "x": 52,
+        "y": 230,
+        "width": 46,
+        "height": 17,
+        "font_size": 13,
+        "align": "left",
+        "sample_x": 95,
+        "padding": 1,
+        "max_lines": 1,
+        "color": "#435518"
+      },
+      {
+        "id": "report.age_3",
+        "x": 52,
+        "y": 195,
+        "width": 46,
+        "height": 17,
+        "font_size": 13,
+        "align": "left",
+        "sample_x": 95,
+        "padding": 1,
+        "max_lines": 1,
+        "color": "#435518"
+      },
+      {
+        "id": "report.age_4",
+        "x": 52,
+        "y": 160,
+        "width": 46,
+        "height": 17,
+        "font_size": 13,
+        "align": "left",
+        "sample_x": 95,
+        "padding": 1,
+        "max_lines": 1,
+        "color": "#435518"
+      },
+      {
+        "id": "report.age_5",
+        "x": 52,
+        "y": 125,
+        "width": 46,
+        "height": 17,
+        "font_size": 13,
+        "align": "left",
+        "sample_x": 95,
+        "padding": 1,
+        "max_lines": 1,
+        "color": "#435518"
+      },
+      {
+        "id": "report.age_6",
+        "x": 52,
+        "y": 90,
+        "width": 46,
+        "height": 17,
+        "font_size": 13,
+        "align": "left",
+        "sample_x": 95,
+        "padding": 1,
+        "max_lines": 1,
+        "color": "#435518"
+      },
+      {
+        "id": "report.age_7",
+        "x": 52,
+        "y": 55,
+        "width": 46,
+        "height": 17,
+        "font_size": 13,
+        "align": "left",
+        "sample_x": 95,
+        "padding": 1,
+        "max_lines": 1,
+        "color": "#435518"
+      },
+      {
+        "id": "report.open_horses",
+        "x": 2,
+        "y": 292,
+        "width": 56,
+        "height": 12,
+        "font_size": 11,
+        "align": "left",
+        "sample_x": 53,
+        "padding": 1,
+        "max_lines": 1,
+        "color": "#292929"
+      }
+    ]
+  },
+  "369-00.png": {
+    "archive_member": 369,
+    "page": 0,
+    "width": 512,
+    "height": 256,
+    "labels": [
+      {
+        "id": "report.deal",
+        "x": 198,
+        "y": 75,
+        "width": 34,
+        "height": 17,
+        "font_size": 14,
+        "align": "left",
+        "sample_x": 411,
+        "padding": 1,
+        "max_lines": 1,
+        "color": "#435518"
+      },
+      {
+        "id": "report.name",
+        "x": 233,
+        "y": 75,
+        "width": 69,
+        "height": 17,
+        "font_size": 14,
+        "align": "left",
+        "sample_x": 411,
+        "padding": 1,
+        "max_lines": 1,
+        "color": "#435518"
+      },
+      {
+        "id": "report.fee",
+        "x": 315,
+        "y": 75,
+        "width": 93,
+        "height": 17,
+        "font_size": 14,
+        "align": "left",
+        "sample_x": 411,
+        "padding": 1,
+        "max_lines": 1,
+        "color": "#435518"
+      }
+    ]
+  },
+  "395-00.png": {
+    "archive_member": 395,
+    "page": 0,
+    "width": 512,
+    "height": 256,
+    "labels": [
+      {
+        "id": "report.deal",
+        "x": 198,
+        "y": 75,
+        "width": 34,
+        "height": 17,
+        "font_size": 14,
+        "align": "left",
+        "sample_x": 411,
+        "padding": 1,
+        "max_lines": 1,
+        "color": "#435518"
+      },
+      {
+        "id": "report.name",
+        "x": 233,
+        "y": 75,
+        "width": 69,
+        "height": 17,
+        "font_size": 14,
+        "align": "left",
+        "sample_x": 411,
+        "padding": 1,
+        "max_lines": 1,
+        "color": "#435518"
+      },
+      {
+        "id": "report.fee",
+        "x": 315,
+        "y": 75,
+        "width": 93,
+        "height": 17,
+        "font_size": 14,
+        "align": "left",
+        "sample_x": 411,
+        "padding": 1,
+        "max_lines": 1,
+        "color": "#435518"
+      }
+    ]
+  },
+  "380-00.png": {
+    "archive_member": 380,
+    "page": 0,
+    "width": 128,
+    "height": 256,
+    "labels": [
+      {
+        "id": "report.count",
+        "x": 0,
+        "y": 0,
+        "width": 50,
+        "height": 20,
+        "font_size": 14,
+        "align": "left",
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 2
+      },
+      {
+        "id": "report.income",
+        "x": 0,
+        "y": 20,
+        "width": 50,
+        "height": 20,
+        "font_size": 14,
+        "align": "left",
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 2
+      },
+      {
+        "id": "report.expenses",
+        "x": 0,
+        "y": 40,
+        "width": 50,
+        "height": 20,
+        "font_size": 14,
+        "align": "left",
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 2
+      },
+      {
+        "id": "report.cash",
+        "x": 0,
+        "y": 60,
+        "width": 50,
+        "height": 20,
+        "font_size": 14,
+        "align": "left",
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 2
+      },
+      {
+        "id": "report.japan",
+        "x": 0,
+        "y": 80,
+        "width": 50,
+        "height": 20,
+        "font_size": 14,
+        "align": "left",
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 2
+      },
+      {
+        "id": "report.us",
+        "x": 0,
+        "y": 100,
+        "width": 50,
+        "height": 20,
+        "font_size": 14,
+        "align": "left",
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 2
+      },
+      {
+        "id": "report.europe",
+        "x": 0,
+        "y": 120,
+        "width": 50,
+        "height": 20,
+        "font_size": 14,
+        "align": "left",
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 2
+      },
+      {
+        "id": "report.club",
+        "x": 0,
+        "y": 140,
+        "width": 50,
+        "height": 20,
+        "font_size": 14,
+        "align": "left",
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 2
+      }
+    ],
+    "all_visible_pixels_are_text": true
+  },
+  "411-00.png": {
+    "archive_member": 411,
+    "page": 0,
+    "width": 256,
+    "height": 256,
+    "labels": [
+      {
+        "id": "report.expanding",
+        "x": 17,
+        "y": 44,
+        "width": 47,
+        "height": 14,
+        "font_size": 13,
+        "align": "left",
+        "ink": [
+          38,
+          49,
+          26,
+          255
+        ],
+        "outline": [
+          226,
+          227,
+          206,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "report.stable_trend",
+        "x": 81,
+        "y": 44,
+        "width": 50,
+        "height": 14,
+        "font_size": 13,
+        "align": "left",
+        "ink": [
+          38,
+          49,
+          26,
+          255
+        ],
+        "outline": [
+          226,
+          227,
+          206,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "report.declining",
+        "x": 17,
+        "y": 58,
+        "width": 47,
+        "height": 15,
+        "font_size": 13,
+        "align": "left",
+        "ink": [
+          38,
+          49,
+          26,
+          255
+        ],
+        "outline": [
+          226,
+          227,
+          206,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "report.parent_line",
+        "x": 0,
+        "y": 74,
+        "width": 44,
+        "height": 15,
+        "font_size": 13,
+        "align": "left",
+        "ink": [
+          22,
+          47,
+          0,
+          255
+        ],
+        "outline": [
+          22,
+          47,
+          0,
+          255
+        ],
+        "stroke": 0
+      },
+      {
+        "id": "report.sire_line",
+        "x": 45,
+        "y": 74,
+        "width": 41,
+        "height": 15,
+        "font_size": 13,
+        "align": "left",
+        "ink": [
+          22,
+          47,
+          0,
+          255
+        ],
+        "outline": [
+          22,
+          47,
+          0,
+          255
+        ],
+        "stroke": 0
+      },
+      {
+        "id": "report.nicks",
+        "x": 88,
+        "y": 74,
+        "width": 47,
+        "height": 15,
+        "font_size": 13,
+        "align": "left",
+        "ink": [
+          22,
+          47,
+          0,
+          255
+        ],
+        "outline": [
+          22,
+          47,
+          0,
+          255
+        ],
+        "stroke": 0
+      }
+    ]
+  },
+  "248-09.png": {
+    "archive_member": 248,
+    "page": 9,
+    "width": 128,
+    "height": 64,
+    "labels": [
+      {
+        "id": "report.racing_style",
+        "x": 1,
+        "y": 1,
+        "width": 35,
+        "height": 18,
+        "font_size": 13,
+        "align": "left",
+        "ink": [
+          48,
+          72,
+          1,
+          226
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 2
+      },
+      {
+        "id": "report.race_week",
+        "x": 37,
+        "y": 1,
+        "width": 38,
+        "height": 18,
+        "font_size": 13,
+        "align": "left",
+        "ink": [
+          48,
+          72,
+          1,
+          226
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 2
+      },
+      {
+        "id": "report.track",
+        "x": 1,
+        "y": 21,
+        "width": 32,
+        "height": 18,
+        "font_size": 13,
+        "align": "left",
+        "ink": [
+          48,
+          72,
+          1,
+          226
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 2
+      },
+      {
+        "id": "report.distance",
+        "x": 33,
+        "y": 21,
+        "width": 28,
+        "height": 18,
+        "font_size": 13,
+        "align": "left",
+        "ink": [
+          48,
+          72,
+          1,
+          226
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 2
+      },
+      {
+        "id": "report.finish",
+        "x": 61,
+        "y": 21,
+        "width": 17,
+        "height": 18,
+        "font_size": 13,
+        "align": "left",
+        "ink": [
+          48,
+          72,
+          1,
+          226
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 0
+      },
+      {
+        "id": "report.race",
+        "x": 1,
+        "y": 41,
+        "width": 32,
+        "height": 18,
+        "font_size": 13,
+        "align": "left",
+        "ink": [
+          48,
+          72,
+          1,
+          226
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 2
+      },
+      {
+        "id": "report.class",
+        "x": 33,
+        "y": 41,
+        "width": 27,
+        "height": 18,
+        "font_size": 13,
+        "align": "left",
+        "ink": [
+          48,
+          72,
+          1,
+          226
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 2
+      }
+    ],
+    "all_visible_pixels_are_text": true
+  },
+  "201-00.png": {
+    "archive_member": 201,
+    "page": 0,
+    "width": 256,
+    "height": 256,
+    "labels": [
+      {
+        "id": "report.weekend_weather",
+        "x": 4,
+        "y": 81,
+        "width": 22,
+        "height": 73,
+        "font_size": 12,
+        "align": "center",
+        "ink": [
+          33,
+          111,
+          68,
+          255
+        ],
+        "outline": [
+          180,
+          194,
+          175,
+          255
+        ],
+        "stroke": 1,
+        "vertical": true
+      }
+    ]
+  },
+  "204-00.png": {
+    "archive_member": 204,
+    "page": 0,
+    "width": 256,
+    "height": 256,
+    "labels": [
+      {
+        "id": "report.weekend_weather",
+        "x": 4,
+        "y": 81,
+        "width": 22,
+        "height": 73,
+        "font_size": 12,
+        "align": "center",
+        "ink": [
+          67,
+          90,
+          148,
+          255
+        ],
+        "outline": [
+          210,
+          220,
+          230,
+          255
+        ],
+        "stroke": 1,
+        "vertical": true,
+        "sample_x": 2
+      }
+    ]
+  },
+  "215-00.png": {
+    "archive_member": 215,
+    "page": 0,
+    "width": 512,
+    "height": 512,
+    "labels": [
+      {
+        "id": "atlas.215-00.0.0",
+        "x": 0,
+        "y": 0,
+        "width": 35,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.35.0",
+        "x": 35,
+        "y": 0,
+        "width": 35,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.70.0",
+        "x": 70,
+        "y": 0,
+        "width": 35,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.105.0",
+        "x": 105,
+        "y": 0,
+        "width": 35,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.140.0",
+        "x": 140,
+        "y": 0,
+        "width": 35,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.175.0",
+        "x": 175,
+        "y": 0,
+        "width": 35,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.210.0",
+        "x": 210,
+        "y": 0,
+        "width": 35,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.245.0",
+        "x": 245,
+        "y": 0,
+        "width": 35,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.280.0",
+        "x": 280,
+        "y": 0,
+        "width": 35,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.0.20",
+        "x": 0,
+        "y": 20,
+        "width": 35,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.35.20",
+        "x": 35,
+        "y": 20,
+        "width": 35,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.70.20",
+        "x": 70,
+        "y": 20,
+        "width": 35,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.105.20",
+        "x": 105,
+        "y": 20,
+        "width": 35,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.140.20",
+        "x": 140,
+        "y": 20,
+        "width": 35,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.175.20",
+        "x": 175,
+        "y": 20,
+        "width": 35,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.210.20",
+        "x": 210,
+        "y": 20,
+        "width": 35,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.245.20",
+        "x": 245,
+        "y": 20,
+        "width": 35,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.280.20",
+        "x": 280,
+        "y": 20,
+        "width": 35,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.0.40",
+        "x": 0,
+        "y": 40,
+        "width": 35,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.35.40",
+        "x": 35,
+        "y": 40,
+        "width": 35,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.70.40",
+        "x": 70,
+        "y": 40,
+        "width": 35,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.105.40",
+        "x": 105,
+        "y": 40,
+        "width": 35,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.140.40",
+        "x": 140,
+        "y": 40,
+        "width": 35,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.175.40",
+        "x": 175,
+        "y": 40,
+        "width": 35,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.210.40",
+        "x": 210,
+        "y": 40,
+        "width": 35,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.245.40",
+        "x": 245,
+        "y": 40,
+        "width": 35,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.280.40",
+        "x": 280,
+        "y": 40,
+        "width": 35,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.0.60",
+        "x": 0,
+        "y": 60,
+        "width": 35,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.35.60",
+        "x": 35,
+        "y": 60,
+        "width": 35,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.70.60",
+        "x": 70,
+        "y": 60,
+        "width": 35,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.105.60",
+        "x": 105,
+        "y": 60,
+        "width": 35,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.140.60",
+        "x": 140,
+        "y": 60,
+        "width": 35,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.175.60",
+        "x": 175,
+        "y": 60,
+        "width": 35,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.210.60",
+        "x": 210,
+        "y": 60,
+        "width": 35,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.245.60",
+        "x": 245,
+        "y": 60,
+        "width": 35,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.280.60",
+        "x": 280,
+        "y": 60,
+        "width": 35,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.0.80",
+        "x": 0,
+        "y": 80,
+        "width": 35,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.35.80",
+        "x": 35,
+        "y": 80,
+        "width": 35,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.70.80",
+        "x": 70,
+        "y": 80,
+        "width": 35,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.105.80",
+        "x": 105,
+        "y": 80,
+        "width": 35,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.140.80",
+        "x": 140,
+        "y": 80,
+        "width": 35,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.175.80",
+        "x": 175,
+        "y": 80,
+        "width": 35,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.210.80",
+        "x": 210,
+        "y": 80,
+        "width": 35,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.245.80",
+        "x": 245,
+        "y": 80,
+        "width": 35,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.280.80",
+        "x": 280,
+        "y": 80,
+        "width": 35,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.0.100",
+        "x": 0,
+        "y": 100,
+        "width": 35,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.35.100",
+        "x": 35,
+        "y": 100,
+        "width": 35,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.70.100",
+        "x": 70,
+        "y": 100,
+        "width": 35,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.105.100",
+        "x": 105,
+        "y": 100,
+        "width": 35,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.140.100",
+        "x": 140,
+        "y": 100,
+        "width": 35,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.175.100",
+        "x": 175,
+        "y": 100,
+        "width": 35,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.210.100",
+        "x": 210,
+        "y": 100,
+        "width": 35,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.245.100",
+        "x": 245,
+        "y": 100,
+        "width": 35,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.280.100",
+        "x": 280,
+        "y": 100,
+        "width": 35,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.0.120",
+        "x": 0,
+        "y": 120,
+        "width": 35,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.35.120",
+        "x": 35,
+        "y": 120,
+        "width": 35,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.70.120",
+        "x": 70,
+        "y": 120,
+        "width": 35,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.105.120",
+        "x": 105,
+        "y": 120,
+        "width": 35,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.140.120",
+        "x": 140,
+        "y": 120,
+        "width": 35,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.175.120",
+        "x": 175,
+        "y": 120,
+        "width": 35,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.210.120",
+        "x": 210,
+        "y": 120,
+        "width": 35,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.245.120",
+        "x": 245,
+        "y": 120,
+        "width": 65,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.0.140",
+        "x": 0,
+        "y": 140,
+        "width": 35,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.35.140",
+        "x": 35,
+        "y": 140,
+        "width": 35,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.70.140",
+        "x": 70,
+        "y": 140,
+        "width": 35,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.105.140",
+        "x": 105,
+        "y": 140,
+        "width": 35,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.140.140",
+        "x": 140,
+        "y": 140,
+        "width": 35,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.175.140",
+        "x": 175,
+        "y": 140,
+        "width": 35,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.210.140",
+        "x": 210,
+        "y": 140,
+        "width": 35,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.245.140",
+        "x": 245,
+        "y": 140,
+        "width": 50,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.0.160",
+        "x": 0,
+        "y": 160,
+        "width": 50,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.50.160",
+        "x": 50,
+        "y": 160,
+        "width": 50,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.100.160",
+        "x": 100,
+        "y": 160,
+        "width": 50,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.150.160",
+        "x": 150,
+        "y": 160,
+        "width": 50,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.200.160",
+        "x": 200,
+        "y": 160,
+        "width": 50,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.250.160",
+        "x": 250,
+        "y": 160,
+        "width": 50,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.0.180",
+        "x": 0,
+        "y": 180,
+        "width": 50,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.50.180",
+        "x": 50,
+        "y": 180,
+        "width": 50,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.100.180",
+        "x": 100,
+        "y": 180,
+        "width": 50,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.150.180",
+        "x": 150,
+        "y": 180,
+        "width": 50,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.200.180",
+        "x": 200,
+        "y": 180,
+        "width": 50,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.250.180",
+        "x": 250,
+        "y": 180,
+        "width": 50,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.0.200",
+        "x": 0,
+        "y": 200,
+        "width": 50,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.50.200",
+        "x": 50,
+        "y": 200,
+        "width": 50,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.100.200",
+        "x": 100,
+        "y": 200,
+        "width": 50,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.150.200",
+        "x": 150,
+        "y": 200,
+        "width": 50,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.200.200",
+        "x": 200,
+        "y": 200,
+        "width": 74,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.274.200",
+        "x": 274,
+        "y": 200,
+        "width": 47,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.0.220",
+        "x": 0,
+        "y": 220,
+        "width": 50,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.50.220",
+        "x": 50,
+        "y": 220,
+        "width": 50,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.100.220",
+        "x": 100,
+        "y": 220,
+        "width": 50,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.150.220",
+        "x": 150,
+        "y": 220,
+        "width": 50,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.200.220",
+        "x": 200,
+        "y": 220,
+        "width": 95,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.0.240",
+        "x": 0,
+        "y": 240,
+        "width": 50,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.50.240",
+        "x": 50,
+        "y": 240,
+        "width": 50,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.100.240",
+        "x": 100,
+        "y": 240,
+        "width": 50,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.150.240",
+        "x": 150,
+        "y": 240,
+        "width": 50,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.200.240",
+        "x": 200,
+        "y": 240,
+        "width": 95,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.0.260",
+        "x": 0,
+        "y": 260,
+        "width": 50,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.50.260",
+        "x": 50,
+        "y": 260,
+        "width": 50,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.100.260",
+        "x": 100,
+        "y": 260,
+        "width": 50,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.150.260",
+        "x": 150,
+        "y": 260,
+        "width": 50,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.200.260",
+        "x": 200,
+        "y": 260,
+        "width": 95,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.300.260",
+        "x": 300,
+        "y": 260,
+        "width": 20,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.0.280",
+        "x": 0,
+        "y": 280,
+        "width": 50,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.50.280",
+        "x": 50,
+        "y": 280,
+        "width": 50,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.100.280",
+        "x": 100,
+        "y": 280,
+        "width": 50,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.150.280",
+        "x": 150,
+        "y": 280,
+        "width": 50,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.200.280",
+        "x": 200,
+        "y": 280,
+        "width": 95,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.300.280",
+        "x": 300,
+        "y": 280,
+        "width": 20,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.0.300",
+        "x": 0,
+        "y": 300,
+        "width": 50,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.50.300",
+        "x": 50,
+        "y": 300,
+        "width": 50,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.100.300",
+        "x": 100,
+        "y": 300,
+        "width": 50,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.150.300",
+        "x": 150,
+        "y": 300,
+        "width": 50,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.200.300",
+        "x": 200,
+        "y": 300,
+        "width": 95,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-00.300.300",
+        "x": 300,
+        "y": 300,
+        "width": 20,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      }
+    ],
+    "all_visible_pixels_are_text": true
+  },
+  "215-01.png": {
+    "archive_member": 215,
+    "page": 1,
+    "width": 256,
+    "height": 256,
+    "labels": [
+      {
+        "id": "atlas.215-01.0.0",
+        "x": 0,
+        "y": 0,
+        "width": 35,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-01.0.20",
+        "x": 0,
+        "y": 20,
+        "width": 35,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-01.0.40",
+        "x": 0,
+        "y": 40,
+        "width": 35,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-01.0.60",
+        "x": 0,
+        "y": 60,
+        "width": 35,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-01.0.80",
+        "x": 0,
+        "y": 80,
+        "width": 35,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-01.0.100",
+        "x": 0,
+        "y": 100,
+        "width": 35,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-01.0.120",
+        "x": 0,
+        "y": 120,
+        "width": 35,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 6,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-01.0.140",
+        "x": 0,
+        "y": 140,
+        "width": 35,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-01.35.0",
+        "x": 35,
+        "y": 0,
+        "width": 50,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-01.35.20",
+        "x": 35,
+        "y": 20,
+        "width": 50,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-01.35.40",
+        "x": 35,
+        "y": 40,
+        "width": 50,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-01.35.60",
+        "x": 35,
+        "y": 60,
+        "width": 50,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-01.35.80",
+        "x": 35,
+        "y": 80,
+        "width": 50,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-01.35.100",
+        "x": 35,
+        "y": 100,
+        "width": 50,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-01.35.120",
+        "x": 35,
+        "y": 120,
+        "width": 50,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-01.86.0",
+        "x": 86,
+        "y": 0,
+        "width": 49,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-01.86.20",
+        "x": 86,
+        "y": 20,
+        "width": 49,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-01.86.40",
+        "x": 86,
+        "y": 40,
+        "width": 49,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-01.86.60",
+        "x": 86,
+        "y": 60,
+        "width": 49,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-01.86.80",
+        "x": 86,
+        "y": 80,
+        "width": 49,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-01.86.100",
+        "x": 86,
+        "y": 100,
+        "width": 49,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-01.86.120",
+        "x": 86,
+        "y": 120,
+        "width": 49,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.215-01.86.140",
+        "x": 86,
+        "y": 140,
+        "width": 49,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      }
+    ]
+  },
+  "248-02.png": {
+    "archive_member": 248,
+    "page": 2,
+    "width": 256,
+    "height": 256,
+    "labels": [
+      {
+        "id": "atlas.248-02.0.0",
+        "x": 0,
+        "y": 0,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-02.0.20",
+        "x": 0,
+        "y": 20,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-02.0.40",
+        "x": 0,
+        "y": 40,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-02.0.60",
+        "x": 0,
+        "y": 60,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-02.0.80",
+        "x": 0,
+        "y": 80,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-02.0.100",
+        "x": 0,
+        "y": 100,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-02.0.120",
+        "x": 0,
+        "y": 120,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-02.48.0",
+        "x": 48,
+        "y": 0,
+        "width": 94,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-02.48.20",
+        "x": 48,
+        "y": 20,
+        "width": 94,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-02.48.40",
+        "x": 48,
+        "y": 40,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-02.48.60",
+        "x": 48,
+        "y": 60,
+        "width": 21,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-02.48.80",
+        "x": 48,
+        "y": 80,
+        "width": 21,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-02.71.80",
+        "x": 71,
+        "y": 80,
+        "width": 26,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-02.71.100",
+        "x": 71,
+        "y": 100,
+        "width": 26,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-02.48.120",
+        "x": 48,
+        "y": 120,
+        "width": 49,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-02.0.140",
+        "x": 0,
+        "y": 140,
+        "width": 121,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-02.101.40",
+        "x": 101,
+        "y": 40,
+        "width": 23,
+        "height": 14,
+        "align": "center",
+        "font_size": 11,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-02.101.54",
+        "x": 101,
+        "y": 54,
+        "width": 23,
+        "height": 14,
+        "align": "center",
+        "font_size": 11,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-02.101.68",
+        "x": 101,
+        "y": 68,
+        "width": 23,
+        "height": 14,
+        "align": "center",
+        "font_size": 11,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-02.101.82",
+        "x": 101,
+        "y": 82,
+        "width": 23,
+        "height": 14,
+        "align": "center",
+        "font_size": 11,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-02.101.96",
+        "x": 101,
+        "y": 96,
+        "width": 23,
+        "height": 14,
+        "align": "center",
+        "font_size": 11,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-02.101.110",
+        "x": 101,
+        "y": 110,
+        "width": 23,
+        "height": 14,
+        "align": "center",
+        "font_size": 11,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-02.124.40",
+        "x": 124,
+        "y": 40,
+        "width": 28,
+        "height": 14,
+        "align": "center",
+        "font_size": 11,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-02.124.54",
+        "x": 124,
+        "y": 54,
+        "width": 28,
+        "height": 14,
+        "align": "center",
+        "font_size": 11,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-02.124.68",
+        "x": 124,
+        "y": 68,
+        "width": 28,
+        "height": 14,
+        "align": "center",
+        "font_size": 11,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-02.124.82",
+        "x": 124,
+        "y": 82,
+        "width": 28,
+        "height": 14,
+        "align": "center",
+        "font_size": 11,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-02.124.96",
+        "x": 124,
+        "y": 96,
+        "width": 28,
+        "height": 14,
+        "align": "center",
+        "font_size": 11,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-02.124.110",
+        "x": 124,
+        "y": 110,
+        "width": 28,
+        "height": 14,
+        "align": "center",
+        "font_size": 11,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-02.124.124",
+        "x": 124,
+        "y": 124,
+        "width": 28,
+        "height": 14,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-02.124.138",
+        "x": 124,
+        "y": 138,
+        "width": 28,
+        "height": 14,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      }
+    ]
+  },
+  "248-01.png": {
+    "archive_member": 248,
+    "page": 1,
+    "width": 512,
+    "height": 256,
+    "labels": [
+      {
+        "id": "atlas.248-01.0.0",
+        "x": 0,
+        "y": 0,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-01.48.0",
+        "x": 48,
+        "y": 0,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-01.96.0",
+        "x": 96,
+        "y": 0,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-01.144.0",
+        "x": 144,
+        "y": 0,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-01.192.0",
+        "x": 192,
+        "y": 0,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-01.240.0",
+        "x": 240,
+        "y": 0,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-01.288.0",
+        "x": 288,
+        "y": 0,
+        "width": 24,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-01.0.20",
+        "x": 0,
+        "y": 20,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-01.48.20",
+        "x": 48,
+        "y": 20,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-01.96.20",
+        "x": 96,
+        "y": 20,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-01.144.20",
+        "x": 144,
+        "y": 20,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-01.192.20",
+        "x": 192,
+        "y": 20,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-01.240.20",
+        "x": 240,
+        "y": 20,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-01.288.20",
+        "x": 288,
+        "y": 20,
+        "width": 24,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-01.0.40",
+        "x": 0,
+        "y": 40,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-01.48.40",
+        "x": 48,
+        "y": 40,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-01.96.40",
+        "x": 96,
+        "y": 40,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-01.144.40",
+        "x": 144,
+        "y": 40,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-01.192.40",
+        "x": 192,
+        "y": 40,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-01.240.40",
+        "x": 240,
+        "y": 40,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-01.288.40",
+        "x": 288,
+        "y": 40,
+        "width": 24,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-01.0.60",
+        "x": 0,
+        "y": 60,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-01.48.60",
+        "x": 48,
+        "y": 60,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-01.96.60",
+        "x": 96,
+        "y": 60,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-01.144.60",
+        "x": 144,
+        "y": 60,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-01.192.60",
+        "x": 192,
+        "y": 60,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-01.240.60",
+        "x": 240,
+        "y": 60,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-01.288.60",
+        "x": 288,
+        "y": 60,
+        "width": 24,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-01.0.80",
+        "x": 0,
+        "y": 80,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-01.48.80",
+        "x": 48,
+        "y": 80,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-01.96.80",
+        "x": 96,
+        "y": 80,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-01.144.80",
+        "x": 144,
+        "y": 80,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-01.192.80",
+        "x": 192,
+        "y": 80,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-01.240.80",
+        "x": 240,
+        "y": 80,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-01.288.80",
+        "x": 288,
+        "y": 80,
+        "width": 24,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-01.0.100",
+        "x": 0,
+        "y": 100,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-01.48.100",
+        "x": 48,
+        "y": 100,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-01.96.100",
+        "x": 96,
+        "y": 100,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-01.144.100",
+        "x": 144,
+        "y": 100,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-01.192.100",
+        "x": 192,
+        "y": 100,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-01.240.100",
+        "x": 240,
+        "y": 100,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-01.0.120",
+        "x": 0,
+        "y": 120,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-01.48.120",
+        "x": 48,
+        "y": 120,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-01.96.120",
+        "x": 96,
+        "y": 120,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-01.144.120",
+        "x": 144,
+        "y": 120,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-01.192.120",
+        "x": 192,
+        "y": 120,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-01.240.120",
+        "x": 240,
+        "y": 120,
+        "width": 48,
+        "height": 16,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-01.0.140",
+        "x": 0,
+        "y": 140,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-01.48.140",
+        "x": 48,
+        "y": 140,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-01.96.140",
+        "x": 96,
+        "y": 140,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-01.144.140",
+        "x": 144,
+        "y": 140,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-01.192.140",
+        "x": 192,
+        "y": 140,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-01.240.136",
+        "x": 240,
+        "y": 136,
+        "width": 24,
+        "height": 17,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-01.264.136",
+        "x": 264,
+        "y": 136,
+        "width": 24,
+        "height": 17,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-01.288.136",
+        "x": 288,
+        "y": 136,
+        "width": 24,
+        "height": 17,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      }
+    ],
+    "all_visible_pixels_are_text": true
+  },
+  "248-08.png": {
+    "archive_member": 248,
+    "page": 8,
+    "width": 512,
+    "height": 256,
+    "labels": [
+      {
+        "id": "atlas.248-08.0.0",
+        "x": 0,
+        "y": 0,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-08.48.0",
+        "x": 48,
+        "y": 0,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-08.96.0",
+        "x": 96,
+        "y": 0,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-08.144.0",
+        "x": 144,
+        "y": 0,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-08.192.0",
+        "x": 192,
+        "y": 0,
+        "width": 34,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-08.226.0",
+        "x": 226,
+        "y": 0,
+        "width": 49,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-08.0.20",
+        "x": 0,
+        "y": 20,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-08.48.20",
+        "x": 48,
+        "y": 20,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-08.96.20",
+        "x": 96,
+        "y": 20,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-08.144.20",
+        "x": 144,
+        "y": 20,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-08.192.20",
+        "x": 192,
+        "y": 20,
+        "width": 34,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-08.226.20",
+        "x": 226,
+        "y": 20,
+        "width": 49,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-08.0.40",
+        "x": 0,
+        "y": 40,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-08.48.40",
+        "x": 48,
+        "y": 40,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-08.96.40",
+        "x": 96,
+        "y": 40,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-08.144.40",
+        "x": 144,
+        "y": 40,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-08.192.40",
+        "x": 192,
+        "y": 40,
+        "width": 34,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-08.226.40",
+        "x": 226,
+        "y": 40,
+        "width": 49,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-08.0.60",
+        "x": 0,
+        "y": 60,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-08.48.60",
+        "x": 48,
+        "y": 60,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-08.96.60",
+        "x": 96,
+        "y": 60,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-08.144.60",
+        "x": 144,
+        "y": 60,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-08.192.60",
+        "x": 192,
+        "y": 60,
+        "width": 34,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-08.226.60",
+        "x": 226,
+        "y": 60,
+        "width": 49,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-08.0.80",
+        "x": 0,
+        "y": 80,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-08.48.80",
+        "x": 48,
+        "y": 80,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-08.96.80",
+        "x": 96,
+        "y": 80,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-08.144.80",
+        "x": 144,
+        "y": 80,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-08.192.80",
+        "x": 192,
+        "y": 80,
+        "width": 34,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-08.226.80",
+        "x": 226,
+        "y": 80,
+        "width": 49,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-08.0.100",
+        "x": 0,
+        "y": 100,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-08.48.100",
+        "x": 48,
+        "y": 100,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-08.96.100",
+        "x": 96,
+        "y": 100,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-08.144.100",
+        "x": 144,
+        "y": 100,
+        "width": 34,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-08.0.120",
+        "x": 0,
+        "y": 120,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-08.48.120",
+        "x": 48,
+        "y": 120,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-08.96.120",
+        "x": 96,
+        "y": 120,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-08.144.120",
+        "x": 144,
+        "y": 120,
+        "width": 34,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-08.0.140",
+        "x": 0,
+        "y": 140,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-08.48.140",
+        "x": 48,
+        "y": 140,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-08.96.140",
+        "x": 96,
+        "y": 140,
+        "width": 48,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-08.144.140",
+        "x": 144,
+        "y": 140,
+        "width": 34,
+        "height": 20,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 7,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-08.253.101",
+        "x": 253,
+        "y": 101,
+        "width": 47,
+        "height": 19,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "ink": [
+          39,
+          63,
+          2,
+          224
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          108
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "atlas.248-08.180.102",
+        "x": 180,
+        "y": 102,
+        "width": 71,
+        "height": 17,
+        "align": "center",
+        "font_size": 13,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 248,
+        "color": "#435518",
+        "max_lines": 1,
+        "padding": 1
+      }
+    ]
+  },
+  "248-03.png": {
+    "archive_member": 248,
+    "page": 3,
+    "width": 512,
+    "height": 512,
+    "labels": [
+      {
+        "id": "atlas.248-03.3.1",
+        "x": 3,
+        "y": 1,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 44,
+        "color": "#c5c6c6",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.3.1",
+        "x": 51,
+        "y": 1,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 92,
+        "color": "#38520b",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.3.15",
+        "x": 3,
+        "y": 15,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 44,
+        "color": "#c5c6c6",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.3.15",
+        "x": 51,
+        "y": 15,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 92,
+        "color": "#38520b",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.3.29",
+        "x": 3,
+        "y": 29,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 44,
+        "color": "#c5c6c6",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.3.29",
+        "x": 51,
+        "y": 29,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 92,
+        "color": "#38520b",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.3.43",
+        "x": 3,
+        "y": 43,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 44,
+        "color": "#c5c6c6",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.3.43",
+        "x": 51,
+        "y": 43,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 92,
+        "color": "#38520b",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.3.57",
+        "x": 3,
+        "y": 57,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 44,
+        "color": "#c5c6c6",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.3.57",
+        "x": 51,
+        "y": 57,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 92,
+        "color": "#38520b",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.3.71",
+        "x": 3,
+        "y": 71,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 44,
+        "color": "#c5c6c6",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.3.71",
+        "x": 51,
+        "y": 71,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 92,
+        "color": "#38520b",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.3.85",
+        "x": 3,
+        "y": 85,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 44,
+        "color": "#c5c6c6",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.3.85",
+        "x": 51,
+        "y": 85,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 92,
+        "color": "#38520b",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.3.99",
+        "x": 3,
+        "y": 99,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 44,
+        "color": "#c5c6c6",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.3.99",
+        "x": 51,
+        "y": 99,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 92,
+        "color": "#38520b",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.3.113",
+        "x": 3,
+        "y": 113,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 44,
+        "color": "#c5c6c6",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.3.113",
+        "x": 51,
+        "y": 113,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 92,
+        "color": "#38520b",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.3.127",
+        "x": 3,
+        "y": 127,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 44,
+        "color": "#c5c6c6",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.3.127",
+        "x": 51,
+        "y": 127,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 92,
+        "color": "#38520b",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.3.141",
+        "x": 3,
+        "y": 141,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 44,
+        "color": "#c5c6c6",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.3.141",
+        "x": 51,
+        "y": 141,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 92,
+        "color": "#38520b",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.3.155",
+        "x": 3,
+        "y": 155,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 44,
+        "color": "#c5c6c6",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.3.155",
+        "x": 51,
+        "y": 155,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 92,
+        "color": "#38520b",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.3.169",
+        "x": 3,
+        "y": 169,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 44,
+        "color": "#c5c6c6",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.3.169",
+        "x": 51,
+        "y": 169,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 92,
+        "color": "#38520b",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.3.183",
+        "x": 3,
+        "y": 183,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 44,
+        "color": "#c5c6c6",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.3.183",
+        "x": 51,
+        "y": 183,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 92,
+        "color": "#38520b",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.3.197",
+        "x": 3,
+        "y": 197,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 44,
+        "color": "#c5c6c6",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.3.197",
+        "x": 51,
+        "y": 197,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 92,
+        "color": "#38520b",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.3.211",
+        "x": 3,
+        "y": 211,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 44,
+        "color": "#c5c6c6",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.3.211",
+        "x": 51,
+        "y": 211,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 92,
+        "color": "#38520b",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.3.225",
+        "x": 3,
+        "y": 225,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 44,
+        "color": "#c5c6c6",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.3.225",
+        "x": 51,
+        "y": 225,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 92,
+        "color": "#38520b",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.3.239",
+        "x": 3,
+        "y": 239,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 44,
+        "color": "#c5c6c6",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.3.239",
+        "x": 51,
+        "y": 239,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 92,
+        "color": "#38520b",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.3.253",
+        "x": 3,
+        "y": 253,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 44,
+        "color": "#c5c6c6",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.3.253",
+        "x": 51,
+        "y": 253,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 92,
+        "color": "#38520b",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.99.1",
+        "x": 99,
+        "y": 1,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 140,
+        "color": "#c5c6c6",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.99.1",
+        "x": 147,
+        "y": 1,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 188,
+        "color": "#38520b",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.99.15",
+        "x": 99,
+        "y": 15,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 140,
+        "color": "#c5c6c6",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.99.15",
+        "x": 147,
+        "y": 15,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 188,
+        "color": "#38520b",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.99.29",
+        "x": 99,
+        "y": 29,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 140,
+        "color": "#c5c6c6",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.99.29",
+        "x": 147,
+        "y": 29,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 188,
+        "color": "#38520b",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.99.43",
+        "x": 99,
+        "y": 43,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 140,
+        "color": "#c5c6c6",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.99.43",
+        "x": 147,
+        "y": 43,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 188,
+        "color": "#38520b",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.99.57",
+        "x": 99,
+        "y": 57,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 140,
+        "color": "#c5c6c6",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.99.57",
+        "x": 147,
+        "y": 57,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 188,
+        "color": "#38520b",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.99.71",
+        "x": 99,
+        "y": 71,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 140,
+        "color": "#c5c6c6",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.99.71",
+        "x": 147,
+        "y": 71,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 188,
+        "color": "#38520b",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.99.85",
+        "x": 99,
+        "y": 85,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 140,
+        "color": "#c5c6c6",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.99.85",
+        "x": 147,
+        "y": 85,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 188,
+        "color": "#38520b",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.99.99",
+        "x": 99,
+        "y": 99,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 140,
+        "color": "#c5c6c6",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.99.99",
+        "x": 147,
+        "y": 99,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 188,
+        "color": "#38520b",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.99.113",
+        "x": 99,
+        "y": 113,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 140,
+        "color": "#c5c6c6",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.99.113",
+        "x": 147,
+        "y": 113,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 188,
+        "color": "#38520b",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.99.127",
+        "x": 99,
+        "y": 127,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 140,
+        "color": "#c5c6c6",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.99.127",
+        "x": 147,
+        "y": 127,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 188,
+        "color": "#38520b",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.99.141",
+        "x": 99,
+        "y": 141,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 140,
+        "color": "#c5c6c6",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.99.141",
+        "x": 147,
+        "y": 141,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 188,
+        "color": "#38520b",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.99.155",
+        "x": 99,
+        "y": 155,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 140,
+        "color": "#c5c6c6",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.99.155",
+        "x": 147,
+        "y": 155,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 188,
+        "color": "#38520b",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.99.169",
+        "x": 99,
+        "y": 169,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 140,
+        "color": "#c5c6c6",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.99.169",
+        "x": 147,
+        "y": 169,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 188,
+        "color": "#38520b",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.99.183",
+        "x": 99,
+        "y": 183,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 140,
+        "color": "#c5c6c6",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.99.183",
+        "x": 147,
+        "y": 183,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 188,
+        "color": "#38520b",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.99.197",
+        "x": 99,
+        "y": 197,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 140,
+        "color": "#c5c6c6",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.99.197",
+        "x": 147,
+        "y": 197,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 188,
+        "color": "#38520b",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.99.211",
+        "x": 99,
+        "y": 211,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 140,
+        "color": "#c5c6c6",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.99.211",
+        "x": 147,
+        "y": 211,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 188,
+        "color": "#38520b",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.99.225",
+        "x": 99,
+        "y": 225,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 140,
+        "color": "#c5c6c6",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.99.225",
+        "x": 147,
+        "y": 225,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 188,
+        "color": "#38520b",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.99.239",
+        "x": 99,
+        "y": 239,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 140,
+        "color": "#c5c6c6",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.99.239",
+        "x": 147,
+        "y": 239,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 188,
+        "color": "#38520b",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.195.1",
+        "x": 195,
+        "y": 1,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 236,
+        "color": "#c5c6c6",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.195.1",
+        "x": 243,
+        "y": 1,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 284,
+        "color": "#38520b",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.195.15",
+        "x": 195,
+        "y": 15,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 236,
+        "color": "#c5c6c6",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.195.15",
+        "x": 243,
+        "y": 15,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 284,
+        "color": "#38520b",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.195.29",
+        "x": 195,
+        "y": 29,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 236,
+        "color": "#c5c6c6",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.195.29",
+        "x": 243,
+        "y": 29,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 284,
+        "color": "#38520b",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.195.43",
+        "x": 195,
+        "y": 43,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 236,
+        "color": "#c5c6c6",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.195.43",
+        "x": 243,
+        "y": 43,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 284,
+        "color": "#38520b",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.195.57",
+        "x": 195,
+        "y": 57,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 236,
+        "color": "#c5c6c6",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.195.57",
+        "x": 243,
+        "y": 57,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 284,
+        "color": "#38520b",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.195.71",
+        "x": 195,
+        "y": 71,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 236,
+        "color": "#c5c6c6",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.195.71",
+        "x": 243,
+        "y": 71,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 284,
+        "color": "#38520b",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.195.85",
+        "x": 195,
+        "y": 85,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 236,
+        "color": "#c5c6c6",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.195.85",
+        "x": 243,
+        "y": 85,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 284,
+        "color": "#38520b",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.195.99",
+        "x": 195,
+        "y": 99,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 236,
+        "color": "#c5c6c6",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.195.99",
+        "x": 243,
+        "y": 99,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 284,
+        "color": "#38520b",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.195.113",
+        "x": 195,
+        "y": 113,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 236,
+        "color": "#c5c6c6",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.195.113",
+        "x": 243,
+        "y": 113,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 284,
+        "color": "#38520b",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.195.127",
+        "x": 195,
+        "y": 127,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 236,
+        "color": "#c5c6c6",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.195.127",
+        "x": 243,
+        "y": 127,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 284,
+        "color": "#38520b",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.195.141",
+        "x": 195,
+        "y": 141,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 236,
+        "color": "#c5c6c6",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.195.141",
+        "x": 243,
+        "y": 141,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 284,
+        "color": "#38520b",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.195.155",
+        "x": 195,
+        "y": 155,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 236,
+        "color": "#c5c6c6",
+        "max_lines": 1,
+        "padding": 1
+      },
+      {
+        "id": "atlas.248-03.195.155",
+        "x": 243,
+        "y": 155,
+        "width": 42,
+        "height": 12,
+        "align": "center",
+        "font_size": 10,
+        "minimum_size": 8,
+        "stroke": 1,
+        "sample_x": 284,
+        "color": "#38520b",
+        "max_lines": 1,
+        "padding": 1
+      }
+    ]
+  }
+}

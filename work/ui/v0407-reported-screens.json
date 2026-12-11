@@ -1,0 +1,19 @@
+{
+  "build": "0.4.7",
+  "framebuffer_width": 960,
+  "framebuffer_height": 544,
+  "screens": {
+    "runs/v0407-story-load.png": [
+      {"id": "choice.no", "x": 409, "y": 326, "width": 53, "height": 32, "member": 286, "page": 1},
+      {"id": "choice.yes", "x": 525, "y": 326, "width": 66, "height": 33, "member": 286, "page": 1},
+      {"id": "story_load.confirm", "x": 50, "y": 393, "width": 421, "height": 32, "elf_offset": "460fec"}
+    ],
+    "runs/v0407-bonuses-menu.png": [
+      {"id": "bonuses.claim", "x": 259, "y": 236, "width": 273, "height": 28, "elf_offset": "479d28"},
+      {"id": "bonuses.special", "x": 260, "y": 276, "width": 415, "height": 28, "elf_offset": "479d3c"}
+    ],
+    "runs/v0407-edit-check.png": [
+      {"id": "edit.check_data", "x": 50, "y": 394, "width": 304, "height": 32, "elf_offset": "467bbc"}
+    ]
+  }
+}

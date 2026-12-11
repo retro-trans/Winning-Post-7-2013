@@ -1,0 +1,72 @@
+{
+  "source_width": 960,
+  "source_height": 544,
+  "psp_width": 480,
+  "psp_height": 272,
+  "screens": {
+    "original-no-system-data.png": [
+      {"id": "startup.missing_data.message", "x": 23, "y": 383, "width": 912, "height": 147, "elf_offset": "46112c"}
+    ],
+    "fixed-width-no-system-data.png": [
+      {"id": "startup.missing_data.line", "x": 57, "y": 394, "width": 408, "height": 29}
+    ],
+    "v0.1.0-no-system-data.png": [
+      {"id": "startup.missing_data.line", "x": 57, "y": 394, "width": 303, "height": 29}
+    ],
+    "v0.1.0-create-system-data.png": [
+      {"id": "startup.create_data.message", "x": 23, "y": 383, "width": 912, "height": 147, "elf_offset": "4611c8"},
+      {"id": "startup.create_data.buttons", "x": 351, "y": 316, "width": 259, "height": 56, "status": "Japanese graphic or alternate rendering path"}
+    ],
+    "original-opening-caption.png": [
+      {"id": "opening.genre_caption", "x": 249, "y": 239, "width": 458, "height": 48, "status": "Japanese video caption"}
+    ],
+    "v0.1.0-title.png": [
+      {"id": "title.genre", "x": 483, "y": 50, "width": 171, "height": 25, "status": "Japanese title graphic"}
+    ],
+    "v0.1.0-main-menu.png": [
+      {"id": "title.menu.continue", "x": 447, "y": 66, "width": 145, "height": 41},
+      {"id": "title.menu.new_game", "x": 475, "y": 138, "width": 142, "height": 36},
+      {"id": "title.menu.versus", "x": 500, "y": 207, "width": 174, "height": 38},
+      {"id": "title.menu.edit", "x": 529, "y": 278, "width": 172, "height": 36},
+      {"id": "title.menu.options", "x": 547, "y": 345, "width": 176, "height": 42}
+    ],
+    "v0.1.1-new-game-intro.png": [
+      {"id": "new_game.intro.dialog", "x": 23, "y": 383, "width": 912, "height": 147, "message_row": "B60.076"},
+      {"id": "new_game.intro.speaker_nameplate", "x": 650, "y": 337, "width": 212, "height": 39, "status": "Japanese nameplate"}
+    ],
+    "v0.1.2-edit-mode.png": [
+      {"id": "new_game.edit_mode.dialog", "x": 23, "y": 383, "width": 912, "height": 147, "message_row": "B60.077"}
+    ],
+    "v0.1.2-continue-setup.png": [
+      {"id": "new_game.continue.dialog", "x": 23, "y": 383, "width": 912, "height": 147, "message_row": "B60.078"},
+      {"id": "new_game.continue.buttons", "x": 351, "y": 316, "width": 259, "height": 56, "status": "Japanese labels"}
+    ],
+    "v0.1.2-scenarios.png": [
+      {"id": "new_game.scenarios.dialog", "x": 23, "y": 383, "width": 912, "height": 147, "message_row": "B60.079"}
+    ],
+    "v0.1.2-owner-type.png": [
+      {"id": "new_game.owner_type.dialog", "x": 23, "y": 383, "width": 912, "height": 147, "message_row": "B60.080"}
+    ],
+    "v0.1.3-main-menu.png": [
+      {"id": "main.continue", "x": 446, "y": 70, "width": 129, "height": 32},
+      {"id": "main.new_game", "x": 473, "y": 141, "width": 135, "height": 31},
+      {"id": "main.versus", "x": 496, "y": 211, "width": 161, "height": 31},
+      {"id": "main.edit", "x": 523, "y": 281, "width": 57, "height": 31},
+      {"id": "main.options", "x": 545, "y": 347, "width": 117, "height": 36}
+    ],
+    "v0.1.3-options.png": [
+      {"id": "options.link_data", "x": 472, "y": 140, "width": 150, "height": 33},
+      {"id": "options.bonuses", "x": 496, "y": 211, "width": 137, "height": 33},
+      {"id": "options.install", "x": 523, "y": 280, "width": 125, "height": 33}
+    ],
+    "v0.1.3-draft-preview.png": [
+      {"id": "preview.setup.1983_narration", "x": 23, "y": 383, "width": 912, "height": 147, "message_row": "B60.128"}
+    ],
+    "runs/v0392-autosave.png": [
+      {"id": "startup.autosave_notice", "x": 105, "y": 116, "width": 425, "height": 188, "message_row": "B60.035"}
+    ],
+    "runs/v013-boot-next.png": [
+      {"id": "startup.autosave_notice", "x": 103, "y": 116, "width": 747, "height": 185, "message_row": "B60.035", "status": "Japanese reference screen"}
+    ]
+  }
+}

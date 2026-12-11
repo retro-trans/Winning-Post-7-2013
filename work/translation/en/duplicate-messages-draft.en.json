@@ -1,0 +1,614 @@
+{
+  "B08.292": {
+    "2": "Oh, ",
+    "11": "hello, ",
+    "17": "Isaka."
+  },
+  "B08.401": {
+    "11": ", ",
+    "18": " put on a show to win last week's ",
+    "30": "!",
+    "48": "The winner of last week's ",
+    "58": " was ",
+    "70": "!"
+  },
+  "B08.403": {
+    "11": ", ",
+    "18": " put on a show to win last week's ",
+    "30": "!",
+    "48": "The winner of last week's ",
+    "58": " was our old friend ",
+    "72": "!"
+  },
+  "B08.405": {
+    "11": ", ",
+    "18": " put on a show to win last week's ",
+    "30": "!",
+    "48": "And the winner of last week's ",
+    "58": " was none other than ",
+    "72": "!"
+  },
+  "B08.407": {
+    "8": "I see.",
+    "21": " still has more to show us, I hope.",
+    "48": "I see.",
+    "58": "I'll keep an eye on ",
+    "68": "."
+  },
+  "B10.024": {
+    "8": "This horse looks quite easy to handle.",
+    "36": "This horse seems to have a fairly willing temperament."
+  },
+  "B10.025": {
+    "8": "I don't see any trouble with the horse's temperament.",
+    "38": "There don't appear to be any problems with the horse's temperament."
+  },
+  "B10.026": {
+    "8": "This horse looks like he could be a little hot-tempered.",
+    "40": "The horse's temperament may be a little difficult."
+  },
+  "B10.132": {
+    "2": "Yes!"
+  },
+  "B10.335": {
+    "2": "Yes!"
+  },
+  "B20.188": {
+    "4": "Cancel ",
+    "14": "importing ",
+    "18": "Edit ",
+    "21": "data?"
+  },
+  "B20.251": {
+    "2": "Mark one horse nu",
+    "17": "mb",
+    "20": "er",
+    "24": " a",
+    "27": "s the key"
+  },
+  "B20.258": {
+    "2": "Mark two horse num",
+    "17": "b",
+    "20": "ers",
+    "24": " ",
+    "27": "as the keys."
+  },
+  "B26.069": {
+    "13": "America",
+    "19": "'s ",
+    "36": "Britain",
+    "43": "'s ",
+    "60": "Ireland",
+    "69": "'s ",
+    "86": "France",
+    "92": "'s ",
+    "107": "Hong Kong's ",
+    "128": "Oceania",
+    "135": "'s ",
+    "152": "Sing",
+    "160": "a",
+    "164": "pore",
+    "167": "'s ",
+    "183": "Hokkaido's ",
+    "203": "Urawa's ",
+    "223": "Oi's ",
+    "243": "Kasamatsu's ",
+    "263": "Kanazawa's ",
+    "283": "Hyogo's ",
+    "303": "Kawasaki's ",
+    "323": "Kochi's ",
+    "343": "Saga's ",
+    "363": "Takasaki's ",
+    "383": "Nagoya's ",
+    "405": "Funabashi's ",
+    "425": "Iwate's ",
+    "445": "Tochigi's "
+  },
+  "B26.070": {
+    "13": "America",
+    "19": "'s ",
+    "36": "Britain",
+    "43": "'s ",
+    "60": "Ireland",
+    "69": "'s ",
+    "86": "France",
+    "92": "'s ",
+    "107": "Hong Kong's ",
+    "128": "Oceania",
+    "135": "'s ",
+    "152": "Sing",
+    "160": "a",
+    "164": "pore",
+    "167": "'s ",
+    "183": "Hokkaido's ",
+    "203": "Urawa's ",
+    "223": "Oi's ",
+    "243": "Kasamatsu's ",
+    "263": "Kanazawa's ",
+    "283": "Hyogo's ",
+    "303": "Kawasaki's ",
+    "323": "Kochi's ",
+    "343": "Saga's ",
+    "363": "Takasaki's ",
+    "383": "Nagoya's ",
+    "405": "Funabashi's ",
+    "425": "Iwate's ",
+    "445": "Tochigi's "
+  },
+  "B26.071": {
+    "13": "America",
+    "19": "'s ",
+    "36": "Britain",
+    "43": "'s ",
+    "60": "Ireland",
+    "69": "'s ",
+    "86": "France",
+    "92": "'s ",
+    "107": "Hong Kong's ",
+    "128": "Oceania",
+    "135": "'s ",
+    "152": "Sing",
+    "160": "a",
+    "164": "pore",
+    "167": "'s ",
+    "183": "Hokkaido's ",
+    "203": "Urawa's ",
+    "223": "Oi's ",
+    "243": "Kasamatsu's ",
+    "263": "Kanazawa's ",
+    "283": "Hyogo's ",
+    "303": "Kawasaki's ",
+    "323": "Kochi's ",
+    "343": "Saga's ",
+    "363": "Takasaki's ",
+    "383": "Nagoya's ",
+    "405": "Funabashi's ",
+    "425": "Iwate's ",
+    "445": "Tochigi's "
+  },
+  "B29.063": {
+    "11": "Bay",
+    "29": "Dark bay",
+    "49": "Chestnut",
+    "67": "Dark chestnut",
+    "87": "Brown",
+    "107": "Black",
+    "125": "White",
+    "144": "Flaxen chestnut",
+    "157": "Gray"
+  },
+  "B31.011": {
+    "5": ", hello."
+  },
+  "B31.321": {
+    "2": "Hello, ",
+    "14": ", and ",
+    "23": "."
+  },
+  "B32.039": {
+    "2": "Hello, ",
+    "14": "."
+  },
+  "B32.215": {
+    "2": "Hello, ",
+    "14": ", and ",
+    "23": "."
+  },
+  "B32.232": {
+    "8": "Thanks.",
+    "21": "Thank you."
+  },
+  "B33.139": {
+    "11": ", ",
+    "18": " put on quite a show winning last week's ",
+    "30": "!",
+    "51": ", ",
+    "58": " ran beautifully to win last week's ",
+    "70": "!"
+  },
+  "B33.359": {
+    "2": "Hello, ",
+    "14": "."
+  },
+  "B33.405": {
+    "2": "Hello, ",
+    "14": "."
+  },
+  "B33.409": {
+    "11": ", ",
+    "18": " put on a show to win last week's ",
+    "30": "!",
+    "48": "The winner of last week's ",
+    "58": " was ",
+    "70": "!"
+  },
+  "B33.411": {
+    "11": ", ",
+    "18": " put on a show to win last week's ",
+    "30": "!",
+    "48": "The winner of last week's ",
+    "58": " was our old friend ",
+    "72": "!"
+  },
+  "B33.413": {
+    "11": ", ",
+    "18": " put on a show to win last week's ",
+    "30": "!",
+    "48": "And the winner of last week's ",
+    "58": " was none other than ",
+    "72": "!"
+  },
+  "B33.415": {
+    "8": "I see.",
+    "21": " still has more to show us, I hope.",
+    "48": "I see.",
+    "58": "I'll keep an eye on ",
+    "68": "."
+  },
+  "B34.038": {
+    "11": ", what's going on?",
+    "31": ", is something the matter?"
+  },
+  "B34.045": {
+    "2": "Hello, ",
+    "14": "."
+  },
+  "B34.081": {
+    "2": "Hello, ",
+    "14": "."
+  },
+  "B34.122": {
+    "2": "Hello, ",
+    "14": "."
+  },
+  "B34.163": {
+    "2": "Hello, ",
+    "14": "."
+  },
+  "B34.171": {
+    "8": "Oh, looks like we have a visitor.",
+    "32": "Oh, it looks like we have a visitor."
+  },
+  "B34.172": {
+    "2": "Hello, ",
+    "14": "."
+  },
+  "B34.180": {
+    "2": "Well, for the sake of ",
+    "20": "my betting, I hope that ",
+    "25": "horse puts in a good run ",
+    "48": "here in Japan next time.",
+    "65": "Well, I'll take my leave."
+  },
+  "B34.182": {
+    "11": " can keep doing us proud at home and abroad, I hope, ",
+    "54": ".",
+    "64": " has plenty more to show us, I hope, both at home and abroad, ",
+    "109": "."
+  },
+  "B34.184": {
+    "8": "Oh, looks like we have a visitor.",
+    "32": "Oh, it looks like we have a visitor."
+  },
+  "B34.185": {
+    "2": "Hello, ",
+    "14": "."
+  },
+  "B34.210": {
+    "8": "Oh, looks like we have a visitor.",
+    "32": "Oh, it looks like we have a visitor."
+  },
+  "B34.211": {
+    "2": "Hello, ",
+    "14": "."
+  },
+  "B34.223": {
+    "2": "Hello, ",
+    "14": "."
+  },
+  "B34.242": {
+    "11": ", what a run from ",
+    "27": " to win the ",
+    "34": " last week!",
+    "50": ", what a performance from ",
+    "66": " to win the ",
+    "73": " last week!"
+  },
+  "B34.259": {
+    "2": "Hello, ",
+    "14": "."
+  },
+  "B34.270": {
+    "8": "Oh, looks like we have a visitor.",
+    "32": "Oh, it looks like we have a visitor."
+  },
+  "B34.271": {
+    "2": "Hello, ",
+    "14": "."
+  },
+  "B34.285": {
+    "11": ", what a run from ",
+    "27": " to win the ",
+    "34": " last week!",
+    "50": ", what a performance from ",
+    "66": " to win the ",
+    "73": " last week!"
+  },
+  "B34.287": {
+    "8": "Oh, looks like we have a visitor.",
+    "32": "Oh, it looks like we have a visitor."
+  },
+  "B34.288": {
+    "2": "Hello, ",
+    "14": "."
+  },
+  "B34.310": {
+    "11": ", what a run from ",
+    "27": " to win the ",
+    "34": " last week!",
+    "50": ", what a performance from ",
+    "66": " to win the ",
+    "73": " last week!"
+  },
+  "B34.323": {
+    "11": ", what a run from ",
+    "27": " to win the ",
+    "34": " last week!",
+    "50": ", what a performance from ",
+    "66": " to win the ",
+    "73": " last week!"
+  },
+  "B34.335": {
+    "8": "Oh, looks like we have a visitor.",
+    "32": "Oh, it looks like we have a visitor."
+  },
+  "B34.336": {
+    "2": "Hello, ",
+    "14": "."
+  },
+  "B34.360": {
+    "8": "Oh, looks like we have a visitor.",
+    "32": "Oh, it looks like we have a visitor."
+  },
+  "B34.431": {
+    "8": "Oh, looks like we have a visitor.",
+    "32": "Oh, it looks like we have a visitor."
+  },
+  "B34.459": {
+    "8": "Oh, looks like we have a visitor.",
+    "32": "Oh, it looks like we have a visitor."
+  },
+  "B34.460": {
+    "2": "Hello, ",
+    "14": "."
+  },
+  "B34.474": {
+    "2": "Hello, ",
+    "14": "."
+  },
+  "B34.484": {
+    "11": " can keep doing us proud at home and abroad, I hope, ",
+    "54": ".",
+    "64": " has plenty more to show us, I hope, both at home and abroad, ",
+    "109": "."
+  },
+  "B35.010": {
+    "2": "Hello, ",
+    "14": "."
+  },
+  "B35.021": {
+    "2": "Hello, ",
+    "14": "."
+  },
+  "B35.118": {
+    "2": "Hello, ",
+    "14": "."
+  },
+  "B35.177": {
+    "2": "Hello, ",
+    "14": "."
+  },
+  "B35.202": {
+    "2": "Oh, Sakurako."
+  },
+  "B35.219": {
+    "2": "Oh, Sakurako."
+  },
+  "B35.225": {
+    "2": "Oh, Sakurako."
+  },
+  "B35.263": {
+    "2": "Well, I'll be on my way."
+  },
+  "B35.275": {
+    "2": "Oh, ",
+    "12": "Isa",
+    "18": "ka."
+  },
+  "B35.334": {
+    "2": "Oh, Sakurako."
+  },
+  "B35.348": {
+    "2": "Oh, Sakurako."
+  },
+  "B35.396": {
+    "5": ", hello."
+  },
+  "B35.431": {
+    "11": ", ",
+    "18": " put on a show to win last week's ",
+    "30": "!",
+    "48": "The winner of last week's ",
+    "58": " was ",
+    "70": "!"
+  },
+  "B35.433": {
+    "11": ", ",
+    "18": " put on a show to win last week's ",
+    "30": "!",
+    "48": "The winner of last week's ",
+    "58": " was our old friend ",
+    "72": "!"
+  },
+  "B35.435": {
+    "11": ", ",
+    "18": " put on a show to win last week's ",
+    "30": "!",
+    "48": "And the winner of last week's ",
+    "58": " was none other than ",
+    "72": "!"
+  },
+  "B35.437": {
+    "8": "I see.",
+    "21": " still has more to show us, I hope.",
+    "48": "I see.",
+    "58": "I'll keep an eye on ",
+    "68": "."
+  },
+  "B35.439": {
+    "20": "short distance",
+    "51": "mile",
+    "79": "middle distance",
+    "90": "long distance"
+  },
+  "B35.440": {
+    "17": "spri",
+    "25": "nter",
+    "47": "mi",
+    "52": "ler",
+    "72": "middle-distance horse",
+    "87": "sta",
+    "93": "yer"
+  },
+  "B35.441": {
+    "11": "Bay",
+    "29": "Dark bay",
+    "49": "Chestnut",
+    "67": "Dark chestnut",
+    "87": "Brown",
+    "107": "Black",
+    "125": "White",
+    "144": "Flaxen chestnut",
+    "157": "Gray"
+  },
+  "B36.233": {
+    "2": "Hello, ",
+    "14": "."
+  },
+  "B36.267": {
+    "8": "Thanks.",
+    "21": "Thank you."
+  },
+  "B36.271": {
+    "8": "Thanks.",
+    "21": "Thank you."
+  },
+  "B36.275": {
+    "8": "Thanks.",
+    "21": "Thank you."
+  },
+  "B36.279": {
+    "8": "Thanks.",
+    "21": "Thank you."
+  },
+  "B36.283": {
+    "8": "Thanks.",
+    "21": "Thank you."
+  },
+  "B36.287": {
+    "8": "Thanks.",
+    "21": "Thank you."
+  },
+  "B36.326": {
+    "5": ", hello."
+  },
+  "B38.017": {
+    "2": "Hello."
+  },
+  "B38.019": {
+    "2": "Hello."
+  },
+  "B39.529": {
+    "11": ", ",
+    "18": " put on a show to win last week's ",
+    "30": "!",
+    "48": "The winner of last week's ",
+    "58": " was ",
+    "70": "!"
+  },
+  "B39.531": {
+    "11": ", ",
+    "18": " put on a show to win last week's ",
+    "30": "!",
+    "48": "The winner of last week's ",
+    "58": " was our old friend ",
+    "72": "!"
+  },
+  "B39.533": {
+    "11": ", ",
+    "18": " put on a show to win last week's ",
+    "30": "!",
+    "48": "And the winner of last week's ",
+    "58": " was none other than ",
+    "72": "!"
+  },
+  "B39.535": {
+    "8": "I see.",
+    "21": " still has more to show us, I hope.",
+    "48": "I see.",
+    "58": "I'll keep an eye on ",
+    "68": "."
+  },
+  "B42.021": {
+    "2": "Hello, ",
+    "14": "."
+  },
+  "B43.204": {
+    "2": "Hello, ",
+    "14": "."
+  },
+  "B43.226": {
+    "5": ", hello."
+  },
+  "B44.099": {
+    "2": "Hello, ",
+    "14": "."
+  },
+  "B44.103": {
+    "2": "Hello, ",
+    "14": "."
+  },
+  "B44.162": {
+    "2": "Hello, ",
+    "14": "."
+  },
+  "B45.270": {
+    "5": ", hello."
+  },
+  "B59.089": {
+    "11": "Japanese ",
+    "30": "American ",
+    "49": "European ",
+    "61": "Ocea",
+    "68": "nian "
+  },
+  "B59.180": {
+    "2": "Hello, ",
+    "14": "."
+  },
+  "B59.224": {
+    "2": "Hello, ",
+    "14": "."
+  },
+  "B59.225": {
+    "2": "Hello."
+  },
+  "B59.341": {
+    "8": "Thanks.",
+    "21": "Thank you."
+  },
+  "B60.069": {
+    "8": "Is the %s district okay?",
+    "29": "Would you like the %s district?"
+  }
+}

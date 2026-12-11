@@ -1,0 +1,15 @@
+*.iso
+*.xdelta
+!/patches/WP7-2013-v0.4.24-HD-build-base.xdelta
+!/patches/Winning-Post-7-2013-English-v0.4.32-PPSSPP-HD.xdelta
+__pycache__/
+/.venv/
+/work/ui/*.png
+/incoming/*
+/work/emulator/
+/work/source/
+/work/output/
+/work/ui/runs/
+/work/ui/ftx/*.png
+/work/translation/*/*.json
+!/work/translation/*/*.en.json

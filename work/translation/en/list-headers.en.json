@@ -1,0 +1,17 @@
+{
+  "save.owner": "Owner",
+  "save.game_date": "Game Date",
+  "save.last_saved": "Last Saved",
+  "g1_jockey.jockey": "Jockey",
+  "g1_jockey.years_played": "Years Played",
+  "g1_jockey.month_week": "Mo/Wk",
+  "g1_jockey.rank": "Rank",
+  "g1_jockey.difficulty": "Difficulty",
+  "entry.run": "Run",
+  "entry.meeting": "Meeting",
+  "entry.race": "Race",
+  "entry.horse": "Horse",
+  "entry.weight": "Wt",
+  "entry.jockey": "Jockey",
+  "entry.status": "Status"
+}

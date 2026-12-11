@@ -1,0 +1,5 @@
+capstone==5.0.9
+Pillow==13.0.0
+websockets==15.0.1
+zstandard==0.25.0
+zopfli==0.4.3

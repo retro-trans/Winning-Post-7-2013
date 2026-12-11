@@ -1,0 +1,5 @@
+[
+  {"member": 228, "page": 1, "x": 160, "y": 0, "cell": [80, 20], "rows": ["trophies", "hall_of_fame", "course_records", "timeline", "sire_lines", "nicks", "dictionary", "finances"]},
+  {"member": 228, "page": 2, "x": 0, "y": 60, "cell": [80, 20], "rows": ["farms", "information", "auto_advance", "horse_bios", "legends_challenge"]},
+  {"member": 228, "page": 1, "x": 80, "y": 20, "cell": [80, 20], "rows": ["foals", "stallions", "broodmares", "owners", "jockeys", "trainers", "save", "load", "settings", "gallery", "silks", "auto_tack", "rotation", "quit"]}
+]

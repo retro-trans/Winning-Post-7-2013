@@ -1,0 +1,648 @@
+{
+  "251-00.png": {
+    "archive_member": 251,
+    "page": 0,
+    "width": 512,
+    "height": 512,
+    "labels": [
+      {
+        "id": "farm.short.base",
+        "x": 0,
+        "y": 0,
+        "width": 55,
+        "height": 13,
+        "font_size": 11,
+        "ink": [
+          76,
+          74,
+          31,
+          235
+        ],
+        "outline": [
+          182,
+          188,
+          132,
+          110
+        ],
+        "align": "left",
+        "stroke": 1
+      },
+      {
+        "id": "farm.short.pasture",
+        "x": 74,
+        "y": 0,
+        "width": 59,
+        "height": 13,
+        "font_size": 11,
+        "ink": [
+          76,
+          74,
+          31,
+          235
+        ],
+        "outline": [
+          182,
+          188,
+          132,
+          110
+        ],
+        "align": "left",
+        "stroke": 1
+      },
+      {
+        "id": "farm.short.hill",
+        "x": 150,
+        "y": 0,
+        "width": 70,
+        "height": 13,
+        "font_size": 11,
+        "ink": [
+          76,
+          74,
+          31,
+          235
+        ],
+        "outline": [
+          182,
+          188,
+          132,
+          110
+        ],
+        "align": "left",
+        "stroke": 1
+      },
+      {
+        "id": "farm.short.track",
+        "x": 229,
+        "y": 0,
+        "width": 76,
+        "height": 13,
+        "font_size": 11,
+        "ink": [
+          76,
+          74,
+          31,
+          235
+        ],
+        "outline": [
+          182,
+          188,
+          132,
+          110
+        ],
+        "align": "left",
+        "stroke": 1
+      },
+      {
+        "id": "farm.short.youngstock",
+        "x": 0,
+        "y": 13,
+        "width": 67,
+        "height": 13,
+        "font_size": 11,
+        "ink": [
+          76,
+          74,
+          31,
+          235
+        ],
+        "outline": [
+          182,
+          188,
+          132,
+          110
+        ],
+        "align": "left",
+        "stroke": 1
+      },
+      {
+        "id": "farm.short.stallion",
+        "x": 74,
+        "y": 13,
+        "width": 77,
+        "height": 13,
+        "font_size": 11,
+        "ink": [
+          76,
+          74,
+          31,
+          235
+        ],
+        "outline": [
+          182,
+          188,
+          132,
+          110
+        ],
+        "align": "left",
+        "stroke": 1
+      },
+      {
+        "id": "farm.short.rest",
+        "x": 151,
+        "y": 13,
+        "width": 77,
+        "height": 13,
+        "font_size": 11,
+        "ink": [
+          76,
+          74,
+          31,
+          235
+        ],
+        "outline": [
+          182,
+          188,
+          132,
+          110
+        ],
+        "align": "left",
+        "stroke": 1
+      },
+      {
+        "id": "farm.short.tourism",
+        "x": 229,
+        "y": 13,
+        "width": 70,
+        "height": 13,
+        "font_size": 11,
+        "ink": [
+          76,
+          74,
+          31,
+          235
+        ],
+        "outline": [
+          182,
+          188,
+          132,
+          110
+        ],
+        "align": "left",
+        "stroke": 1
+      },
+      {
+        "id": "farm.short.vet",
+        "x": 0,
+        "y": 26,
+        "width": 63,
+        "height": 13,
+        "font_size": 11,
+        "ink": [
+          76,
+          74,
+          31,
+          235
+        ],
+        "outline": [
+          182,
+          188,
+          132,
+          110
+        ],
+        "align": "left",
+        "stroke": 1
+      },
+      {
+        "id": "farm.short.spa",
+        "x": 74,
+        "y": 26,
+        "width": 68,
+        "height": 13,
+        "font_size": 11,
+        "ink": [
+          76,
+          74,
+          31,
+          235
+        ],
+        "outline": [
+          182,
+          188,
+          132,
+          110
+        ],
+        "align": "left",
+        "stroke": 1
+      },
+      {
+        "id": "farm.base",
+        "x": 0,
+        "y": 40,
+        "width": 86,
+        "height": 21,
+        "font_size": 15,
+        "ink": [
+          62,
+          69,
+          27,
+          255
+        ],
+        "outline": [
+          187,
+          197,
+          85,
+          200
+        ],
+        "align": "left",
+        "stroke": 1
+      },
+      {
+        "id": "farm.pasture",
+        "x": 122,
+        "y": 40,
+        "width": 58,
+        "height": 21,
+        "font_size": 15,
+        "ink": [
+          62,
+          69,
+          27,
+          255
+        ],
+        "outline": [
+          187,
+          197,
+          85,
+          200
+        ],
+        "align": "left",
+        "stroke": 1
+      },
+      {
+        "id": "farm.hill",
+        "x": 0,
+        "y": 61,
+        "width": 80,
+        "height": 21,
+        "font_size": 15,
+        "ink": [
+          62,
+          69,
+          27,
+          255
+        ],
+        "outline": [
+          187,
+          197,
+          85,
+          200
+        ],
+        "align": "left",
+        "stroke": 1
+      },
+      {
+        "id": "farm.track",
+        "x": 122,
+        "y": 61,
+        "width": 113,
+        "height": 21,
+        "font_size": 15,
+        "ink": [
+          62,
+          69,
+          27,
+          255
+        ],
+        "outline": [
+          187,
+          197,
+          85,
+          200
+        ],
+        "align": "left",
+        "stroke": 1
+      },
+      {
+        "id": "farm.youngstock",
+        "x": 0,
+        "y": 82,
+        "width": 111,
+        "height": 21,
+        "font_size": 15,
+        "ink": [
+          62,
+          69,
+          27,
+          255
+        ],
+        "outline": [
+          187,
+          197,
+          85,
+          200
+        ],
+        "align": "left",
+        "stroke": 1
+      },
+      {
+        "id": "farm.stallion",
+        "x": 122,
+        "y": 82,
+        "width": 114,
+        "height": 21,
+        "font_size": 15,
+        "ink": [
+          62,
+          69,
+          27,
+          255
+        ],
+        "outline": [
+          187,
+          197,
+          85,
+          200
+        ],
+        "align": "left",
+        "stroke": 1
+      },
+      {
+        "id": "farm.rest",
+        "x": 0,
+        "y": 103,
+        "width": 118,
+        "height": 20,
+        "font_size": 15,
+        "ink": [
+          62,
+          69,
+          27,
+          255
+        ],
+        "outline": [
+          187,
+          197,
+          85,
+          200
+        ],
+        "align": "left",
+        "stroke": 1
+      },
+      {
+        "id": "farm.tourism",
+        "x": 122,
+        "y": 103,
+        "width": 100,
+        "height": 20,
+        "font_size": 15,
+        "ink": [
+          62,
+          69,
+          27,
+          255
+        ],
+        "outline": [
+          187,
+          197,
+          85,
+          200
+        ],
+        "align": "left",
+        "stroke": 1
+      },
+      {
+        "id": "farm.vet",
+        "x": 0,
+        "y": 124,
+        "width": 96,
+        "height": 19,
+        "font_size": 15,
+        "ink": [
+          62,
+          69,
+          27,
+          255
+        ],
+        "outline": [
+          187,
+          197,
+          85,
+          200
+        ],
+        "align": "left",
+        "stroke": 1
+      },
+      {
+        "id": "farm.spa",
+        "x": 122,
+        "y": 124,
+        "width": 98,
+        "height": 19,
+        "font_size": 15,
+        "ink": [
+          62,
+          69,
+          27,
+          255
+        ],
+        "outline": [
+          187,
+          197,
+          85,
+          200
+        ],
+        "align": "left",
+        "stroke": 1
+      },
+      {
+        "id": "farm.japan",
+        "x": 0,
+        "y": 143,
+        "width": 34,
+        "height": 16,
+        "font_size": 12,
+        "ink": [
+          68,
+          67,
+          41,
+          246
+        ],
+        "outline": [
+          186,
+          183,
+          123,
+          95
+        ],
+        "align": "center",
+        "stroke": 0
+      },
+      {
+        "id": "farm.us",
+        "x": 34,
+        "y": 143,
+        "width": 30,
+        "height": 16,
+        "font_size": 12,
+        "ink": [
+          68,
+          67,
+          41,
+          246
+        ],
+        "outline": [
+          186,
+          183,
+          123,
+          95
+        ],
+        "align": "center",
+        "stroke": 0
+      },
+      {
+        "id": "farm.europe",
+        "x": 64,
+        "y": 143,
+        "width": 31,
+        "height": 16,
+        "font_size": 12,
+        "ink": [
+          68,
+          67,
+          41,
+          246
+        ],
+        "outline": [
+          186,
+          183,
+          123,
+          95
+        ],
+        "align": "center",
+        "stroke": 0
+      },
+      {
+        "id": "farm.club",
+        "x": 95,
+        "y": 143,
+        "width": 33,
+        "height": 16,
+        "font_size": 12,
+        "ink": [
+          68,
+          67,
+          41,
+          246
+        ],
+        "outline": [
+          186,
+          183,
+          123,
+          95
+        ],
+        "align": "center",
+        "stroke": 0
+      },
+      {
+        "id": "farm.building",
+        "x": 253,
+        "y": 43,
+        "width": 43,
+        "height": 15,
+        "sample_x": 252,
+        "font_size": 12,
+        "color": "#3b140e",
+        "padding": 0,
+        "max_lines": 1,
+        "align": "center"
+      },
+      {
+        "id": "farm.replacing",
+        "x": 253,
+        "y": 64,
+        "width": 43,
+        "height": 15,
+        "sample_x": 252,
+        "font_size": 12,
+        "color": "#3b140e",
+        "padding": 0,
+        "max_lines": 1,
+        "align": "center"
+      },
+      {
+        "id": "farm.complete",
+        "x": 131,
+        "y": 146,
+        "width": 13,
+        "height": 12,
+        "sample_x": 134,
+        "sample_y": 155,
+        "font_size": 9,
+        "color": "#702d20",
+        "padding": 0,
+        "max_lines": 1,
+        "align": "center"
+      },
+      {
+        "id": "farm.level",
+        "x": 13,
+        "y": 189,
+        "width": 98,
+        "height": 17,
+        "sample_x": 180,
+        "sample_y": 197,
+        "font_size": 13,
+        "color": "#3f4e12",
+        "padding": 1,
+        "max_lines": 1,
+        "align": "left"
+      },
+      {
+        "id": "farm.cost",
+        "x": 13,
+        "y": 207,
+        "width": 98,
+        "height": 17,
+        "sample_x": 180,
+        "sample_y": 215,
+        "font_size": 13,
+        "color": "#3f4e12",
+        "padding": 1,
+        "max_lines": 1,
+        "align": "left"
+      },
+      {
+        "id": "farm.duration",
+        "x": 13,
+        "y": 224,
+        "width": 98,
+        "height": 17,
+        "sample_x": 180,
+        "sample_y": 232,
+        "font_size": 13,
+        "color": "#3f4e12",
+        "padding": 1,
+        "max_lines": 1,
+        "align": "left"
+      },
+      {
+        "id": "farm.upkeep",
+        "x": 13,
+        "y": 241,
+        "width": 98,
+        "height": 17,
+        "sample_x": 180,
+        "sample_y": 249,
+        "font_size": 13,
+        "color": "#3f4e12",
+        "padding": 1,
+        "max_lines": 1,
+        "align": "left"
+      },
+      {
+        "id": "farm.description",
+        "x": 13,
+        "y": 258,
+        "width": 98,
+        "height": 17,
+        "sample_x": 180,
+        "sample_y": 266,
+        "font_size": 13,
+        "color": "#3f4e12",
+        "padding": 1,
+        "max_lines": 1,
+        "align": "left"
+      }
+    ]
+  }
+}

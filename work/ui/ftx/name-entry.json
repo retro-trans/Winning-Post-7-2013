@@ -1,0 +1,249 @@
+{
+  "033-00.png": {
+    "archive_member": 33,
+    "page": 0,
+    "width": 128,
+    "height": 256,
+    "labels": [
+      {
+        "id": "keyboard.katakana",
+        "x": 0,
+        "y": 0,
+        "width": 72,
+        "height": 18,
+        "ink": [
+          48,
+          39,
+          20,
+          255
+        ],
+        "outline": [
+          191,
+          184,
+          137,
+          200
+        ],
+        "font_size": 11,
+        "minimum_size": 8
+      },
+      {
+        "id": "keyboard.latin",
+        "x": 0,
+        "y": 18,
+        "width": 72,
+        "height": 18,
+        "ink": [
+          48,
+          39,
+          20,
+          255
+        ],
+        "outline": [
+          191,
+          184,
+          137,
+          200
+        ],
+        "font_size": 11,
+        "minimum_size": 8
+      },
+      {
+        "id": "keyboard.kanji",
+        "x": 0,
+        "y": 36,
+        "width": 72,
+        "height": 18,
+        "ink": [
+          48,
+          39,
+          20,
+          255
+        ],
+        "outline": [
+          191,
+          184,
+          137,
+          200
+        ],
+        "font_size": 11,
+        "minimum_size": 8
+      },
+      {
+        "id": "keyboard.hiragana",
+        "x": 0,
+        "y": 54,
+        "width": 72,
+        "height": 18,
+        "ink": [
+          48,
+          39,
+          20,
+          255
+        ],
+        "outline": [
+          191,
+          184,
+          137,
+          200
+        ],
+        "font_size": 11,
+        "minimum_size": 8
+      },
+      {
+        "id": "keyboard.reset",
+        "x": 0,
+        "y": 72,
+        "width": 72,
+        "height": 18,
+        "ink": [
+          48,
+          39,
+          20,
+          255
+        ],
+        "outline": [
+          191,
+          184,
+          137,
+          200
+        ],
+        "font_size": 11,
+        "minimum_size": 8
+      },
+      {
+        "id": "keyboard.kana_digits",
+        "x": 0,
+        "y": 90,
+        "width": 72,
+        "height": 18,
+        "ink": [
+          48,
+          39,
+          20,
+          255
+        ],
+        "outline": [
+          191,
+          184,
+          137,
+          200
+        ],
+        "font_size": 11,
+        "minimum_size": 8
+      },
+      {
+        "id": "keyboard.done",
+        "x": 0,
+        "y": 108,
+        "width": 72,
+        "height": 18,
+        "ink": [
+          48,
+          39,
+          20,
+          255
+        ],
+        "outline": [
+          191,
+          184,
+          137,
+          200
+        ],
+        "font_size": 11,
+        "minimum_size": 8
+      },
+      {
+        "id": "keyboard.auto",
+        "x": 0,
+        "y": 126,
+        "width": 72,
+        "height": 18,
+        "ink": [
+          48,
+          39,
+          20,
+          255
+        ],
+        "outline": [
+          191,
+          184,
+          137,
+          200
+        ],
+        "font_size": 11,
+        "minimum_size": 8
+      },
+      {
+        "id": "keyboard.voice",
+        "x": 0,
+        "y": 144,
+        "width": 72,
+        "height": 18,
+        "ink": [
+          48,
+          39,
+          20,
+          255
+        ],
+        "outline": [
+          191,
+          184,
+          137,
+          200
+        ],
+        "font_size": 11,
+        "minimum_size": 8
+      }
+    ]
+  },
+  "033-01.png": {
+    "archive_member": 33,
+    "page": 1,
+    "width": 128,
+    "height": 256,
+    "labels": [
+      {
+        "id": "keyboard.japanese",
+        "x": 0,
+        "y": 0,
+        "width": 72,
+        "height": 18,
+        "ink": [
+          48,
+          39,
+          20,
+          255
+        ],
+        "outline": [
+          191,
+          184,
+          137,
+          200
+        ],
+        "font_size": 11,
+        "minimum_size": 8
+      },
+      {
+        "id": "keyboard.done_alt",
+        "x": 0,
+        "y": 18,
+        "width": 72,
+        "height": 18,
+        "ink": [
+          48,
+          39,
+          20,
+          255
+        ],
+        "outline": [
+          191,
+          184,
+          137,
+          200
+        ],
+        "font_size": 11,
+        "minimum_size": 8
+      }
+    ]
+  }
+}

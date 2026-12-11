@@ -1,0 +1,63 @@
+[
+  {
+    "id": "startup.autosave_notice",
+    "screenshot": "work/ui/runs/20261204-150922-053969.png",
+    "x": 103,
+    "y": 114,
+    "width": 749,
+    "height": 190,
+    "framebuffer": [
+      960,
+      544
+    ],
+    "build": "0.3.88",
+    "catalog": "work/translation/en/startup-screen-draft.en.json",
+    "status": "English version verified at boot.",
+    "message_row": "B60.035",
+    "dialog_buffer": "0x08D06AC8",
+    "verified_in": "0.3.92",
+    "english_screenshot": "work/ui/runs/v0392-autosave.png"
+  },
+  {
+    "id": "new_game.guide_name",
+    "screenshot": "work/ui/runs/20261204-151005-669903.png",
+    "x": 691,
+    "y": 341,
+    "width": 125,
+    "height": 33,
+    "framebuffer": [
+      960,
+      544
+    ],
+    "secondary_bounds": {
+      "x": 277,
+      "y": 428,
+      "width": 125,
+      "height": 31
+    },
+    "build": "0.3.88",
+    "target": "Satsuki Yasuda",
+    "status": "English name verified in the welcome dialogue and portrait nameplate. The right edge extends beyond the plate artwork.",
+    "observed_ram_copies": [
+      "0x08CACA14",
+      "0x09FFF47C"
+    ],
+    "source_record": {
+      "table": "HU_SC.WP7 or HU_SC2.WP7",
+      "id": 2924,
+      "live_surname": "0x09178985",
+      "live_given_name": "0x0917898C",
+      "matching_members": [
+        406,
+        506
+      ]
+    },
+    "copy_trace": {
+      "caller_return": "0x08860384",
+      "copy_pc": "0x08BFE0AC",
+      "observed_in": "0.3.93"
+    },
+    "verified_in": "0.4.11",
+    "english_screenshot": "work/ui/runs/v0411-welcome.png"
+  }
+]

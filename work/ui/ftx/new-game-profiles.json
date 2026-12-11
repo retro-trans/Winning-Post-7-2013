@@ -1,0 +1,538 @@
+{
+  "132-02.png": {
+    "archive_member": 132,
+    "page": 2,
+    "width": 512,
+    "height": 512,
+    "labels": [
+      {
+        "id": "new_game.1984.secretary.2.name",
+        "x": 7,
+        "y": 4,
+        "width": 239,
+        "height": 19,
+        "sample_x": 251,
+        "font_size": 17,
+        "color": "#e8d5b4"
+      },
+      {
+        "id": "new_game.1984.secretary.2.details",
+        "x": 6,
+        "y": 31,
+        "width": 278,
+        "height": 122,
+        "sample_x": 282,
+        "font_size": 12,
+        "color": "#40230e",
+        "sample_y": 30,
+        "text_width": 151,
+        "minimum_size": 9
+      },
+      {
+        "id": "new_game.1984.secretary.2.biography",
+        "x": 6,
+        "y": 153,
+        "width": 278,
+        "height": 79,
+        "sample_x": 282,
+        "font_size": 11,
+        "color": "#40230e",
+        "sample_y": 150,
+        "text_width": 278,
+        "minimum_size": 8
+      }
+    ]
+  },
+  "132-03.png": {
+    "archive_member": 132,
+    "page": 3,
+    "width": 512,
+    "height": 512,
+    "labels": [
+      {
+        "id": "new_game.1984.secretary.3.name",
+        "x": 7,
+        "y": 4,
+        "width": 239,
+        "height": 19,
+        "sample_x": 251,
+        "font_size": 17,
+        "color": "#d5e2a8"
+      },
+      {
+        "id": "new_game.1984.secretary.3.details",
+        "x": 6,
+        "y": 31,
+        "width": 278,
+        "height": 122,
+        "sample_x": 282,
+        "font_size": 12,
+        "color": "#183408",
+        "sample_y": 30,
+        "text_width": 151,
+        "minimum_size": 9
+      },
+      {
+        "id": "new_game.1984.secretary.3.biography",
+        "x": 6,
+        "y": 153,
+        "width": 278,
+        "height": 79,
+        "sample_x": 282,
+        "font_size": 11,
+        "color": "#183408",
+        "sample_y": 150,
+        "text_width": 278,
+        "minimum_size": 8
+      }
+    ]
+  },
+  "132-04.png": {
+    "archive_member": 132,
+    "page": 4,
+    "width": 512,
+    "height": 512,
+    "labels": [
+      {
+        "id": "new_game.1984.secretary.4.name",
+        "x": 7,
+        "y": 4,
+        "width": 239,
+        "height": 19,
+        "sample_x": 251,
+        "font_size": 17,
+        "color": "#dde4fc"
+      },
+      {
+        "id": "new_game.1984.secretary.4.details",
+        "x": 6,
+        "y": 31,
+        "width": 278,
+        "height": 122,
+        "sample_x": 282,
+        "font_size": 12,
+        "color": "#25395f",
+        "sample_y": 30,
+        "text_width": 151,
+        "minimum_size": 9
+      },
+      {
+        "id": "new_game.1984.secretary.4.biography",
+        "x": 6,
+        "y": 153,
+        "width": 278,
+        "height": 79,
+        "sample_x": 282,
+        "font_size": 11,
+        "color": "#25395f",
+        "sample_y": 150,
+        "text_width": 278,
+        "minimum_size": 8
+      }
+    ]
+  },
+  "132-05.png": {
+    "archive_member": 132,
+    "page": 5,
+    "width": 512,
+    "height": 512,
+    "labels": [
+      {
+        "id": "new_game.1984.secretary.5.name",
+        "x": 7,
+        "y": 4,
+        "width": 239,
+        "height": 19,
+        "sample_x": 251,
+        "font_size": 17,
+        "color": "#ffe0ef"
+      },
+      {
+        "id": "new_game.1984.secretary.5.details",
+        "x": 6,
+        "y": 31,
+        "width": 278,
+        "height": 122,
+        "sample_x": 282,
+        "font_size": 12,
+        "color": "#771b4e",
+        "sample_y": 30,
+        "text_width": 151,
+        "minimum_size": 9
+      },
+      {
+        "id": "new_game.1984.secretary.5.biography",
+        "x": 6,
+        "y": 153,
+        "width": 278,
+        "height": 79,
+        "sample_x": 282,
+        "font_size": 11,
+        "color": "#771b4e",
+        "sample_y": 150,
+        "text_width": 278,
+        "minimum_size": 8
+      }
+    ]
+  },
+  "132-06.png": {
+    "archive_member": 132,
+    "page": 6,
+    "width": 512,
+    "height": 512,
+    "labels": [
+      {
+        "id": "new_game.1984.secretary.6.name",
+        "x": 7,
+        "y": 4,
+        "width": 239,
+        "height": 19,
+        "sample_x": 251,
+        "font_size": 17,
+        "color": "#d9faeb"
+      },
+      {
+        "id": "new_game.1984.secretary.6.details",
+        "x": 6,
+        "y": 31,
+        "width": 278,
+        "height": 122,
+        "sample_x": 282,
+        "font_size": 12,
+        "color": "#0d4f3b",
+        "sample_y": 30,
+        "text_width": 151,
+        "minimum_size": 9
+      },
+      {
+        "id": "new_game.1984.secretary.6.biography",
+        "x": 6,
+        "y": 153,
+        "width": 278,
+        "height": 79,
+        "sample_x": 282,
+        "font_size": 11,
+        "color": "#0d4f3b",
+        "sample_y": 150,
+        "text_width": 278,
+        "minimum_size": 8
+      }
+    ]
+  },
+  "132-07.png": {
+    "archive_member": 132,
+    "page": 7,
+    "width": 512,
+    "height": 256,
+    "labels": [
+      {
+        "id": "new_game.normal.name",
+        "x": 6,
+        "y": 5,
+        "width": 204,
+        "height": 19,
+        "sample_x": 198,
+        "font_size": 16,
+        "color": "#efe7c9"
+      },
+      {
+        "id": "new_game.normal.description",
+        "x": 6,
+        "y": 27,
+        "width": 204,
+        "height": 47,
+        "sample_x": 208,
+        "font_size": 10,
+        "color": "#2e281a"
+      },
+      {
+        "id": "new_game.large_farm.name",
+        "x": 6,
+        "y": 81,
+        "width": 204,
+        "height": 18,
+        "sample_x": 198,
+        "font_size": 16,
+        "color": "#efe7c9"
+      },
+      {
+        "id": "new_game.large_farm.description",
+        "x": 6,
+        "y": 104,
+        "width": 204,
+        "height": 46,
+        "sample_x": 208,
+        "font_size": 10,
+        "color": "#2e281a"
+      }
+    ]
+  },
+  "199-02.png": {
+    "archive_member": 199,
+    "page": 2,
+    "width": 512,
+    "height": 512,
+    "labels": [
+      {
+        "id": "new_game.2014.secretary.2.name",
+        "x": 7,
+        "y": 4,
+        "width": 239,
+        "height": 19,
+        "sample_x": 251,
+        "font_size": 17,
+        "color": "#e8d5b4"
+      },
+      {
+        "id": "new_game.2014.secretary.2.details",
+        "x": 6,
+        "y": 31,
+        "width": 278,
+        "height": 122,
+        "sample_x": 282,
+        "font_size": 12,
+        "color": "#40230e",
+        "sample_y": 30,
+        "text_width": 151,
+        "minimum_size": 9
+      },
+      {
+        "id": "new_game.2014.secretary.2.biography",
+        "x": 6,
+        "y": 153,
+        "width": 278,
+        "height": 79,
+        "sample_x": 282,
+        "font_size": 11,
+        "color": "#40230e",
+        "sample_y": 150,
+        "text_width": 278,
+        "minimum_size": 8
+      }
+    ]
+  },
+  "199-03.png": {
+    "archive_member": 199,
+    "page": 3,
+    "width": 512,
+    "height": 512,
+    "labels": [
+      {
+        "id": "new_game.2014.secretary.3.name",
+        "x": 7,
+        "y": 4,
+        "width": 239,
+        "height": 19,
+        "sample_x": 251,
+        "font_size": 17,
+        "color": "#d5e2a8"
+      },
+      {
+        "id": "new_game.2014.secretary.3.details",
+        "x": 6,
+        "y": 31,
+        "width": 278,
+        "height": 122,
+        "sample_x": 282,
+        "font_size": 12,
+        "color": "#183408",
+        "sample_y": 30,
+        "text_width": 151,
+        "minimum_size": 9
+      },
+      {
+        "id": "new_game.2014.secretary.3.biography",
+        "x": 6,
+        "y": 153,
+        "width": 278,
+        "height": 79,
+        "sample_x": 282,
+        "font_size": 11,
+        "color": "#183408",
+        "sample_y": 150,
+        "text_width": 278,
+        "minimum_size": 8
+      }
+    ]
+  },
+  "199-04.png": {
+    "archive_member": 199,
+    "page": 4,
+    "width": 512,
+    "height": 512,
+    "labels": [
+      {
+        "id": "new_game.2014.secretary.4.name",
+        "x": 7,
+        "y": 4,
+        "width": 239,
+        "height": 19,
+        "sample_x": 251,
+        "font_size": 17,
+        "color": "#dde4fc"
+      },
+      {
+        "id": "new_game.2014.secretary.4.details",
+        "x": 6,
+        "y": 31,
+        "width": 278,
+        "height": 122,
+        "sample_x": 282,
+        "font_size": 12,
+        "color": "#25395f",
+        "sample_y": 30,
+        "text_width": 151,
+        "minimum_size": 9
+      },
+      {
+        "id": "new_game.2014.secretary.4.biography",
+        "x": 6,
+        "y": 153,
+        "width": 278,
+        "height": 79,
+        "sample_x": 282,
+        "font_size": 11,
+        "color": "#25395f",
+        "sample_y": 150,
+        "text_width": 278,
+        "minimum_size": 8
+      }
+    ]
+  },
+  "199-05.png": {
+    "archive_member": 199,
+    "page": 5,
+    "width": 512,
+    "height": 512,
+    "labels": [
+      {
+        "id": "new_game.2014.secretary.5.name",
+        "x": 7,
+        "y": 4,
+        "width": 239,
+        "height": 19,
+        "sample_x": 251,
+        "font_size": 17,
+        "color": "#ffe0ef"
+      },
+      {
+        "id": "new_game.2014.secretary.5.details",
+        "x": 6,
+        "y": 31,
+        "width": 278,
+        "height": 122,
+        "sample_x": 282,
+        "font_size": 12,
+        "color": "#771b4e",
+        "sample_y": 30,
+        "text_width": 151,
+        "minimum_size": 9
+      },
+      {
+        "id": "new_game.2014.secretary.5.biography",
+        "x": 6,
+        "y": 153,
+        "width": 278,
+        "height": 79,
+        "sample_x": 282,
+        "font_size": 11,
+        "color": "#771b4e",
+        "sample_y": 150,
+        "text_width": 278,
+        "minimum_size": 8
+      }
+    ]
+  },
+  "199-06.png": {
+    "archive_member": 199,
+    "page": 6,
+    "width": 512,
+    "height": 512,
+    "labels": [
+      {
+        "id": "new_game.2014.secretary.6.name",
+        "x": 7,
+        "y": 4,
+        "width": 239,
+        "height": 19,
+        "sample_x": 251,
+        "font_size": 17,
+        "color": "#d9faeb"
+      },
+      {
+        "id": "new_game.2014.secretary.6.details",
+        "x": 6,
+        "y": 31,
+        "width": 278,
+        "height": 122,
+        "sample_x": 282,
+        "font_size": 12,
+        "color": "#0d4f3b",
+        "sample_y": 30,
+        "text_width": 151,
+        "minimum_size": 9
+      },
+      {
+        "id": "new_game.2014.secretary.6.biography",
+        "x": 6,
+        "y": 153,
+        "width": 278,
+        "height": 79,
+        "sample_x": 282,
+        "font_size": 11,
+        "color": "#0d4f3b",
+        "sample_y": 150,
+        "text_width": 278,
+        "minimum_size": 8
+      }
+    ]
+  },
+  "199-07.png": {
+    "archive_member": 199,
+    "page": 7,
+    "width": 512,
+    "height": 256,
+    "labels": [
+      {
+        "id": "new_game.normal.name",
+        "x": 6,
+        "y": 5,
+        "width": 204,
+        "height": 19,
+        "sample_x": 198,
+        "font_size": 16,
+        "color": "#efe7c9"
+      },
+      {
+        "id": "new_game.normal.description",
+        "x": 6,
+        "y": 27,
+        "width": 204,
+        "height": 47,
+        "sample_x": 208,
+        "font_size": 10,
+        "color": "#2e281a"
+      },
+      {
+        "id": "new_game.large_farm.name",
+        "x": 6,
+        "y": 81,
+        "width": 204,
+        "height": 18,
+        "sample_x": 198,
+        "font_size": 16,
+        "color": "#efe7c9"
+      },
+      {
+        "id": "new_game.large_farm.description",
+        "x": 6,
+        "y": 104,
+        "width": 204,
+        "height": 46,
+        "sample_x": 208,
+        "font_size": 10,
+        "color": "#2e281a"
+      }
+    ]
+  }
+}

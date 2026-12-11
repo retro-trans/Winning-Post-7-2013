@@ -1,0 +1,844 @@
+{
+  "B00.000": {
+    "5": ""
+  },
+  "B00.001": {
+    "2": "You have ",
+    "11": " yen."
+  },
+  "B00.002": {
+    "8": "Ena",
+    "23": "I",
+    "36": "I",
+    "49": "I",
+    "62": "I",
+    "75": "I",
+    "88": "I",
+    "101": "I",
+    "114": "I",
+    "127": "I",
+    "136": "I"
+  },
+  "B00.003": {
+    "8": "Ena",
+    "23": "I",
+    "36": "I",
+    "49": "I",
+    "62": "I",
+    "75": "I",
+    "88": "I",
+    "101": "I",
+    "114": "I",
+    "127": "I",
+    "136": "I"
+  },
+  "B00.004": {
+    "11": "",
+    "27": "",
+    "42": "you",
+    "57": "you",
+    "73": "",
+    "89": "",
+    "105": "",
+    "121": "",
+    "137": "",
+    "150": "you",
+    "161": ""
+  },
+  "B00.005": {
+    "11": "",
+    "27": "",
+    "42": "you",
+    "57": "you",
+    "73": "",
+    "89": "",
+    "105": "",
+    "121": "",
+    "137": "",
+    "150": "you",
+    "161": ""
+  },
+  "B00.008": {
+    "23": "",
+    "33": ""
+  },
+  "B00.009": {
+    "23": "",
+    "33": ""
+  },
+  "B00.010": {
+    "23": "",
+    "33": ""
+  },
+  "B00.011": {
+    "8": "Hello, "
+  },
+  "B00.012": {
+    "17": ""
+  },
+  "B00.013": {
+    "17": ""
+  },
+  "B00.014": {
+    "17": ""
+  },
+  "B00.016": {
+    "16": " (Jpn3)",
+    "44": " (Jpn2)",
+    "73": " (Jpn1)",
+    "96": " (G3)",
+    "118": " (G2)",
+    "141": " (G1)"
+  },
+  "B00.017": {
+    "16": " (Jpn3)",
+    "44": " (Jpn2)",
+    "73": " (Jpn1)",
+    "96": " (G3)",
+    "118": " (G2)",
+    "141": " (G1)"
+  },
+  "B00.018": {
+    "16": " (Jpn3)",
+    "44": " (Jpn2)",
+    "73": " (Jpn1)",
+    "96": " (G3)",
+    "118": " (G2)",
+    "141": " (G1)"
+  },
+  "B00.019": {
+    "16": "Jpn3",
+    "40": "Jpn2",
+    "65": "Jpn1",
+    "84": "G3",
+    "102": "G2",
+    "121": "G1"
+  },
+  "B00.020": {
+    "16": "Jpn3",
+    "40": "Jpn2",
+    "65": "Jpn1",
+    "84": "G3",
+    "102": "G2",
+    "121": "G1"
+  },
+  "B00.021": {
+    "16": "Jpn3",
+    "40": "Jpn2",
+    "65": "Jpn1",
+    "84": "G3",
+    "102": "G2",
+    "121": "G1"
+  },
+  "B00.023": {
+    "16": "Jpn3 ",
+    "42": "Jpn2 ",
+    "69": "Jpn1 ",
+    "90": "G3 ",
+    "110": "G2 ",
+    "131": "G1 ",
+    "151": "OP "
+  },
+  "B00.024": {
+    "11": "Turf ",
+    "23": "Dirt "
+  },
+  "B00.026": {
+    "16": "Jpn3 ",
+    "42": "Jpn2 ",
+    "69": "Jpn1 ",
+    "90": "G3 ",
+    "110": "G2 ",
+    "131": "G1 ",
+    "151": "OP "
+  },
+  "B00.027": {
+    "11": "Turf ",
+    "23": "Dirt "
+  },
+  "B00.029": {
+    "16": "Jpn3 ",
+    "42": "Jpn2 ",
+    "69": "Jpn1 ",
+    "90": "G3 ",
+    "110": "G2 ",
+    "131": "G1 ",
+    "151": "OP "
+  },
+  "B00.030": {
+    "11": "Turf ",
+    "23": "Dirt "
+  },
+  "B00.031": {
+    "8": " queen",
+    "17": " king"
+  },
+  "B00.032": {
+    "8": " (F",
+    "17": ")",
+    "30": " (M",
+    "39": ")",
+    "46": " (",
+    "56": ")"
+  },
+  "B00.033": {
+    "8": " (F",
+    "17": ")",
+    "30": " (M",
+    "39": ")",
+    "46": " (",
+    "56": ")"
+  },
+  "B00.034": {
+    "8": " (F",
+    "17": ")",
+    "30": " (M",
+    "39": ")",
+    "46": " (",
+    "56": ")"
+  },
+  "B00.035": {
+    "11": "yo F",
+    "31": "yo M",
+    "45": "yo ",
+    "52": ""
+  },
+  "B00.036": {
+    "11": "yo F",
+    "31": "yo M",
+    "45": "yo ",
+    "52": ""
+  },
+  "B00.037": {
+    "11": "yo F",
+    "31": "yo M",
+    "45": "yo ",
+    "52": ""
+  },
+  "B00.038": {
+    "8": " (F",
+    "17": ", ",
+    "24": ", ",
+    "31": " Stable)",
+    "48": " (M",
+    "57": ", ",
+    "64": ", ",
+    "71": " Stable)",
+    "82": " (",
+    "92": ", ",
+    "99": ", ",
+    "106": " Stable)"
+  },
+  "B00.039": {
+    "8": " (F",
+    "17": ", ",
+    "24": ", ",
+    "31": " Stable)",
+    "48": " (M",
+    "57": ", ",
+    "64": ", ",
+    "71": " Stable)",
+    "82": " (",
+    "92": ", ",
+    "99": ", ",
+    "106": " Stable)"
+  },
+  "B00.040": {
+    "8": " (F",
+    "17": ", ",
+    "24": ", ",
+    "31": " Stable)",
+    "48": " (M",
+    "57": ", ",
+    "64": ", ",
+    "71": " Stable)",
+    "82": " (",
+    "92": ", ",
+    "99": ", ",
+    "106": " Stable)"
+  },
+  "B00.041": {
+    "8": " (F",
+    "17": ", by ",
+    "26": ")",
+    "39": " (M",
+    "48": ", by ",
+    "57": ")",
+    "64": " (",
+    "74": ", by ",
+    "83": ")"
+  },
+  "B00.042": {
+    "8": " (F",
+    "17": ", by ",
+    "26": ")",
+    "39": " (M",
+    "48": ", by ",
+    "57": ")",
+    "64": " (",
+    "74": ", by ",
+    "83": ")"
+  },
+  "B00.043": {
+    "8": " (F",
+    "17": ", by ",
+    "26": ")",
+    "39": " (M",
+    "48": ", by ",
+    "57": ")",
+    "64": " (",
+    "74": ", by ",
+    "83": ")"
+  },
+  "B00.044": {
+    "8": " (F",
+    "17": ", sire: ",
+    "26": ", dam: ",
+    "35": ", broodmare sire: ",
+    "47": ")",
+    "60": " (M",
+    "69": ", sire: ",
+    "78": ", dam: ",
+    "87": ", broodmare sire: ",
+    "99": ")",
+    "106": " (",
+    "116": ", sire: ",
+    "125": ", dam: ",
+    "134": ", broodmare sire: ",
+    "146": ")"
+  },
+  "B00.045": {
+    "13": " (F",
+    "22": ", by ",
+    "31": ")",
+    "49": " (M",
+    "58": ", by ",
+    "67": ")",
+    "80": " (",
+    "90": ", by ",
+    "99": ")",
+    "112": " (F",
+    "121": ", sire: ",
+    "130": ", dam: ",
+    "139": ")",
+    "152": " (M",
+    "161": ", sire: ",
+    "170": ", dam: ",
+    "179": ")",
+    "186": " (",
+    "196": ", sire: ",
+    "205": ", dam: ",
+    "214": ")"
+  },
+  "B00.046": {
+    "8": "foreign-bred "
+  },
+  "B00.047": {
+    "8": "foreign-bred "
+  },
+  "B00.048": {
+    "8": "foreign-bred "
+  },
+  "B00.049": {
+    "13": "Also, "
+  },
+  "B00.050": {
+    "13": "Also, "
+  },
+  "B00.051": {
+    "13": "With two from the stable in the field, "
+  },
+  "B00.052": {
+    "11": "runaway lead",
+    "31": "front-running",
+    "49": "stalking speed",
+    "71": "closing kick",
+    "88": "deep-closing kick",
+    "106": "versatility from a forward position",
+    "139": "versatility from off the pace",
+    "158": "versatility"
+  },
+  "B00.053": {
+    "11": "runaway lead",
+    "31": "front-running",
+    "49": "stalking speed",
+    "71": "closing kick",
+    "88": "deep-closing kick",
+    "106": "versatility from a forward position",
+    "139": "versatility from off the pace",
+    "158": "versatility"
+  },
+  "B00.054": {
+    "19": "Japan",
+    "37": "U.S.",
+    "55": "UAE",
+    "75": "Britain",
+    "93": "Ireland",
+    "111": "France",
+    "129": "Hong Kong",
+    "147": "Australia",
+    "165": "Singapore",
+    "174": "Japan"
+  },
+  "B00.055": {
+    "19": "Japan",
+    "37": "U.S.",
+    "55": "UAE",
+    "75": "Britain",
+    "93": "Ireland",
+    "111": "France",
+    "129": "Hong Kong",
+    "147": "Australia",
+    "165": "Singapore",
+    "174": "Japan"
+  },
+  "B00.056": {
+    "19": "Japan",
+    "37": "U.S.",
+    "55": "UAE",
+    "75": "Britain",
+    "93": "Ireland",
+    "111": "France",
+    "129": "Hong Kong",
+    "147": "Australia",
+    "165": "Singapore",
+    "174": "Japan"
+  },
+  "B00.057": {
+    "13": "America",
+    "19": "'s ",
+    "36": "Britain",
+    "43": "'s ",
+    "60": "Ireland",
+    "69": "'s ",
+    "86": "France",
+    "92": "'s ",
+    "107": "Hong Kong's ",
+    "128": "Oceania",
+    "135": "'s ",
+    "152": "Sing",
+    "160": "a",
+    "164": "pore",
+    "167": "'s ",
+    "183": "Hokkaido's ",
+    "203": "Urawa's ",
+    "223": "Oi's ",
+    "243": "Kasamatsu's ",
+    "263": "Kanazawa's ",
+    "283": "Hyogo's ",
+    "303": "Kawasaki's ",
+    "323": "Kochi's ",
+    "343": "Saga's ",
+    "363": "Takasaki's ",
+    "383": "Nagoya's ",
+    "405": "Funabashi's ",
+    "425": "Iwate's ",
+    "445": "Tochigi's "
+  },
+  "B00.058": {
+    "11": "America's ",
+    "30": "the UAE's ",
+    "51": "Britain's ",
+    "70": "Ireland's ",
+    "89": "France's ",
+    "108": "Hong Kong's ",
+    "127": "Australia's ",
+    "146": "Singapore's ",
+    "166": "Hokkaido's ",
+    "186": "Urawa's ",
+    "206": "Oi's ",
+    "226": "Kasamatsu's ",
+    "246": "Kanazawa's ",
+    "266": "Hyogo's ",
+    "286": "Kawasaki's ",
+    "306": "Kochi's ",
+    "326": "Saga's ",
+    "346": "Takasaki's ",
+    "366": "Nagoya's ",
+    "388": "Funabashi's ",
+    "408": "Iwate's ",
+    "428": "Tochigi's "
+  },
+  "B00.059": {
+    "13": "America",
+    "19": "'s ",
+    "36": "Britain",
+    "43": "'s ",
+    "60": "Ireland",
+    "69": "'s ",
+    "86": "France",
+    "92": "'s ",
+    "107": "Hong Kong's ",
+    "128": "Oceania",
+    "135": "'s ",
+    "152": "Sing",
+    "160": "a",
+    "164": "pore",
+    "167": "'s ",
+    "183": "Hokkaido's ",
+    "203": "Urawa's ",
+    "223": "Oi's ",
+    "243": "Kasamatsu's ",
+    "263": "Kanazawa's ",
+    "283": "Hyogo's ",
+    "303": "Kawasaki's ",
+    "323": "Kochi's ",
+    "343": "Saga's ",
+    "363": "Takasaki's ",
+    "383": "Nagoya's ",
+    "405": "Funabashi's ",
+    "425": "Iwate's ",
+    "445": "Tochigi's "
+  },
+  "B00.060": {
+    "11": "America's ",
+    "30": "the UAE's ",
+    "51": "Britain's ",
+    "70": "Ireland's ",
+    "89": "France's ",
+    "108": "Hong Kong's ",
+    "127": "Australia's ",
+    "146": "Singapore's ",
+    "166": "Hokkaido's ",
+    "186": "Urawa's ",
+    "206": "Oi's ",
+    "226": "Kasamatsu's ",
+    "246": "Kanazawa's ",
+    "266": "Hyogo's ",
+    "286": "Kawasaki's ",
+    "306": "Kochi's ",
+    "326": "Saga's ",
+    "346": "Takasaki's ",
+    "366": "Nagoya's ",
+    "388": "Funabashi's ",
+    "408": "Iwate's ",
+    "428": "Tochigi's "
+  },
+  "B00.061": {
+    "13": "America",
+    "19": "'s ",
+    "36": "Britain",
+    "43": "'s ",
+    "60": "Ireland",
+    "69": "'s ",
+    "86": "France",
+    "92": "'s ",
+    "107": "Hong Kong's ",
+    "128": "Oceania",
+    "135": "'s ",
+    "152": "Sing",
+    "160": "a",
+    "164": "pore",
+    "167": "'s ",
+    "183": "Hokkaido's ",
+    "203": "Urawa's ",
+    "223": "Oi's ",
+    "243": "Kasamatsu's ",
+    "263": "Kanazawa's ",
+    "283": "Hyogo's ",
+    "303": "Kawasaki's ",
+    "323": "Kochi's ",
+    "343": "Saga's ",
+    "363": "Takasaki's ",
+    "383": "Nagoya's ",
+    "405": "Funabashi's ",
+    "425": "Iwate's ",
+    "445": "Tochigi's "
+  },
+  "B00.062": {
+    "11": "America's ",
+    "30": "the UAE's ",
+    "51": "Britain's ",
+    "70": "Ireland's ",
+    "89": "France's ",
+    "108": "Hong Kong's ",
+    "127": "Australia's ",
+    "146": "Singapore's ",
+    "166": "Hokkaido's ",
+    "186": "Urawa's ",
+    "206": "Oi's ",
+    "226": "Kasamatsu's ",
+    "246": "Kanazawa's ",
+    "266": "Hyogo's ",
+    "286": "Kawasaki's ",
+    "306": "Kochi's ",
+    "326": "Saga's ",
+    "346": "Takasaki's ",
+    "366": "Nagoya's ",
+    "388": "Funabashi's ",
+    "408": "Iwate's ",
+    "428": "Tochigi's "
+  },
+  "B00.063": {
+    "11": "Bay",
+    "29": "Dark Bay",
+    "58": "Chestnut",
+    "76": "Dark Chestnut",
+    "96": "Brown",
+    "116": "Black",
+    "134": "White",
+    "153": "Flaxen Chestnut",
+    "166": "Gray"
+  },
+  "B00.064": {
+    "11": "fever",
+    "29": "fatigue",
+    "47": "colic",
+    "67": "cellul",
+    "74": "i",
+    "78": "tis",
+    "95": "a nosebleed",
+    "117": "bucked shins",
+    "135": "a hoof crack",
+    "153": "gelding",
+    "172": "a suspensory ligament injury",
+    "195": "a fracture",
+    "214": "flexor tendinitis",
+    "235": "a flexor tendon rupture",
+    "258": "a comminuted fracture",
+    "281": "a suspensory ligament rupture",
+    "296": "fatigue"
+  },
+  "B00.065": {
+    "11": "2yo",
+    "29": "3yo",
+    "47": "3yo+",
+    "67": "4yo+",
+    "78": "2yo+"
+  },
+  "B00.066": {
+    "11": "2yo",
+    "29": "3yo",
+    "47": "3yo+",
+    "67": "4yo+",
+    "78": "2yo+"
+  },
+  "B00.067": {
+    "11": "Turf",
+    "20": "D",
+    "24": "i",
+    "28": "rt"
+  },
+  "B00.068": {
+    "11": "Turf",
+    "20": "D",
+    "24": "i",
+    "28": "rt"
+  },
+  "B00.069": {
+    "11": "G3",
+    "29": "G2",
+    "48": "G1"
+  },
+  "B00.070": {
+    "12": "Grade 1",
+    "30": "graded stakes"
+  },
+  "B00.071": {
+    "11": "Japan",
+    "29": "U.S.",
+    "47": "Europe",
+    "67": "Oceania",
+    "88": "Hong Kong",
+    "108": "Dubai",
+    "124": "Sing",
+    "132": "a",
+    "136": "pore"
+  },
+  "B00.072": {
+    "11": "Japan",
+    "29": "U.S.",
+    "47": "Europe",
+    "67": "Oceania",
+    "88": "Hong Kong",
+    "108": "Dubai",
+    "124": "Sing",
+    "132": "a",
+    "136": "pore"
+  },
+  "B00.073": {
+    "8": "No, no",
+    "17": "Oh, no"
+  },
+  "B00.074": {
+    "8": "Ha ha ha",
+    "16": "Heh heh"
+  },
+  "B00.075": {
+    "8": "Well, ",
+    "18": "Really, "
+  },
+  "B00.076": {
+    "8": "Well, we did it, ",
+    "26": "That was incredible, "
+  },
+  "B00.077": {
+    "8": "Well, we finally did it, ",
+    "29": "That really was incredible, "
+  },
+  "B00.078": {
+    "8": "Well, "
+  },
+  "B00.079": {
+    "8": "Well, what a ",
+    "22": "What a remarkable "
+  },
+  "B00.080": {
+    "8": "Well, what a ",
+    "22": "What a wonderful "
+  },
+  "B00.081": {
+    "8": "Well, ",
+    "18": "Really, "
+  },
+  "B00.082": {
+    "8": "Well, "
+  },
+  "B00.083": {
+    "8": "Oh, no. "
+  },
+  "B00.084": {
+    "8": "Now that's some horse.",
+    "31": "What a wonderful horse."
+  },
+  "B00.085": {
+    "8": "Well, ",
+    "17": "That said, "
+  },
+  "B00.086": {
+    "8": "Well, ",
+    "18": "Hmm, "
+  },
+  "B00.087": {
+    "8": "all the time",
+    "19": "that often"
+  },
+  "B00.088": {
+    "8": "Well, ",
+    "17": "Yes, "
+  },
+  "B00.089": {
+    "8": ""
+  },
+  "B00.090": {
+    "8": ", really.",
+    "22": "."
+  },
+  "B00.091": {
+    "8": "",
+    "14": ""
+  },
+  "B00.092": {
+    "8": ", honestly.",
+    "21": "."
+  },
+  "B00.093": {
+    "8": ""
+  },
+  "B00.094": {
+    "8": "",
+    "15": ""
+  },
+  "B00.095": {
+    "8": ", I guess",
+    "16": ", I'd say"
+  },
+  "B00.096": {
+    "8": "",
+    "15": ""
+  },
+  "B00.097": {
+    "8": "'ll keep working hard",
+    "16": " intend to keep working hard"
+  },
+  "B00.098": {
+    "8": ", though",
+    "15": ""
+  },
+  "B00.099": {
+    "8": "we",
+    "17": "we"
+  },
+  "B00.100": {
+    "11": " the jockey",
+    "29": " the jockey",
+    "94": "",
+    "104": " the jockey"
+  },
+  "B00.101": {
+    "23": "",
+    "86": "",
+    "96": ""
+  },
+  "B00.102": {
+    "8": "swe",
+    "12": "ep",
+    "23": "win the lot"
+  },
+  "B00.103": {
+    "13": "...",
+    "25": "I've never seen anything like it!!"
+  },
+  "B00.104": {
+    "8": ", or so I'd hoped",
+    "19": ", or so I had hoped"
+  },
+  "B00.105": {
+    "8": "one",
+    "18": "one"
+  },
+  "B00.106": {
+    "8": "Well, I suppose that will do.",
+    "26": "Let's look forward to the next one."
+  },
+  "B00.107": {
+    "8": "They didn't fancy our chances, so I ",
+    "14": "wanted ",
+    "20": "to prove them wrong, but...",
+    "57": "We weren't among ",
+    "63": "the favorites",
+    "69": ", though I honestly thought we could do something, but..."
+  },
+  "B00.108": {
+    "8": "We'd fallen out of favor, so I wanted to prove them wrong, but ",
+    "49": "We'd drifted in the betting, though I honestly thought we could do something, but "
+  },
+  "B00.109": {
+    "8": "We could have nailed down a graded stakes win.",
+    "37": "We could have won a graded stakes race."
+  },
+  "B00.110": {
+    "8": "Hmm, what happened there?",
+    "37": "Hmm, I wonder what went wrong."
+  },
+  "B00.111": {
+    "8": "Hmm, is that about what we can expect?",
+    "34": "Hmm, I wonder if that's as much as we can expect."
+  },
+  "B00.112": {
+    "8": "I think there's a little more in the tank",
+    "22": "I think we could do a little better"
+  },
+  "B00.113": {
+    "8": "did",
+    "15": "ran"
+  },
+  "B00.114": {
+    "29": "Hey, "
+  },
+  "B00.115": {
+    "29": "there was, ",
+    "40": "there was, "
+  },
+  "B00.117": {
+    "29": "9",
+    "46": "8",
+    "63": "7",
+    "80": "6",
+    "97": "5",
+    "114": "4",
+    "131": "3",
+    "148": "2",
+    "155": "1"
+  }
+}

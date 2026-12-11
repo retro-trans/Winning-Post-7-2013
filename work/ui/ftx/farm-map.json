@@ -1,0 +1,252 @@
+{
+  "573-00.png": {
+    "archive_member": 573,
+    "page": 0,
+    "width": 256,
+    "height": 128,
+    "labels": [
+      {
+        "id": "farm-location.date",
+        "x": 0,
+        "y": 0,
+        "width": 38,
+        "height": 22,
+        "font_size": 11,
+        "ink": [
+          67,
+          54,
+          25,
+          255
+        ],
+        "outline": [
+          247,
+          222,
+          132,
+          255
+        ],
+        "align": "center",
+        "stroke": 1
+      },
+      {
+        "id": "farm-location.shiraoi",
+        "x": 38,
+        "y": 0,
+        "width": 38,
+        "height": 22,
+        "font_size": 11,
+        "ink": [
+          67,
+          54,
+          25,
+          255
+        ],
+        "outline": [
+          247,
+          222,
+          132,
+          255
+        ],
+        "align": "center",
+        "stroke": 1
+      },
+      {
+        "id": "farm-location.hayakita",
+        "x": 76,
+        "y": 0,
+        "width": 38,
+        "height": 22,
+        "font_size": 11,
+        "ink": [
+          67,
+          54,
+          25,
+          255
+        ],
+        "outline": [
+          247,
+          222,
+          132,
+          255
+        ],
+        "align": "center",
+        "stroke": 1
+      },
+      {
+        "id": "farm-location.mukawa",
+        "x": 114,
+        "y": 0,
+        "width": 38,
+        "height": 22,
+        "font_size": 11,
+        "ink": [
+          67,
+          54,
+          25,
+          255
+        ],
+        "outline": [
+          247,
+          222,
+          132,
+          255
+        ],
+        "align": "center",
+        "stroke": 1
+      },
+      {
+        "id": "farm-location.mombetsu",
+        "x": 0,
+        "y": 22,
+        "width": 38,
+        "height": 22,
+        "font_size": 11,
+        "ink": [
+          67,
+          54,
+          25,
+          255
+        ],
+        "outline": [
+          247,
+          222,
+          132,
+          255
+        ],
+        "align": "center",
+        "stroke": 1
+      },
+      {
+        "id": "farm-location.niikappu",
+        "x": 38,
+        "y": 22,
+        "width": 38,
+        "height": 22,
+        "font_size": 11,
+        "ink": [
+          67,
+          54,
+          25,
+          255
+        ],
+        "outline": [
+          247,
+          222,
+          132,
+          255
+        ],
+        "align": "center",
+        "stroke": 1
+      },
+      {
+        "id": "farm-location.shizunai",
+        "x": 76,
+        "y": 22,
+        "width": 38,
+        "height": 22,
+        "font_size": 11,
+        "ink": [
+          67,
+          54,
+          25,
+          255
+        ],
+        "outline": [
+          247,
+          222,
+          132,
+          255
+        ],
+        "align": "center",
+        "stroke": 1
+      },
+      {
+        "id": "farm-location.mitsuishi",
+        "x": 114,
+        "y": 22,
+        "width": 38,
+        "height": 22,
+        "font_size": 11,
+        "ink": [
+          67,
+          54,
+          25,
+          255
+        ],
+        "outline": [
+          247,
+          222,
+          132,
+          255
+        ],
+        "align": "center",
+        "stroke": 1
+      },
+      {
+        "id": "farm-location.urakawa",
+        "x": 0,
+        "y": 44,
+        "width": 38,
+        "height": 22,
+        "font_size": 11,
+        "ink": [
+          67,
+          54,
+          25,
+          255
+        ],
+        "outline": [
+          247,
+          222,
+          132,
+          255
+        ],
+        "align": "center",
+        "stroke": 1
+      },
+      {
+        "id": "farm-location.erimo",
+        "x": 38,
+        "y": 44,
+        "width": 38,
+        "height": 22,
+        "font_size": 11,
+        "ink": [
+          67,
+          54,
+          25,
+          255
+        ],
+        "outline": [
+          247,
+          222,
+          132,
+          255
+        ],
+        "align": "center",
+        "stroke": 1
+      },
+      {
+        "id": "farm-location.taiki",
+        "x": 76,
+        "y": 44,
+        "width": 38,
+        "height": 22,
+        "font_size": 11,
+        "ink": [
+          67,
+          54,
+          25,
+          255
+        ],
+        "outline": [
+          247,
+          222,
+          132,
+          255
+        ],
+        "align": "center",
+        "stroke": 1
+      }
+    ]
+  }
+}

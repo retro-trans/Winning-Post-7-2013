@@ -1,0 +1,224 @@
+{
+  "048-02.png": {
+    "archive_member": 48,
+    "page": 2,
+    "width": 512,
+    "height": 512,
+    "labels": [
+      {
+        "id": "save.owner",
+        "x": 25,
+        "y": 3,
+        "width": 90,
+        "height": 21,
+        "sample_x": 316,
+        "sample_y": 3,
+        "font_size": 15,
+        "color": "#344a07ee"
+      },
+      {
+        "id": "save.game_date",
+        "x": 117,
+        "y": 3,
+        "width": 75,
+        "height": 21,
+        "sample_x": 316,
+        "sample_y": 3,
+        "font_size": 15,
+        "color": "#344a07ee"
+      },
+      {
+        "id": "save.last_saved",
+        "x": 192,
+        "y": 3,
+        "width": 92,
+        "height": 21,
+        "sample_x": 316,
+        "sample_y": 3,
+        "font_size": 15,
+        "color": "#344a07ee"
+      },
+      {
+        "id": "save.owner",
+        "x": 25,
+        "y": 86,
+        "width": 90,
+        "height": 21,
+        "sample_x": 316,
+        "sample_y": 86,
+        "font_size": 15,
+        "color": "#344a07ee"
+      },
+      {
+        "id": "save.game_date",
+        "x": 117,
+        "y": 86,
+        "width": 75,
+        "height": 21,
+        "sample_x": 316,
+        "sample_y": 86,
+        "font_size": 15,
+        "color": "#344a07ee"
+      },
+      {
+        "id": "save.last_saved",
+        "x": 192,
+        "y": 86,
+        "width": 92,
+        "height": 21,
+        "sample_x": 316,
+        "sample_y": 86,
+        "font_size": 15,
+        "color": "#344a07ee"
+      }
+    ]
+  },
+  "072-00.png": {
+    "archive_member": 72,
+    "page": 0,
+    "width": 512,
+    "height": 128,
+    "labels": [
+      {
+        "id": "g1_jockey.jockey",
+        "x": 30,
+        "y": 3,
+        "width": 85,
+        "height": 21,
+        "sample_x": 375,
+        "sample_y": 4,
+        "font_size": 15,
+        "color": "#344a07ee"
+      },
+      {
+        "id": "g1_jockey.years_played",
+        "x": 117,
+        "y": 3,
+        "width": 73,
+        "height": 21,
+        "sample_x": 375,
+        "sample_y": 4,
+        "font_size": 15,
+        "color": "#344a07ee"
+      },
+      {
+        "id": "g1_jockey.month_week",
+        "x": 190,
+        "y": 3,
+        "width": 57,
+        "height": 21,
+        "sample_x": 375,
+        "sample_y": 4,
+        "font_size": 15,
+        "color": "#344a07ee"
+      },
+      {
+        "id": "g1_jockey.rank",
+        "x": 251,
+        "y": 3,
+        "width": 62,
+        "height": 21,
+        "sample_x": 375,
+        "sample_y": 4,
+        "font_size": 15,
+        "color": "#344a07ee"
+      },
+      {
+        "id": "g1_jockey.difficulty",
+        "x": 317,
+        "y": 3,
+        "width": 56,
+        "height": 21,
+        "sample_x": 375,
+        "sample_y": 4,
+        "font_size": 15,
+        "color": "#344a07ee"
+      }
+    ]
+  },
+  "163-01.png": {
+    "archive_member": 163,
+    "page": 1,
+    "width": 512,
+    "height": 256,
+    "labels": [
+      {
+        "id": "entry.run",
+        "x": 7,
+        "y": 9,
+        "width": 31,
+        "height": 17,
+        "sample_x": 385,
+        "sample_y": 11,
+        "font_size": 13,
+        "color": "#344a07ee"
+      },
+      {
+        "id": "entry.meeting",
+        "x": 40,
+        "y": 9,
+        "width": 43,
+        "height": 17,
+        "sample_x": 385,
+        "sample_y": 11,
+        "font_size": 13,
+        "color": "#344a07ee"
+      },
+      {
+        "id": "entry.race",
+        "x": 84,
+        "y": 9,
+        "width": 91,
+        "height": 17,
+        "sample_x": 385,
+        "sample_y": 11,
+        "font_size": 13,
+        "color": "#344a07ee"
+      },
+      {
+        "id": "entry.horse",
+        "x": 178,
+        "y": 9,
+        "width": 113,
+        "height": 17,
+        "sample_x": 385,
+        "sample_y": 11,
+        "font_size": 13,
+        "color": "#344a07ee"
+      },
+      {
+        "id": "entry.weight",
+        "x": 294,
+        "y": 9,
+        "width": 19,
+        "height": 17,
+        "sample_x": 385,
+        "sample_y": 11,
+        "font_size": 13,
+        "color": "#344a07ee"
+      },
+      {
+        "id": "entry.jockey",
+        "x": 313,
+        "y": 9,
+        "width": 42,
+        "height": 17,
+        "sample_x": 385,
+        "sample_y": 11,
+        "font_size": 13,
+        "color": "#344a07ee"
+      },
+      {
+        "id": "entry.status",
+        "x": 355,
+        "y": 9,
+        "width": 31,
+        "height": 17,
+        "sample_x": 385,
+        "sample_y": 11,
+        "font_size": 13,
+        "color": "#344a07ee"
+      }
+    ]
+  }
+}

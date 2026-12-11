@@ -1,0 +1,12 @@
+{
+  "286-01.png": {
+    "archive_member": 286,
+    "page": 1,
+    "width": 512,
+    "height": 512,
+    "labels": [
+      {"id": "choice.yes", "x": 4, "y": 141, "width": 49, "height": 17, "font_size": 16, "minimum_size": 12, "ink": [54, 52, 3, 255], "outline": [54, 52, 3, 255], "stroke": 0},
+      {"id": "choice.no", "x": 4, "y": 158, "width": 49, "height": 18, "font_size": 16, "minimum_size": 12, "ink": [54, 52, 3, 255], "outline": [54, 52, 3, 255], "stroke": 0}
+    ]
+  }
+}

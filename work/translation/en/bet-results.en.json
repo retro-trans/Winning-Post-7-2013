@@ -1,0 +1,14 @@
+{
+  "bet.win": "Win",
+  "bet.place": "Place",
+  "bet.bracket_quinella": "Bracket Quinella",
+  "bet.quinella": "Quinella",
+  "bet.exacta": "Exacta",
+  "bet.quinella_place": "Quinella Place",
+  "bet.trio": "Trio",
+  "bet.trifecta": "Trifecta",
+  "bet.losing": "Losing Bets",
+  "bet.return": "Return",
+  "bet.stake": "Stake",
+  "bet.total": "Total"
+}
