@@ -1,0 +1,2566 @@
+{
+  "B59.000": {
+    "11": ", you can't breed horses without a farm.",
+    "52": ", you'll need a farm before you can breed horses."
+  },
+  "B59.001": {
+    "8": "That's it for breeding this year!",
+    "40": "Breeding is over for the year."
+  },
+  "B59.002": {
+    "11": ", we've bred all your mares.",
+    "44": "If any aren't in foal in June, let's try again.",
+    "86": ", all your mares have been bred.",
+    "118": "In June, please try again with any that didn't conceive."
+  },
+  "B59.003": {
+    "11": ", you haven't got a single broodmare.",
+    "47": ", you don't own any broodmares."
+  },
+  "B59.004": {
+    "11": ", none of your mares can be bred right now.",
+    "56": ", you have no mares available for breeding."
+  },
+  "B59.005": {
+    "11": "'s ",
+    "17": " is home to ",
+    "25": ", a",
+    "30": " stallion from a fading line.",
+    "61": "It'd be a shame to let such a rare line die out.",
+    "103": "'s ",
+    "109": " is home to ",
+    "117": ", a ",
+    "122": "stallion from a line in steep decline.",
+    "152": "I'd like to preserve that rare bloodline."
+  },
+  "B59.006": {
+    "10": "Our",
+    "14": " stallion ",
+    "29": " doesn't get much attention.",
+    "50": "But he's got a lot going for him.",
+    "81": "Why not give him a chance?",
+    "108": "Our",
+    "112": " stallion ",
+    "127": " tends to go unnoticed.",
+    "150": "He has some fine qualities, though.",
+    "182": "I hope you'll consider breeding to him."
+  },
+  "B59.007": {
+    "2": "Which stallions shall we use this year?"
+  },
+  "B59.008": {
+    "8": "We're all done at ",
+    "18": " for this breeding season!",
+    "47": "Breeding at ",
+    "57": " is complete for the year."
+  },
+  "B59.009": {
+    "11": " has bred every mare.",
+    "44": "If any aren't in foal come June, let's try again.",
+    "86": " has bred all its mares.",
+    "118": "We can try again in June with any that didn't conceive."
+  },
+  "B59.010": {
+    "11": " hasn't got a single broodmare.",
+    "45": " has no broodmares."
+  },
+  "B59.011": {
+    "11": " has no mares we can breed right now.",
+    "54": " has no mares available for breeding."
+  },
+  "B59.012": {
+    "8": "Money's tight. Let's pick another stallion.",
+    "54": "We have little money to spare. Let's choose another stallion."
+  },
+  "B59.013": {
+    "2": " However... "
+  },
+  "B59.014": {
+    "8": "They're far too closely related. We can't do that!",
+    "43": "Let's choose another mate.",
+    "69": "That would be extreme inbreeding.",
+    "86": "Please select another mate."
+  },
+  "B59.015": {
+    "8": "Shall we go ahead and breed them?",
+    "30": "May I proceed with this mating?"
+  },
+  "B59.016": {
+    "2": "That's it for this month's matings.",
+    "31": "Please check in June to see which mares are in foal."
+  },
+  "B59.017": {
+    "2": "That concludes breeding for the year."
+  },
+  "B59.018": {
+    "8": "We've already bred this mare.",
+    "42": "Let's pick another.",
+    "68": "This mare has already been bred.",
+    "102": "Please select another mare."
+  },
+  "B59.019": {
+    "8": "This stallion's fully booked.",
+    "48": "Try another one.",
+    "76": "This stallion is fully booked.",
+    "116": "Please select another stallion."
+  },
+  "B59.020": {
+    "2": " However... "
+  },
+  "B59.021": {
+    "2": "They're too closely",
+    "18": " related. Please choose another mate."
+  },
+  "B59.023": {
+    "2": "This is an exceptional match."
+  },
+  "B59.024": {
+    "2": "This is an excellent match."
+  },
+  "B59.025": {
+    "2": "This looks like a good match."
+  },
+  "B59.026": {
+    "2": "This isn't a bad match."
+  },
+  "B59.027": {
+    "2": "This is a fair match."
+  },
+  "B59.029": {
+    "2": "This pairing has extraordinary breeding potential."
+  },
+  "B59.030": {
+    "2": "This pairing has great breeding potential."
+  },
+  "B59.031": {
+    "2": "This pairing has considerable breeding potential."
+  },
+  "B59.032": {
+    "2": "This pairing has some breeding potential."
+  },
+  "B59.033": {
+    "2": "This pairing is a little short on breeding potential."
+  },
+  "B59.034": {
+    "2": "But the inbreeding makes this a very risky match."
+  },
+  "B59.035": {
+    "2": "I'm worried about the foal's health, though."
+  },
+  "B59.036": {
+    "2": "I think the following breeding theories apply."
+  },
+  "B59.037": {
+    "2": "-",
+    "6": " Single Nick"
+  },
+  "B59.038": {
+    "2": "-",
+    "6": " Double Nick"
+  },
+  "B59.039": {
+    "2": "-",
+    "6": " Triple Nick"
+  },
+  "B59.040": {
+    "2": "- Secon",
+    "10": "dary Nick"
+  },
+  "B59.041": {
+    "2": "- Parent",
+    "12": "-Line Linebr",
+    "20": "ee",
+    "24": "ding"
+  },
+  "B59.042": {
+    "2": "- Branch",
+    "12": "-Line Linebr",
+    "20": "ee",
+    "24": "ding"
+  },
+  "B59.043": {
+    "2": "- High-Pot",
+    "12": "ential Parent-",
+    "20": "Lin",
+    "24": "e Li",
+    "28": "nebreeding"
+  },
+  "B59.044": {
+    "2": "- Bloodline Activation"
+  },
+  "B59.045": {
+    "2": "- Bloodline Ac",
+    "16": "tivation Inb",
+    "23": "re",
+    "27": "eding"
+  },
+  "B59.046": {
+    "2": "- Favorable Damsire"
+  },
+  "B59.047": {
+    "2": "- Notable Sire Vitality Support"
+  },
+  "B59.048": {
+    "2": "- Notable Mare Vitality Support"
+  },
+  "B59.049": {
+    "2": "- Outcross Vitality Support"
+  },
+  "B59.050": {
+    "2": "- Atavism"
+  },
+  "B59.051": {
+    "2": "- ",
+    "6": "Ma",
+    "9": "le",
+    "13": "-Line A",
+    "19": "wakening"
+  },
+  "B59.052": {
+    "2": "- ",
+    "6": "Bottom-Line A",
+    "15": "wakening"
+  },
+  "B59.053": {
+    "2": "- ",
+    "6": "Ma",
+    "9": "le",
+    "13": "-Line Ac",
+    "19": "tivation"
+  },
+  "B59.054": {
+    "2": "- ",
+    "6": "Bottom-Line Ac",
+    "15": "tivation"
+  },
+  "B59.055": {
+    "2": "I can't help laughing at this pairing, though."
+  },
+  "B59.056": {
+    "2": "These two seem made for each other."
+  },
+  "B59.057": {
+    "2": "The sire's line is dying out. I'd like to preserve it."
+  },
+  "B59.058": {
+    "2": "Both parents had a lightning turn of foot in the stretch."
+  },
+  "B59.059": {
+    "2": "Both parents could run like the wind."
+  },
+  "B59.060": {
+    "2": "What a pairing! Both parents won the Triple Crown."
+  },
+  "B59.061": {
+    "2": "- Speed Enhancement"
+  },
+  "B59.062": {
+    "2": "- Stamina Enhancement"
+  },
+  "B59.063": {
+    "2": "- Speed-Stamina Fusion"
+  },
+  "B59.064": {
+    "2": "- Doub",
+    "8": "le Farewell P",
+    "14": "airing"
+  },
+  "B59.065": {
+    "2": "Both lines are dying out. I'd like to preserve them."
+  },
+  "B59.066": {
+    "8": "We've got a new foal!",
+    "31": "A foal has been born."
+  },
+  "B59.067": {
+    "8": "We've got a new foal!",
+    "32": " was born after a difficult delivery, just as a bolt of lightning struck.",
+    "76": "What an ordeal!",
+    "99": "A foal has been born.",
+    "121": " came into the world after a difficult birth, just as thunder cracked overhead.",
+    "165": "It was quite an ordeal."
+  },
+  "B59.068": {
+    "8": "We've got a new foal!",
+    "32": " arrived on a night when a fierce storm was raging.",
+    "70": "What a night that was!",
+    "97": "A foal has been born.",
+    "119": " was born on the night of a violent storm.",
+    "152": "It was quite an ordeal."
+  },
+  "B59.069": {
+    "8": "We've got a new foal!",
+    "32": " was born just as a shooting star streaked across the sky.",
+    "69": "I made a wish right then for the foal to grow up strong.",
+    "111": "A foal has been born.",
+    "133": " arrived just as a shooting star crossed the night sky.",
+    "169": "I wished on it for the foal to grow up healthy."
+  },
+  "B59.070": {
+    "8": "We've got a new foal!",
+    "29": "I tell you, ",
+    "40": " gave me quite a scare. It took ages for t",
+    "75": "he little one to stand.",
+    "99": "A foal has been born.",
+    "118": "I was very worried about ",
+    "129": " at first. The foal had such troub",
+    "164": "le standing."
+  },
+  "B59.071": {
+    "8": "Then the sky grew pale. The first rays of dawn cam",
+    "48": "e in and up the foal sprang, as if someone had given a push!",
+    "89": "I'd barely caught my breath when I notice",
+    "130": "d someth",
+    "137": "ing else.",
+    "149": "But as the first light of dawn shone in, the foal rose to its fe",
+    "202": "et as if helped by an unseen hand.",
+    "228": "My relief turned to surprise when I got a good look at the",
+    "269": " foal st",
+    "275": "anding there."
+  },
+  "B59.072": {
+    "8": "No wonder it was hard to stand with that big frame and those lo",
+    "67": "ng, slender legs. What a magnificent foal!",
+    "108": "It was that imposing frame and those long, slender legs that made s",
+    "167": "tanding so difficult. What a striking physique!"
+  },
+  "B59.073": {
+    "8": "We've got a new foal!",
+    "29": "You know, ",
+    "42": " has something special.",
+    "72": "The great sire ",
+    "85": " may have one last star in this one.",
+    "115": "A foal has been born.",
+    "134": "I have a good feeling about ",
+    "147": ".",
+    "177": "This could be the last great runner sired by ",
+    "190": "."
+  },
+  "B59.074": {
+    "8": "We've got a new foal!",
+    "29": "That's the last foal we'll see from ",
+    "48": "",
+    "54": ".",
+    "64": "",
+    "77": "She was a star on the track. It's a shame she hasn't done as well at stud. I ",
+    "143": "hope ",
+    "151": " can follow in her footsteps and win a G1...",
+    "217": "A foal has been born.",
+    "236": "This is the last foal for ",
+    "255": "",
+    "261": ".",
+    "271": "",
+    "287": "After her brilliant career, it's a pity her record as a broodmare has been disappointing. I ",
+    "358": "hope ",
+    "366": " can make it two generations of G1 winners..."
+  },
+  "B59.075": {
+    "8": "We know how the May matings went!",
+    "44": "The May breeding results are in.",
+    "72": "I've got the results of May's matings."
+  },
+  "B59.076": {
+    "8": "We know how the June matings went!",
+    "44": "The June breeding results are in.",
+    "72": "I've got the results of June's matings."
+  },
+  "B59.077": {
+    "8": "If a mare didn't take,",
+    "35": "we can try again in June.",
+    "59": "Any mares that failed to conceive",
+    "86": "can be bred again in June.",
+    "103": "If any mares aren't in foal,",
+    "130": "we can breed them again in June."
+  },
+  "B59.078": {
+    "8": "We still have mares to breed.",
+    "40": "We can wait until next month,",
+    "69": "but can",
+    "74": " Noel and the others take care of it now?",
+    "101": "Some mares still haven't been bred.",
+    "134": "We can wait until next month,",
+    "161": "but would you like us to handle it now?"
+  },
+  "B59.079": {
+    "8": "We still have mares to breed!",
+    "44": "The seaso",
+    "57": "n",
+    "60": " ",
+    "64": "ends",
+    "69": " this week.",
+    "88": "Can N",
+    "93": "oel and the others take care of it?",
+    "120": "Some mares still haven't been bred.",
+    "156": "The breedin",
+    "169": "g",
+    "172": " s",
+    "176": "easo",
+    "181": "n ends this week.",
+    "200": "Shall we take care of it for you?"
+  },
+  "B59.080": {
+    "8": "OK! I'll ask the farm manager to breed them.",
+    "42": "Very well.",
+    "53": "I'll ask the farm manager to arrange the matings."
+  },
+  "B59.081": {
+    "8": "Leave the",
+    "18": " bre",
+    "23": "eding to Noel!",
+    "43": ", I'll do my best to make you proud!",
+    "73": "Very well. I'll arrange the matings myself.",
+    "105": ", I'll do my best to live up to your expectations."
+  },
+  "B59.082": {
+    "8": "OK, we'll skip breeding then.",
+    "36": "Understood.",
+    "47": "We won't breed them."
+  },
+  "B59.083": {
+    "2": "I have a feeling a champion is about to be born."
+  },
+  "B59.084": {
+    "2": "This stallion is fully booked.",
+    "38": "Please choose another mate."
+  },
+  "B59.085": {
+    "2": "I hate to bring this up just as we're about to start breeding...",
+    "61": " might be a good match for the ",
+    "84": ". What do you think?"
+  },
+  "B59.086": {
+    "2": "Call it a hunch.",
+    "32": "If you like, I can speak to ",
+    "46": " about arranging the mating..."
+  },
+  "B59.087": {
+    "2": "Thank you.",
+    "20": "I'll make arrangements right away."
+  },
+  "B59.088": {
+    "2": "I see... That's a little disappointing."
+  },
+  "B59.089": {
+    "11": "Japanese ",
+    "30": "American ",
+    "49": "European ",
+    "61": "Oceanian",
+    "68": " "
+  },
+  "B59.090": {
+    "2": "Ah, ",
+    "11": "!",
+    "18": "I trust you saw Masaki Otori take the world by storm last week!",
+    "60": " Ha ha h",
+    "66": "a!"
+  },
+  "B59.091": {
+    "2": "...Huh?"
+  },
+  "B59.092": {
+    "2": "Surely you saw last week's ",
+    "17": "?",
+    "40": "My very own ",
+    "48": " proved just as good abroad ",
+    "76": "an",
+    "79": "d",
+    "83": " w",
+    "86": "on it!"
+  },
+  "B59.093": {
+    "8": "Oh, that... Good for you.",
+    "36": "Oh, that's what you meant... Congratulations."
+  },
+  "B59.094": {
+    "2": "If I'm to set up a stud farm abroa",
+    "30": "d s",
+    "36": "om",
+    "39": "ed",
+    "43": "ay",
+    "46": ", I'll need to make a name for myself in overseas races.",
+    "90": "That made",
+    "97": " th",
+    "100": "is ",
+    "104": "win",
+    "107": " particularly significant."
+  },
+  "B59.095": {
+    "8": "So you have to do well abroad to open a farm there, huh?",
+    "61": "I'll keep that in mind.",
+    "82": "I see... Success in overseas races is essential to opening a farm abroad.",
+    "139": "Thank you for the tip."
+  },
+  "B59.096": {
+    "2": "A tip?! Surely you aren't planning a farm abroad yourselves?",
+    "46": "Well, dream",
+    "60": "ing",
+    "65": " costs nothing.",
+    "85": "Even if it",
+    "98": "'s",
+    "102": " just a daydream."
+  },
+  "B59.097": {
+    "2": "Look up \"presumption\" in the dictionary.",
+    "42": "Or perhaps a mirror would be quicker.",
+    "66": " Ha ha h",
+    "72": "a!",
+    "79": "Oh, I have an interview about my win in the ",
+    "87": ".",
+    "114": "Do excuse me."
+  },
+  "B59.098": {
+    "11": ", we can't let ",
+    "18": " get the better of us!",
+    "40": "Let's aim higher!",
+    "62": ", we can't afford to lose to ",
+    "69": ".",
+    "87": "Let's set our sights higher."
+  },
+  "B59.099": {
+    "8": "Racing abroad, huh...",
+    "26": "One day, I hope ",
+    "34": "'s horses will amaze the whole world.",
+    "78": "Competing overseas...",
+    "98": "I hope the day comes when ",
+    "106": "'s horses take the world by storm."
+  },
+  "B59.100": {
+    "2": "Hello, ",
+    "11": ". Did you catch the ",
+    "20": "?"
+  },
+  "B59.101": {
+    "11": " won, right?",
+    "29": "Congrats!",
+    "45": " won, didn't it?",
+    "62": "Congratulations."
+  },
+  "B59.102": {
+    "2": "Oh, so y",
+    "13": "ou do ",
+    "19": "pay attention.",
+    "35": "Well done.",
+    "50": "With that win, ",
+    "64": " have begun a legend! H",
+    "87": "a ha h",
+    "93": "a!"
+  },
+  "B59.103": {
+    "5": ", you've already won a G1, haven't you?",
+    "41": "So for now we're both ",
+    "61": "o",
+    "64": "wn",
+    "68": "e",
+    "71": "rs of G1 winners.",
+    "93": " can hardly imagine how honored you must feel to be my equal, even in name alone."
+  },
+  "B59.104": {
+    "5": ", you've yet to win a G1, haven't you?",
+    "41": "Do keep trying.",
+    "72": "I suppose chasing an impossible dream is one way to spend a lifetime!",
+    "116": " Ha ha h",
+    "122": "a!"
+  },
+  "B59.105": {
+    "2": "For your next G1, choose a race where ",
+    "19": " haven't entered a horse.",
+    "41": "Then your chances of winning will be greater than zero.",
+    "71": "Good day."
+  },
+  "B59.106": {
+    "5": ", there's no need to worry just because ",
+    "12": " won a G1.",
+    "47": "It'll be your turn soon, ",
+    "56": "",
+    "60": "",
+    "66": "."
+  },
+  "B59.110": {
+    "2": "Now, like my father, I ow",
+    "26": "n",
+    "29": " a",
+    "33": " ",
+    "36": "G1 winner. T",
+    "49": "eam Otori will do even b",
+    "70": "etter u",
+    "76": "nder me than it did under him. So..."
+  },
+  "B59.111": {
+    "2": "I've done what my father never could. I've won a",
+    "47": " G1! Team Otori wil",
+    "67": "l go o",
+    "73": "n to even greater things. So..."
+  },
+  "B59.114": {
+    "8": "He came all this way! He's as excited as a litt",
+    "46": "le kid. Still, the Otoris have been busy since the son too",
+    "96": "k over. That's good for racing, at least.",
+    "135": "He must have been thrilled to come all this way. The O",
+    "176": "toris seem to be putting in a lot of work since Masaki took ove",
+    "230": "r. That's good news for racing."
+  },
+  "B59.115": {
+    "5": ", hello.",
+    "19": "Last week my horse ",
+    "33": " ran in the ",
+    "40": " and won in fine style."
+  },
+  "B59.116": {
+    "8": "Congrats!",
+    "21": "Congratulations!"
+  },
+  "B59.117": {
+    "2": "Thank you. I'm proud to own that horse. I'll keep",
+    "46": " racing abroad whenev",
+    "67": "er",
+    "70": " ",
+    "74": "I ",
+    "77": "get the chance.",
+    "97": ", I hope you'll give it a try, too."
+  },
+  "B59.118": {
+    "2": "If you want to establish a farm abroad, it help",
+    "40": "s ",
+    "43": "to",
+    "47": " ",
+    "50": "have s",
+    "58": "ome success in overseas races first.",
+    "88": "Well, I'll be going."
+  },
+  "B59.119": {
+    "2": "Excuse me, ",
+    "16": ".",
+    "23": "Did you see last week's ",
+    "33": "?",
+    "49": "My horse ",
+    "57": " won!"
+  },
+  "B59.120": {
+    "2": "Thank you.",
+    "20": "But I can't rest on my laurels."
+  },
+  "B59.121": {
+    "2": "Of course I'm delighted to win a G1, but my sights are set",
+    "43": " higher... I won't let this go to my head. I",
+    "72": "'ll keep working toward my goal, one step at a time. Good day."
+  },
+  "B59.124": {
+    "2": "Thank you. I feel I've finally caught up with my aunt."
+  },
+  "B59.125": {
+    "11": "Thank you. I'm so happy to feel I've finally drawn level with my aunt.",
+    "70": "Thank you. I'm thrilled to have won a G1 when my aunt never could."
+  },
+  "B59.126": {
+    "2": "Of course, this is only the beginning. I'll ha",
+    "36": "ve to work even harder to surpass my aunt. I look up to you, ",
+    "91": ". I hope I can keep learning from you. Goo",
+    "135": "dbye for now."
+  },
+  "B59.128": {
+    "8": "She must've been so happy to come all this way! Noel's happy to",
+    "48": "o. We",
+    "53": " got along wi",
+    "65": "th her aunt Ranko, and I bet we'll get along with Yuriko just as well.",
+    "119": "She must have been delighted to come all this way. I'm happy fo",
+    "160": "r her, too. We were",
+    "176": " close to her aunt Ranko, and I think we'll get along well with Yuriko."
+  },
+  "B59.129": {
+    "5": ", hi!",
+    "19": "Last week, ",
+    "30": " did it!",
+    "48": " was ours! We won!"
+  },
+  "B59.130": {
+    "2": "Thank you so much!",
+    "22": "Winning a G1 abroad! Isn't ",
+    "51": " amazing?",
+    "66": "That's Ena for you!"
+  },
+  "B59.131": {
+    "2": "Oh, someone over there told me, \"If you want to open a farm ",
+    "47": "overseas, yo",
+    "58": "u ",
+    "61": "ha",
+    "65": "ve",
+    "68": " to make a name for yourself by doing well in ",
+    "102": "races abroad.\""
+  },
+  "B59.132": {
+    "2": "Looks like you have to be famous overseas before you can open a farm there!"
+  },
+  "B59.133": {
+    "2": "Hello, ",
+    "14": ".",
+    "21": "Listen to this! Last week in the ",
+    "42": ", my horse ",
+    "52": " won!"
+  },
+  "B59.134": {
+    "2": "Thank you.",
+    "20": "I'm so grateful to everyone, from the jockey and trainer to the horse, of course."
+  },
+  "B59.135": {
+    "5": ", you've won a G1, so you know how special that victory tastes."
+  },
+  "B59.136": {
+    "5": ", I look forwa",
+    "15": "rd",
+    "18": " t",
+    "22": "o ",
+    "25": "the day you join the ranks of G1-winning owners."
+  },
+  "B59.137": {
+    "2": "I'll keep working hard so I can feel this joy again.",
+    "42": "I'll say goodbye for now."
+  },
+  "B59.138": {
+    "2": "Hi, ",
+    "14": "!",
+    "21": "Hey, did you s",
+    "34": "e",
+    "37": "e ",
+    "41": "la",
+    "44": "st week's race?",
+    "61": "Ena's very own ",
+    "71": " won the ",
+    "78": "!"
+  },
+  "B59.139": {
+    "2": "Nothing beats a G1 win!"
+  },
+  "B59.140": {
+    "11": "And to win a G1 with a pure white horse, just like I dreamed!",
+    "48": "I was so moved!",
+    "92": "And to win a G1 with one of my darling grays!",
+    "129": "The legend of Ena's White Army starts here!",
+    "167": "Oh, if only that little one were gray. Then it'd be perfect!"
+  },
+  "B59.141": {
+    "2": "I've got to work even harder now!",
+    "26": "See you, ",
+    "39": "!"
+  },
+  "B59.142": {
+    "5": ", hello. Did you see it?",
+    "32": "Last week in the ",
+    "42": ", ",
+    "49": " took first place!"
+  },
+  "B59.143": {
+    "2": "Thank you.",
+    "20": "It's always a ",
+    "30": "pl",
+    "33": "e",
+    "37": "as",
+    "40": "ure to see my horse win, wherever the ",
+    "71": "race is. But a G1 win abroad feels truly special."
+  },
+  "B59.144": {
+    "2": "I'm more than happy. I'm proud to own ",
+    "20": "",
+    "23": "."
+  },
+  "B59.145": {
+    "2": "Oh, someone over there told me, \"If you want to open a far",
+    "46": "m overseas, you have t",
+    "64": "o ",
+    "67": "ma",
+    "71": "ke",
+    "74": " a name for yourself by doing well i",
+    "101": "n races abroad.\""
+  },
+  "B59.146": {
+    "2": "I have no plans to become a breeder myself.",
+    "29": "I came by because I thought you might be interested in a breeding farm abroad, ",
+    "45": "",
+    "76": "."
+  },
+  "B59.147": {
+    "2": "Well, I'll be going now.",
+    "28": "See you again."
+  },
+  "B59.148": {
+    "2": "Winning a G1 isn't everything, of course. But as an owner, ",
+    "44": "it's a goal you can't help setting.",
+    "74": "I hope this victory",
+    "92": " will h",
+    "99": "elp me grow as an",
+    "119": " owner."
+  },
+  "B59.150": {
+    "2": "Thank you. I feel a little closer to my older sister now."
+  },
+  "B59.151": {
+    "2": "Thank you. I'm so happy to have won the G1 that eluded my older sister."
+  },
+  "B59.152": {
+    "2": "As my sister said, winning a G1 isn't everything. But I hop",
+    "54": "e this victory ",
+    "68": "will he",
+    "75": "lp me grow as an owner."
+  },
+  "B59.155": {
+    "8": "She came all this way! She must've been so happy. Noel's h",
+    "48": "appy ",
+    "53": "too! Her team looks even stronger t",
+    "82": "han it ",
+    "88": "did under her sister Waka",
+    "110": "na. I can't wait to see what kind of own",
+    "140": "er Er",
+    "145": "ina becomes!",
+    "159": "She must have been thrilled to come all this way. I'm happy for ",
+    "199": "her, too. Her team seems stronger than it ",
+    "234": "was und",
+    "240": "er her sister Wakana. I l",
+    "261": "ook forward to seeing what kind of owner Erina becomes."
+  },
+  "B59.156": {
+    "5": ", good day. Did you see last week's ",
+    "29": "?"
+  },
+  "B59.158": {
+    "2": "Oh, if you knew, surely you could have come to congratulate me?"
+  },
+  "B59.159": {
+    "2": "Urk..."
+  },
+  "B59.160": {
+    "12": "Never mind. We both own G1 win",
+    "35": "ne",
+    "38": "rs",
+    "42": " n",
+    "45": "ow. T",
+    "54": "ry not to let it bother you when I pull further and further ahead.",
+    "99": "Never mind. You've yet to win a G1, after all..."
+  },
+  "B59.161": {
+    "2": "Well, goodbye. Feel free to send my gift whenever you like."
+  },
+  "B59.162": {
+    "11": ", someon",
+    "18": "e se",
+    "22": "nt us flowers! What's this about...",
+    "54": ", a bou",
+    "61": "quet",
+    "65": " just arrived for us. I wonder why..."
+  },
+  "B59.163": {
+    "8": "Oh, there's a ",
+    "17": " in here! And a letter... I'll read it out.",
+    "52": "Oh, there's a ",
+    "61": " inside. And a letter... Let me read it to you."
+  },
+  "B59.164": {
+    "2": "\"",
+    "11": "  ",
+    "18": "\""
+  },
+  "B59.165": {
+    "11": ",",
+    "14": "I salute the extraordinary luck that has made you a more famous owner than us. Please accept this gift.",
+    "84": ",",
+    "87": "Please accept this gift to celebrate your matching my fame as an owner.",
+    "157": ",",
+    "160": "You're even more famous than Ena now... Here are some flowers to celebrate!",
+    "219": ",",
+    "222": "Please accept this gift in honor of your achievement. Your fame as an owner has surpassed ours."
+  },
+  "B59.166": {
+    "8": "So the gift was from ",
+    "19": "... Looks like Noel and the t",
+    "35": "eam have quiet",
+    "44": "ly ove",
+    "49": "rtaken ",
+    "57": " in fame!",
+    "81": "So the gift came from ",
+    "92": "... It seems we've grown",
+    "109": " more famous than ",
+    "126": " without even realizing it."
+  },
+  "B59.167": {
+    "8": "What a lovely gift! ",
+    "27": ", let's keep it up!",
+    "52": "How thoughtful! ",
+    "67": ", let's keep up the good work!"
+  },
+  "B59.168": {
+    "8": "Hey, isn't that ",
+    "17": "?",
+    "34": "Let's go say hi!",
+    "49": "Oh, there's ",
+    "58": ".",
+    "76": "Let's go over."
+  },
+  "B59.169": {
+    "2": "O god of racing! Hear me!",
+    "22": "How can you be so cruel?!",
+    "46": "The proud Otori family, eclipsed by an owner with nothing but luck..."
+  },
+  "B59.170": {
+    "2": "Could even the gods be jealous of the talent ",
+    "18": " was blessed with?!",
+    "50": "Grr... I, ",
+    "61": ", refuse to let it end like this!"
+  },
+  "B59.171": {
+    "8": "Um... Mr. Otori, what are you doing here?",
+    "39": "Excuse me... Mr. Otori, what brings you here?"
+  },
+  "B59.172": {
+    "2": "Ah! ",
+    "12": "Y-",
+    "15": "you... I ",
+    "28": "came here to tell you something."
+  },
+  "B59.173": {
+    "8": "Hmm? What is it?",
+    "22": "What would that be?"
+  },
+  "B59.174": {
+    "2": "I hear that as an owner, ",
+    "20": " now enjoys greater fame than ",
+    "37": " do.",
+    "59": "Looking at our recent results, I suppose there may be some truth to it."
+  },
+  "B59.175": {
+    "8": "That's right.",
+    "18": "Yes."
+  },
+  "B59.176": {
+    "2": "But results alone do not make a great owner!",
+    "46": "And fleeting fame proves even less!",
+    "86": "What counts is a lifetime of service to racing."
+  },
+  "B59.177": {
+    "2": "On that score, for all your good luck, ",
+    "35": " hardly think you have the better of me.",
+    "58": ", make no mistake about that.",
+    "89": "Delusions of grandeur are so unbecoming."
+  },
+  "B59.178": {
+    "2": "That's all I came to say. Good day."
+  },
+  "B59.179": {
+    "8": "...I think he's the one who's deluded.",
+    "41": ", let's put even more distance between us and Otori!",
+    "80": "...I think he's the one who's mistaken.",
+    "117": ", let's widen our lead over Mr. Otori even further."
+  },
+  "B59.180": {
+    "2": "Hello, ",
+    "14": "."
+  },
+  "B59.181": {
+    "2": "Oh, hello, ",
+    "22": ". I hope you don't mind my stopping by.",
+    "29": "Your recent results have been remarkable."
+  },
+  "B59.182": {
+    "8": "It's ",
+    "14": "all d",
+    "20": "own to the team!",
+    "39": "My sta",
+    "45": "ff des",
+    "51": "erve all the credit."
+  },
+  "B59.183": {
+    "2": "These days your reputation as an owner exceeds mine, ",
+    "33": ".",
+    "53": "So I've been taking a good look around your farm to learn your secret."
+  },
+  "B59.184": {
+    "2": "Now I'm convinced.",
+    "21": ", no one could do more to prom",
+    "46": "ote Ja",
+    "51": "pa",
+    "55": "ne",
+    "58": "se racing abroad.",
+    "75": ", I hope you'll put even more of your talents to work on the world stage."
+  },
+  "B59.185": {
+    "2": "You're the owner I'll be looking up to from now on, ",
+    "20": ".",
+    "31": "Well, I'll be on my way."
+  },
+  "B59.186": {
+    "8": "...When did we get more famous than Soma?",
+    "44": "We'd better work hard to stay ahead!",
+    "72": "...It seems we've surpassed Soma in fame without realizing it.",
+    "109": "We'll have to work hard to keep our lead."
+  },
+  "B59.187": {
+    "8": "Oh, you found me already!",
+    "27": "I was going to have another look around the farm before I came to see you.",
+    "73": "Ha ha",
+    "78": "! I was just coming to say hello, but you spotted me first."
+  },
+  "B59.188": {
+    "11": ", you're doing even better than Ena lately!",
+    "43": "Looks lik",
+    "53": "e you've pa",
+    "62": "ssed me in the owner rankings, too.",
+    "96": ", you're already more famous than ",
+    "109": " am. That's quite a",
+    "131": "n achievement."
+  },
+  "B59.189": {
+    "10": "It d",
+    "15": "id sort of sneak up on us.",
+    "46": "It took us by surprise, too."
+  },
+  "B59.190": {
+    "8": "Ena had a f",
+    "16": "eeling you'd",
+    "21": " catch up one day, ",
+    "31": ".",
+    "58": "Keep it up and become the best owner in",
+    "98": " Japan... No, the world!",
+    "128": "I knew this would happen, though it's sooner than ",
+    "157": " expected. Now go on to be the",
+    "183": " best owner in Japan... No, in the world!"
+  },
+  "B59.191": {
+    "8": "We'll do our best to make you proud!",
+    "39": "We'll do our best to live up to your expectations."
+  },
+  "B59.192": {
+    "8": "Oh, you're already picturing it!",
+    "34": "It's ",
+    "39": "so",
+    "43": " eas",
+    "47": "y to get you going!",
+    "62": " Hee he",
+    "68": "e!",
+    "75": "Well, I'm off. See you!",
+    "105": "Ha ",
+    "110": "ha! That's th",
+    "129": "e spirit. Keep it up. Well, I'l",
+    "167": "l be on my way."
+  },
+  "B59.193": {
+    "21": "Even Yuki s",
+    "32": "ays ",
+    "36": "it's easy to get me going.",
+    "59": "Do I really get",
+    "69": " car",
+    "73": "ried away that easily?...",
+    "92": "... ",
+    "99": ", was I getting carried away?"
+  },
+  "B59.194": {
+    "8": "Even Yuki says",
+    "19": " it'",
+    "23": "s easy to get Noel going!",
+    "45": "Does Noe",
+    "50": "l really get ca",
+    "58": "rried",
+    "62": " away that easily?...",
+    "77": "... ",
+    "84": ", ",
+    "88": "did N",
+    "93": "oel get carried away?"
+  },
+  "B59.195": {
+    "2": "Oh, ",
+    "10": ", I hope you don't mind my visit.",
+    "29": "I was taking another look around ",
+    "38": ".",
+    "61": "This farm has such a lovely atmosphere."
+  },
+  "B59.196": {
+    "2": "With a base like this, ",
+    "28": ", it's easy to see why your reputation as an owner is soaring."
+  },
+  "B59.197": {
+    "8": "We're trying to follow your example, Orizuki!",
+    "40": "We're working hard to follow your example, Ms. Orizuki."
+  },
+  "B59.198": {
+    "2": "Even if you're just being kind, I'm glad to hear it.",
+    "34": "But I think you're already more famous than I am, ",
+    "49": "."
+  },
+  "B59.199": {
+    "2": "Now it's my turn to follow your example, ",
+    "16": ".",
+    "40": ", you'll go much further as an owner. Trying to k",
+    "76": "eep up with you will bring out the best in me, too."
+  },
+  "B59.200": {
+    "2": "Please don't be embarrassed.",
+    "27": ", if you let your guard down, I plan to overtake you.",
+    "66": "Hee he",
+    "72": "e!"
+  },
+  "B59.201": {
+    "8": "...So you've passed Orizuki in fame, ",
+    "23": "!",
+    "48": "Let's keep climbing!",
+    "73": "...You've become more famous than Ms. Orizuki, ",
+    "88": ".",
+    "114": "Let's aim even higher."
+  },
+  "B59.202": {
+    "2": "Everyone speaks so highly of you these days, ",
+    "13": ".",
+    "33": "You've quite put me in the shade, if ",
+    "49": " may say so."
+  },
+  "B59.203": {
+    "5": ", keep aiming higher and higher.",
+    "51": " will be following your example, ",
+    "60": "."
+  },
+  "B59.204": {
+    "8": "Me, an example? I'm nothing special!",
+    "40": "To think you'd look up to us... I'm honored."
+  },
+  "B59.205": {
+    "2": "No, ",
+    "12": ", you have what it takes.",
+    "34": "That's what I came to tell you.",
+    "62": "Goodbye for now."
+  },
+  "B59.206": {
+    "8": "Takamagahara really thinks a lot of you, ",
+    "23": ". Let's ke",
+    "49": "ep it up!",
+    "80": "Takamagahara holds you in high regard, ",
+    "95": ". Let's do our best ",
+    "125": "to live up to that."
+  },
+  "B59.207": {
+    "2": "Oh, ",
+    "11": ", it's you..."
+  },
+  "B59.208": {
+    "8": "...Shiramine, what are you doing here?",
+    "39": "Um... Ms. Shiramine, what brings you here?"
+  },
+  "B59.209": {
+    "2": "Oh, nothing in particular... Still, since we've run into e",
+    "36": "ach other, perhaps we could have a word..."
+  },
+  "B59.210": {
+    "2": "It seems your fame has surpassed mine. How ",
+    "40": "impressive. Perhaps I should start looking up to you..."
+  },
+  "B59.211": {
+    "2": "...I'm joking. There are plenty of other owners to look up to. Surely you feel the same?"
+  },
+  "B59.212": {
+    "2": "............"
+  },
+  "B59.213": {
+    "6": " a",
+    "9": "m deli",
+    "15": "ghted you've reached m",
+    "38": "y level. Let's both strive to become even better owners. Good day."
+  },
+  "B59.214": {
+    "10": "Noel j",
+    "15": "ust can't get along with her... Let's get even furth",
+    "53": "er ahead of Shiramine before we see her again!",
+    "88": "I find her rather difficult... Let's widen ",
+    "122": "our lead over Ms. Shiramine before we meet again!"
+  },
+  "B59.215": {
+    "8": "It's breeding season...",
+    "28": "And look, ",
+    "36": ", you've got a White Horse Guide with ",
+    "57": " use(s) left!",
+    "75": "It's breeding season...",
+    "95": "You have a White Horse Guide, ",
+    "103": ", with ",
+    "124": " use(s) left."
+  },
+  "B59.216": {
+    "8": "If we use the White Horse Guide (",
+    "30": " use(s) left),",
+    "50": "a gray or white sire or dam",
+    "86": "should give you a white foal next year!",
+    "117": "With the White Horse Guide (",
+    "139": " use(s) left),",
+    "159": "a mating with a gray or white parent",
+    "195": "should produce a white foal next year."
+  },
+  "B59.217": {
+    "8": "Use the White Horse Guide (",
+    "28": " use(s) left)?",
+    "48": "Use the White Horse Guide (",
+    "68": " use(s) left)?"
+  },
+  "B59.218": {
+    "2": "Use except for historical foals"
+  },
+  "B59.219": {
+    "8": "OK, I'll use the White Horse Guide!",
+    "37": "If either parent is gray or white,",
+    "73": "we should get a white foal next year.",
+    "102": "Historical foals don't count, though.",
+    "129": "Very well. I'll use the White Horse Guide.",
+    "160": "A gray or white sire or dam",
+    "196": "should produce a white foal next year.",
+    "227": "This excludes historical foals."
+  },
+  "B59.220": {
+    "2": "Use"
+  },
+  "B59.221": {
+    "8": "OK, I'll use the White Horse Guide!",
+    "37": "If either parent is gray or white,",
+    "73": "we should get a white foal next year!",
+    "104": "Very well. I'll use the White Horse Guide.",
+    "135": "A gray or white sire or dam",
+    "171": "should produce a white foal next year."
+  },
+  "B59.222": {
+    "2": "Don't use"
+  },
+  "B59.223": {
+    "8": "OK, I'll leave the White Horse Guide alone.",
+    "40": "Understood. I won't use the White Horse Guide."
+  },
+  "B59.224": {
+    "2": "Hello, ",
+    "14": "."
+  },
+  "B59.225": {
+    "2": "Hello."
+  },
+  "B59.226": {
+    "2": "Hello there!"
+  },
+  "B59.227": {
+    "8": "Welcome!",
+    "19": "What brings the whole gang here today?",
+    "46": "Welcome.",
+    "59": "What brings you all here together today?"
+  },
+  "B59.228": {
+    "2": "We'd like to do a story on ",
+    "37": ", the foal born here last year.",
+    "66": " has plenty of promising youngste",
+    "94": "rs, but",
+    "100": " I",
+    "104": " he",
+    "108": "ar this one has quite a story."
+  },
+  "B59.229": {
+    "8": "Wow, news travels fast when you're a reporter!",
+    "41": "Let's see... ",
+    "62": " should be out for ",
+    "68": " by now.",
+    "94": ", our manager, should be out in the ",
+    "104": " field too. Let's go talk by ",
+    "123": ".",
+    "144": "Of course. We'd be happy to help.",
+    "164": "At this hour, ",
+    "184": " should be out for ",
+    "190": ".",
+    "211": ", our manager, should be in the ",
+    "221": " field too. Shall we go over to ",
+    "242": " and talk there?"
+  },
+  "B59.230": {
+    "2": "Thank you. We appreciate it.",
+    "38": "Shiino, Nishimura, we're getting a close look at a real prospect.",
+    "88": "Opportunities like this are rare. Pay attention and learn all you can."
+  },
+  "B59.231": {
+    "8": "Well, if it isn't Yasuda! Welcome!",
+    "31": "What brings you all here today?",
+    "60": "Welco",
+    "65": "m",
+    "68": "e,",
+    "72": " eve",
+    "77": "ryone from Koei Sports.",
+    "99": "It's unusual to see you all together."
+  },
+  "B59.232": {
+    "2": "Hello, ",
+    "14": ".",
+    "21": "We're here to do a story on ",
+    "31": ". Word's getting around about this youngster, so",
+    "73": " I ",
+    "77": "brought the whole crew along to learn a thing or two.",
+    "123": "Let's get right to it. I hear ",
+    "139": " had quite",
+    "155": " an ",
+    "161": "u",
+    "165": "nu",
+    "169": "sual birth."
+  },
+  "B59.233": {
+    "8": "Oh, that story!",
+    "31": "Ah, so you've heard about that."
+  },
+  "B59.235": {
+    "11": " had a rough birth. Just as the foal came out, there was a terrific clap of thunder!",
+    "61": "What an ",
+    "69": "orde",
+    "74": "al that was!",
+    "93": " had a very difficult birth. After all that struggle, thunder roared just as the foal was born.",
+    "154": "Even now, I remember how hard it was."
+  },
+  "B59.236": {
+    "11": " was born just as a shooting star streaked across the sky.",
+    "54": "Quite a touch, eh? Of course I clasped my hands and prayed with all my might.",
+    "103": " was born as a beautiful shooting star crossed the night sky.",
+    "143": "I couldn't help feeling that ",
+    "152": " was a gift from heaven."
+  },
+  "B59.237": {
+    "11": " took ages to stand after being born.",
+    "48": "But the moment the morning sun shone in, up the foal sprang, as if given a push!",
+    "114": "It looked just like a halo. What a sight!",
+    "169": " had such difficulty standing after birth.",
+    "212": "Yet the moment the morning sun shone in, the foal rose as if helped by an unseen hand.",
+    "278": "There was something almost divine about that halo of light."
+  },
+  "B59.238": {
+    "8": "Just a rumor, I'm afraid. Nothing out of the ordinary happened.",
+    "52": "Sorry to disappoint you.",
+    "78": "That was only a rumor. The birth was quite ordinary.",
+    "125": "Have I disappointed you?"
+  },
+  "B59.239": {
+    "2": "So it was a",
+    "17": " fals",
+    "24": "e lead...",
+    "40": "That's a shame. Well, let's pack up, everyone."
+  },
+  "B59.240": {
+    "2": "So this is the promising youngster you mentioned?",
+    "38": "Hmm... I can't tell what makes this one any different from the others.",
+    "79": "Oh, I'll take a few pictures anyway."
+  },
+  "B59.241": {
+    "2": "Come on, Risa, look closer. Look at the definition in the ",
+    "27": " and the overall ",
+    "42": "balance. ",
+    "49": "The difference is obvious!",
+    "83": "Wait! Your cam",
+    "103": "era",
+    "108": "!",
+    "117": "The flash! ",
+    "124": "Wat",
+    "128": "ch the flas",
+    "135": "h!"
+  },
+  "B59.242": {
+    "16": "Wh-what?!",
+    "30": "Really?",
+    "41": "Hmm... Even t",
+    "53": "hrough the",
+    "61": " viewfinder I can't tell."
+  },
+  "B59.243": {
+    "10": "Hey! ",
+    "14": "What do you think you're doing?!",
+    "37": "Easy, easy. Good foal. There, there...",
+    "81": "Hey! What are you doing?!",
+    "101": "Easy now. That's it. You're all right.",
+    "132": "Please be careful when taking pictures.",
+    "163": "Horses are sensitive creatures. But ",
+    "189": " already know that, of course."
+  },
+  "B59.244": {
+    "8": "you professionals",
+    "27": "all of you"
+  },
+  "B59.245": {
+    "16": "Nishimura! How could you fi",
+    "35": "re a flash r",
+    "42": "ight in a horse's face?!",
+    "61": "Oh, these two still have a lot to learn.",
+    "94": "Left to themselves, they'd prob",
+    "114": "ably fire a",
+    "121": " flash right in a horse's face."
+  },
+  "B59.246": {
+    "16": "I-I'm sorry! I didn't realize...",
+    "44": "Oh, Chief, will you stop treating us like amateurs?",
+    "85": "We're professionals now!"
+  },
+  "B59.247": {
+    "8": "This won't do, Yasuda.",
+    "28": "Luckily, ",
+    "39": " only got a bit of a scare, but they should lear",
+    "66": "n to photograph horses before they come here.",
+    "109": "That was quite irresponsible, Mr. Yasuda.",
+    "136": "Fortunately, ",
+    "147": " seems only a little startled. But if your staff don't kn",
+    "186": "ow how to photograph horses, we'll have to reconsider future visits.",
+    "238": "Don't worry. Mr. Yasuda trusts you both. Otherwise, he wouldn",
+    "285": "'t leave you to take the pictures while he talks to me."
+  },
+  "B59.248": {
+    "16": "I'm terribly sorry. I should have trained my staff better. This is my fault.",
+    "68": "Please accept my sincere apologies.",
+    "93": ", don't flatter them too much. They'll be",
+    "123": " impossible if they get overconfident.",
+    "159": "Well, we'll be off. Thank you for your time."
+  },
+  "B59.249": {
+    "11": " is one of the brightest prospects at ",
+    "17": ".",
+    "37": "If that foal had been hurt, an apology wouldn't have been enough.",
+    "88": "Horses are very sensitive. Even a small incident can frighten them.",
+    "151": "Once that fear takes hold, the damage may be permanent.",
+    "188": "Oh, it was my pleasure. I'm always happy to talk about that."
+  },
+  "B59.250": {
+    "29": "Now, ",
+    "40": ", Nishimura clearly regrets it. No need to be so harsh.",
+    "83": "Didn't you say the farm was short of he",
+    "123": "lp? Perhaps she could lend a hand to make up for it.",
+    "176": "A little firsthand experience of farm work would do her good, too. Hee hee.",
+    "224": "Thank you for coming. You're welcome back anytime."
+  },
+  "B59.251": {
+    "16": "Hey, ",
+    "29": ", don't be so angry. Nishimura's sorry.",
+    "70": "You said we were short of hands, righ",
+    "108": "t? How about asking her to help out to make up for it?",
+    "159": "She could learn a lot from working on a farm, too. Hee hee!",
+    "208": "Thanks for coming! Come visit anytime."
+  },
+  "B59.252": {
+    "2": "We'd be happy to do that, if it would help.",
+    "37": "I'll leave Nishimura with you through the end of next week. Thank you for taking her on."
+  },
+  "B59.253": {
+    "2": "W-wait a minute, Chief! I've got assignments of my own, you know!",
+    "57": "Besides, I'm more c",
+    "76": "ut out fo",
+    "83": "r ",
+    "87": "de",
+    "90": "sk work than manual labor..."
+  },
+  "B59.254": {
+    "2": "Don't worry about that, Risa.",
+    "28": "I'll take care of your work. A little exercise might do you good."
+  },
+  "B59.255": {
+    "2": "Nishimura, your carelessness caused all this trouble. Take your medicine and learn everything you can.",
+    "72": ", put her to work just like one of your own."
+  },
+  "B59.256": {
+    "8": "All right, then.",
+    "21": "Let's put you to work right away. ",
+    "46": ", see to a bed and a change of clothes, will you?",
+    "81": "Very well. We'll take Ms. Nishimura until next week.",
+    "123": ", please get her some work clothes right away."
+  },
+  "B59.257": {
+    "2": "What?! Y-you mean right now?"
+  },
+  "B59.258": {
+    "8": "Of course!",
+    "19": "Even at this time of year, we've got mountains of work to do.",
+    "59": "Go on, get changed!",
+    "83": "Of course. If you've got time to complain, you've got time to work.",
+    "132": "Now go and get changed."
+  },
+  "B59.259": {
+    "2": "Y-yes..."
+  },
+  "B59.260": {
+    "8": "Nishimura, come with me. I'll show you your room.",
+    "52": "Ms. Nishimura, right this way. I'll show you to your room."
+  },
+  "B59.261": {
+    "5": ", ",
+    "14": ", I'm truly sorry for all the trouble."
+  },
+  "B59.262": {
+    "8": "Forget it. We all m",
+    "36": "ak",
+    "40": "e mistakes.",
+    "59": "Mind you, Nishimura's in for a tough week.",
+    "103": "Please don't worry. Everyone makes mistakes, and you've shown you mean your apology.",
+    "170": "It may be a hard week for Ms. Nishimura, though."
+  },
+  "B59.263": {
+    "2": "Hang in there, Risa!"
+  },
+  "B59.264": {
+    "2": "Hello, ",
+    "14": ".",
+    "21": "...Has Risa been much help?"
+  },
+  "B59.265": {
+    "8": "Hi, Shiino!",
+    "26": "Don't worry. She's doing just fine.",
+    "54": "Hello, Ms. Shiino.",
+    "72": "Yes, she's doing just fine."
+  },
+  "B59.266": {
+    "2": "Really? What a relief!",
+    "23": "She's not one to stick things out, so I was afraid she'd be making trouble for you."
+  },
+  "B59.267": {
+    "5": ", about these papers...",
+    "28": "Oh, Shiino! Have you come to take me home?!",
+    "61": "Thank goodness! I thought I was going to die here!"
+  },
+  "B59.268": {
+    "2": "I'm here on assignment. I just stopped by to see how you were doing.",
+    "31": "You still have a few days left, remem",
+    "66": "ber? Quit whining and give it your best."
+  },
+  "B59.269": {
+    "2": "Oh, come on!",
+    "10": "You have no idea! I'm up before sunrise and it's heavy lifting all day long. I'm exhausted! ",
+    "89": " I'd rather be writing stories with the chief yellin",
+    "127": "g in",
+    "131": " my ear!"
+  },
+  "B59.270": {
+    "11": "And ",
+    "19": " is a lot stricter than you'd think!",
+    "51": "And ",
+    "59": " is every bit as strict as you'd think!"
+  },
+  "B59.271": {
+    "13": "Hey!",
+    "17": " How long does it take to deliver one document?!",
+    "53": "Oh, Shiino! Glad you came",
+    "83": ". I've got work to do, but make yourself at home.",
+    "136": "Nishimura! How long does it take to deliver a document?!",
+    "179": "Oh, Ms. Shiino, you're here",
+    "204": ". I must get back to work, but please stay as long as you like."
+  },
+  "B59.272": {
+    "2": "W-well, I'll just stay here and keep Shiino company..."
+  },
+  "B59.273": {
+    "11": "You're coming with me!",
+    "24": "Don't you take enough breaks already? You oversleep every morning, too. ",
+    "76": "I'll knock that lazy streak out of you before you leave. Just you wait!",
+    "125": "You're coming with me.",
+    "139": "Any excuse for a break, and I can barely get you out of bed in the morning. Where's your discipline?",
+    "199": "Before you leave here, you'll learn what it means to have a job."
+  },
+  "B59.274": {
+    "2": "Y-yes..."
+  },
+  "B59.275": {
+    "11": "What kind of an",
+    "27": "swer",
+    "32": " is that? ",
+    "42": "Speak",
+    "47": " up!",
+    "56": "Where's your spirit? Stand up st",
+    "80": "raight",
+    "85": " and answer ",
+    "94": "me pro",
+    "99": "perly!"
+  },
+  "B59.276": {
+    "2": "Y-yes!"
+  },
+  "B59.277": {
+    "2": "...Did you say \"just fine\"?"
+  },
+  "B59.278": {
+    "8": "Oh, uh... She does get told off now and then.",
+    "38": "Well, um... She does get a scolding now and then."
+  },
+  "B59.279": {
+    "2": "I'm sorry for the trouble..."
+  },
+  "B59.280": {
+    "2": "Nishimura!"
+  },
+  "B59.281": {
+    "2": "Coming!"
+  },
+  "B59.282": {
+    "8": "Well, Nishimura, yesterday was your last day. Time to say goodbye.",
+    "57": "I'm going to miss you.",
+    "78": "Ms. Nishimura, your work here ended yesterday. Today we say goodbye.",
+    "128": "I'll be sorry to see you go."
+  },
+  "B59.283": {
+    "2": "Yes, looking back, it went by in a flash.",
+    "37": "I almost wish I'd done a little more work. Almost!"
+  },
+  "B59.284": {
+    "11": "How about staying another week, then?",
+    "40": "We're always glad of an extra pair of hands!",
+    "69": "In that case, would you like to stay another week?",
+    "97": "You'd be a great help to us."
+  },
+  "B59.285": {
+    "2": "Oh, uh, maybe some other time.",
+    "33": "Oh! Chief! Shiino!"
+  },
+  "B59.286": {
+    "5": ", ",
+    "14": ", hello.",
+    "28": "We're here to pick up Nishimura.",
+    "52": "I hope she hasn't caused any trouble."
+  },
+  "B59.287": {
+    "8": "Welcome back, Yasuda and Shiino!",
+    "35": "Nishimura worked really hard for us.",
+    "68": "Welcome, Mr. Yasuda and Ms. Shiino.",
+    "97": "Ms. Nishimura did very well here."
+  },
+  "B59.288": {
+    "2": "Oh, come on, ",
+    "13": ". She kept getting into trouble, didn't she?"
+  },
+  "B59.289": {
+    "2": "Give it a rest, Shiino!",
+    "26": "Still, maybe I'm not quite cut out for farm work.",
+    "70": "Writing really is my calling!"
+  },
+  "B59.290": {
+    "2": "Well, let's get going!",
+    "27": ", ",
+    "36": ", ",
+    "45": ", thanks for everything!",
+    "65": "And now, off to home sweet home!"
+  },
+  "B59.291": {
+    "2": "...Hold on, Nishimura. We're going straight to the newsroom. Home can wait."
+  },
+  "B59.292": {
+    "2": "...What?"
+  },
+  "B59.293": {
+    "2": "Oh? Didn't I tell you last week?",
+    "32": "Koei Sports is running a colu",
+    "61": "mn ab",
+    "66": "out y",
+    "71": "ou",
+    "74": "r",
+    "78": " week ",
+    "83": "on the farm. You're wr",
+    "103": "iting it, of course."
+  },
+  "B59.294": {
+    "2": "N-nobody told me!",
+    "22": "Besides, ",
+    "40": " dragged me off before we could even talk!"
+  },
+  "B59.295": {
+    "2": "Shiino dropped t",
+    "13": "he ba",
+    "17": "ll there.",
+    "27": "Still, you just said you were made for brain work.",
+    "85": "So it shouldn't be a problem, should it?"
+  },
+  "B59.296": {
+    "2": "That's so unfair! I was going to spend the day resting at home!"
+  },
+  "B59.297": {
+    "2": "What are you talking about? It's a workday!",
+    "43": "You come to the office on a workday and do your job. What's unfair about that?"
+  },
+  "B59.298": {
+    "2": "Come on, Risa. Give it up. Let's get back to the newsroom."
+  },
+  "B59.299": {
+    "2": "Well, ",
+    "10": ", we still have work to do, so we'll be going.",
+    "57": "Come on, Nishimura! Move it!"
+  },
+  "B59.300": {
+    "2": "You monsters!"
+  },
+  "B59.301": {
+    "8": "I-is Nishimura going to be OK?",
+    "32": "W-will Ms. Nishimura be all right?"
+  },
+  "B59.302": {
+    "11": "Well, that is her real job. She'll be fine.",
+    "59": "...I do feel a bit sorry for her, though.",
+    "89": "Writing is her profession. I wouldn't worry.",
+    "131": "...Though I do feel for her."
+  },
+  "B59.303": {
+    "8": "Take care, Nishimura!",
+    "30": "Goodbye, Ms. Nishimura! Take care!"
+  },
+  "B59.304": {
+    "2": "...Hello, ",
+    "13": "'s office.",
+    "23": "What?! I-I'll put you through right away.",
+    "50": "Please hold."
+  },
+  "B59.305": {
+    "11": ", it's the jockey ",
+    "23": " on the phone!",
+    "45": ", I have the jockey ",
+    "57": " on the line."
+  },
+  "B59.306": {
+    "5": ", is that you?",
+    "16": "It's the jockey ",
+    "26": " speaking.",
+    "34": "I'm calling to ask a favor."
+  },
+  "B59.307": {
+    "2": "I'll come straight to the point.",
+    "21": "In this week's ",
+    "31": ", could I ride ",
+    "46": " fo",
+    "57": "r you?"
+  },
+  "B59.308": {
+    "2": "I've had my eye on this horse for a while.",
+    "29": " With a G1 at stake, I'm determined to ride this one to victory. T",
+    "75": "hat's why I worked up the nerve to call.",
+    "104": "What do you say? Will you give me the ride?"
+  },
+  "B59.309": {
+    "2": "Really?!",
+    "17": "Thank you!",
+    "35": "I'll show you what we can do!"
+  },
+  "B59.310": {
+    "8": "Wow, I didn't expect ",
+    "27": " to call out of the blue!",
+    "53": "Now I really can't wait for this week's ",
+    "71": "!",
+    "91": "I was surprised to get a call from ",
+    "112": " like that.",
+    "138": "Now I'm looking forward to this week's ",
+    "156": " even more."
+  },
+  "B59.311": {
+    "2": "I see. That's a shame.",
+    "22": "Goodbye, then."
+  },
+  "B59.312": {
+    "8": "Wow, I didn't expect ",
+    "27": " to call out of the blue!",
+    "55": "It's a shame ",
+    "66": "to turn down a top jockey, but wha",
+    "99": "t can you do?",
+    "116": "I was surprised to get a call from ",
+    "137": " like that.",
+    "165": "It seems a pity",
+    "176": " to turn down such a fine jockey, but i",
+    "209": "t can't be helped."
+  },
+  "B59.313": {
+    "2": "...",
+    "6": "Hello?... ",
+    "18": "No, you have the wrong number.",
+    "30": "...",
+    "34": "Goodbye."
+  },
+  "B59.314": {
+    "8": "... ",
+    "15": ", wrong number.",
+    "38": "... ",
+    "45": ", it was a wrong number."
+  },
+  "B59.315": {
+    "8": "Looks like we've got company!",
+    "31": "It seems we have a visitor."
+  },
+  "B59.316": {
+    "2": "Allow me to come in.",
+    "18": "Are you the new owner, ",
+    "29": "?"
+  },
+  "B59.317": {
+    "8": "Yeah, that's right.",
+    "24": "Uh, who are you again?",
+    "54": "Yes, that's right.",
+    "69": "Um, who might you be?",
+    "99": "Yes, that's right...",
+    "116": "I'm ",
+    "124": "'s secretary, ",
+    "136": ".",
+    "144": "And you are?",
+    "178": "Yes, that's right...",
+    "195": "I'm ",
+    "203": "'s secretary, ",
+    "215": ".",
+    "223": "May I ask your name?",
+    "251": "Yes, this is our new owner, ",
+    "276": ".",
+    "284": "I serve as ",
+    "292": "'s secretary. My name is ",
+    "304": ".",
+    "315": "I don't believe we've met. May I ask your name?"
+  },
+  "B59.318": {
+    "2": "Who am I?",
+    "13": "Are you asking ME that?!"
+  },
+  "B59.319": {
+    "2": "Good heavens! You don't know me? Is it ignorance or a complete lack of sense?",
+    "63": " said a promising newcomer had joined us, so I came to see for myself. I think I've ",
+    "123": "seen enough already..."
+  },
+  "B59.320": {
+    "2": "Let me enlighten you.",
+    "28": "My name is ",
+    "39": ". It would be no exaggeration to say I reign supreme among Japan's racehorse owners.",
+    "91": "Remember it well and spare yourselves further embarrassment."
+  },
+  "B59.321": {
+    "8": "Huh. Where does all that confidence come from?",
+    "41": "So what does the world-famous ",
+    "59": " want with us?",
+    "85": "Wow, that's some confidence...",
+    "103": "So what brings the illustrious ",
+    "119": " here?",
+    "148": "How kind of you to explain.",
+    "171": "And what brings Japan's top owner, ",
+    "189": ", here today?",
+    "220": "My, you're certainly confident.",
+    "242": "And what brings Japan's number one, ",
+    "260": ", to see us?",
+    "285": "...Thank you for the introduction.",
+    "312": "How may we help you today, ",
+    "321": "?"
+  },
+  "B59.322": {
+    "2": "My business here is done.",
+    "21": "I'd heard rumors about you and came to see how you were getting on."
+  },
+  "B59.323": {
+    "2": "It seems I've wasted a trip.",
+    "32": "My fellow owners say you show considerable promise. What a difference between hearsay and reality!"
+  },
+  "B59.324": {
+    "2": "Newcomer or no, you're woefully ignorant of the most basic facts of our world.",
+    "68": "In short, your reputation seems to bear no relation to your actual ability."
+  },
+  "B59.325": {
+    "8": "That's not true!",
+    "21": "You're just sore because we didn't know who you were, aren't you?",
+    "79": "That's unfair!",
+    "95": "Are you holding it against us because we didn't recognize you?",
+    "156": "...Excuse me. Are you calling ",
+    "167": " ignorant for not recognizing you?",
+    "221": "...Um, is the reason you think ",
+    "232": " has so much to learn that we didn't recognize you?",
+    "283": "...Forgive me, but do you think ",
+    "294": " lacks common sense simply for failing to recognize you, ",
+    "322": "?"
+  },
+  "B59.326": {
+    "8": "S-sore?!",
+    "27": "How dare you, young lady!",
+    "47": "Anyone who took the slightest interest in racing would know who I am!",
+    "125": "A-a grudge?!",
+    "144": "What insolence, young lady!",
+    "164": "Anyone who took the slightest interest in racing would know who I am!",
+    "242": "Of course!",
+    "253": "Anyone who's studied racing in the slightest would know me!",
+    "327": "Of course!",
+    "338": "Anyone who's studied racing in the slightest would know me!",
+    "406": "Naturally!",
+    "417": "Anyone with the slightest interest in racing would know who I am!"
+  },
+  "B59.327": {
+    "8": "That's what I mean by sore.",
+    "39": "That sounds like a grudge to me...",
+    "73": "...My apologies.",
+    "92": "Perhaps you could teach us these so-called basics of racing, ",
+    "111": ".",
+    "159": "...I'm terribly sorry.",
+    "178": "Then do teach us these famous basics of racing, ",
+    "197": "!",
+    "240": "...Clearly we have much to learn.",
+    "262": "We'll make every effort to do better."
+  },
+  "B59.328": {
+    "8": "Enough!",
+    "22": "I've never been so offended. Still, you're little more than amateurs. I suppose such arrogance and bad manners are to be expected.",
+    "103": "Enough!",
+    "117": "I've never been so offended. Still, you're little more than amateurs. I suppose such arrogance and bad manners are to be expected.",
+    "198": "Hmph. As long as you understand.",
+    "216": "You've learned the extent of your own ignorance. Quite a day's work for you.",
+    "275": "Hmph. As long as you understand.",
+    "293": "You've learned the extent of your own ignorance. Quite a day's work for you.",
+    "346": "Hmph. As long as you understand.",
+    "364": "You've learned the extent of your own ignorance. Quite a day's work for you."
+  },
+  "B59.329": {
+    "2": "I'll take my leave now.",
+    "26": "Do try to educate yourselves before we meet again."
+  },
+  "B59.330": {
+    "8": "Noel can't keep up wi",
+    "30": "th a",
+    "35": "n ego that big!",
+    "52": "I doubt he's all that famous, but I'll look him up just in case.",
+    "101": "What an ego! He caugh",
+    "129": "t me ",
+    "136": "off guard.",
+    "151": "I doubt he's as famous as he says. Shall I look him up just in case?",
+    "213": "You rarely meet anyone quite so sure of himself.",
+    "243": "Maybe that's all he's famous for. Hee hee!",
+    "287": "You don't meet many people with that much confidence.",
+    "318": "Hee hee! Maybe that's all he's famous for.",
+    "360": "What a distinctive personality.",
+    "383": "With that much confidence, I'm sure he's famous for all sorts of reasons."
+  },
+  "B59.331": {
+    "2": "... ",
+    "9": "!",
+    "16": "I have something to say to you!"
+  },
+  "B59.332": {
+    "8": "What is it, Mr. Otori?",
+    "33": "What brings you here today, Mr. Otori?"
+  },
+  "B59.333": {
+    "2": "I watched",
+    "14": " y",
+    "17": "ou",
+    "21": "r ",
+    "24": "horse race overseas last week. I was bitte",
+    "56": "rly disapp",
+    "63": "ointed."
+  },
+  "B59.334": {
+    "2": "Losing like that reflects badly on all of Japanese racing..."
+  },
+  "B59.335": {
+    "8": "Maybe so, but we gave i",
+    "27": "t our",
+    "33": " best shot. What else could we do?",
+    "66": "That may be true, but we did",
+    "92": " the ",
+    "98": "best we could..."
+  },
+  "B59.336": {
+    "2": "Yes, the horse ",
+    "15": "certai",
+    "21": "nly tried.",
+    "34": "But a hors",
+    "43": "e of th",
+    "49": "at caliber never stood a chance."
+  },
+  "B59.337": {
+    "2": "You'",
+    "8": "r",
+    "11": "e ",
+    "15": "fr",
+    "18": "ee to dream of winning races abroad. I pity",
+    "58": " the poor horse you drag along on these reckless ventures."
+  },
+  "B59.338": {
+    "2": "Stick to racing at home. As Japan'",
+    "32": "s leading owner in both nam",
+    "59": "e and d",
+    "65": "eed, ",
+    "75": " will take care of the overseas chal",
+    "99": "lenges. Good day."
+  },
+  "B59.339": {
+    "8": "Sigh... I guess he means well, but that stings. ",
+    "45": ", let's win next time so we can rub it in Otori's face!",
+    "75": "I suppose he means well, but that hurt. ",
+    "114": ", I'd like to win next time and boast a little to Mr. Otori."
+  },
+  "B59.340": {
+    "2": "Hello, ",
+    "14": ".",
+    "21": "I was so moved by ",
+    "31": "'s comeback last week."
+  },
+  "B59.341": {
+    "8": "Thanks.",
+    "21": "Thank you."
+  },
+  "B59.342": {
+    "2": "After such a long, patient wait, to see that comeback in a G1... I ",
+    "49": "couldn't stop the tears."
+  },
+  "B59.343": {
+    "2": "They say the key to making a dream come true is never to giv",
+    "43": "e up on it.",
+    "51": "Watching ",
+    "61": " come back reminded me wh",
+    "84": "at that really means."
+  },
+  "B59.344": {
+    "2": "My own horse lost, but the thrill of seeing ",
+    "27": " ",
+    "30": "win more than made up for it."
+  },
+  "B59.345": {
+    "2": "Thank you so much.",
+    "26": "I'll be on my way."
+  },
+  "B59.346": {
+    "8": "Since ",
+    "15": "'s win, the office has ",
+    "34": "be",
+    "37": "en",
+    "41": " f",
+    "44": "looded with emails and letters!",
+    "68": "Almost everyone says that comeback gave them courage.",
+    "117": "That's a",
+    "124": " boost ",
+    "129": "for Noel and the team, too!",
+    "150": "Since ",
+    "157": "'s victory, the office h",
+    "176": "as",
+    "179": " re",
+    "183": "ce",
+    "186": "ived a flood of emails and letters.",
+    "211": "Almost all of them say that comeback gave them courage."
+  },
+  "B59.347": {
+    "2": "Hello, ",
+    "14": ".",
+    "23": "Congratulations ",
+    "35": "on",
+    "38": " winning both the J",
+    "52": "ap",
+    "56": "a",
+    "59": "n Cup and the Japan Cup Dirt."
+  },
+  "B59.348": {
+    "4": "With ",
+    "16": "",
+    "22": " w",
+    "26": "inning the Japan Cup",
+    "40": " a",
+    "44": "n",
+    "47": "d ",
+    "53": " the Japan Cup Dirt",
+    "58": ", both trophies went to you, ",
+    "66": ". Remarkable!"
+  },
+  "B59.349": {
+    "8": "They both gave it their all!",
+    "34": "They both ran beautifully."
+  },
+  "B59.350": {
+    "2": "I look forward to seeing more from you.",
+    "22": "I'll raise a horse that can hold its own against yours, ",
+    "30": ".",
+    "59": "Well, goodbye for now."
+  },
+  "B59.351": {
+    "2": "Hello. It's a pleasure to meet you.",
+    "24": " is my name.",
+    "35": "I heard a new owner had joined us, so I came to introduce myself."
+  },
+  "B59.352": {
+    "8": "Thanks for coming all this way!",
+    "25": "Here's ",
+    "37": ", and I'm the secretary, ",
+    "55": ".",
+    "65": "Great to meet you!",
+    "89": "Thank you for coming to see us.",
+    "116": "This is ",
+    "128": ", and I'm the secretary, ",
+    "146": ".",
+    "154": "It's good to meet you.",
+    "185": "Thank you for coming all this way.",
+    "220": "This is our new owner, ",
+    "239": ".",
+    "247": "I'm ",
+    "255": "'s secretary, ",
+    "266": ".",
+    "274": "I look forward to working with you.",
+    "304": "Thank you for making the trip.",
+    "339": "This is our new owner, ",
+    "358": ".",
+    "366": "I'm ",
+    "374": "'s secretary, ",
+    "385": ".",
+    "393": "It's a pleasure to meet you.",
+    "417": "How kind of you to call.",
+    "451": "Allow me to introduce our new owner, ",
+    "470": ".",
+    "478": "I serve as ",
+    "486": "'s secretary. My name is ",
+    "503": ".",
+    "514": "I look forward to working with you."
+  },
+  "B59.353": {
+    "2": "The pleasure is mine.",
+    "30": "By the way, ",
+    "42": ", I see ",
+    "58": "white.",
+    "71": "Ah, there's nothin",
+    "85": "g quite",
+    "90": " like a white horse!"
+  },
+  "B59.354": {
+    "11": " and ",
+    "17": " are both ",
+    "26": " is "
+  },
+  "B59.355": {
+    "2": "I adore white horses. All my horses are grays. A pure white coa",
+    "54": "t against the green turf... Isn't it beautiful?",
+    "96": "My dream is to win the Derby one d",
+    "124": "ay ",
+    "128": "wi",
+    "132": "th a",
+    "136": " white horse I've bred myself."
+  },
+  "B59.356": {
+    "2": "Oh, I forgot to mention that I also run a farm called ",
+    "27": ".",
+    "51": "I hope you'll keep us in mind."
+  },
+  "B59.357": {
+    "8": "Then maybe I'll come visit!",
+    "43": "Just t",
+    "48": "hink,",
+    "52": " th",
+    "56": "e birt",
+    "60": "hplace of a white Derby winner could be ",
+    "83": "!",
+    "97": "I'd love to come and see the farm.",
+    "127": "Imag",
+    "132": "ine",
+    "136": " a",
+    "140": " wh",
+    "144": "ite Derby winner born at ",
+    "167": "!",
+    "181": "We'll come to ",
+    "197": " soon.",
+    "218": "Come to think of it, ",
+    "238": "no ",
+    "242": "gr",
+    "246": "ay ",
+    "250": "has ever won the Derby.",
+    "272": "The first white Derby w",
+    "292": "inne",
+    "296": "r ",
+    "300": "in h",
+    "304": "istory! I hope your dream comes true.",
+    "340": "Please let us visit ",
+    "356": " soon.",
+    "375": "Come to think of it, ",
+    "395": "no ",
+    "399": "gr",
+    "403": "ay ",
+    "407": "has ever won the Derby.",
+    "429": "You'd have the first",
+    "449": " wh",
+    "453": "it",
+    "457": "e D",
+    "461": "erby winner ever! I hope you do it!",
+    "493": "We'd be delighted to tour ",
+    "511": " soon.",
+    "533": "I don't belie",
+    "547": "ve",
+    "551": " a",
+    "555": " gr",
+    "559": "ay has ever won the Derby.",
+    "589": "That would make yours t",
+    "609": "he f",
+    "613": "ir",
+    "617": "st w",
+    "621": "hite Derby winner. I wish you every success."
+  },
+  "B59.358": {
+    "2": "Thank you.",
+    "20": "Well, I'll take my leave now.",
+    "55": "I look forward to getting to know you."
+  },
+  "B59.359": {
+    "11": " is famous for keeping only grays.",
+    "53": "White horses really mean something special to that owner!",
+    "93": "...Someone certainly loves white horses.",
+    "130": "I wonder if we could",
+    "144": " get",
+    "148": " a",
+    "152": " Der",
+    "156": "by prospect cheap if it came out the wrong color?",
+    "197": "Probabl",
+    "202": "y too much to hope for, huh?",
+    "230": " is famous for keeping only grays.",
+    "273": "What a special fondness for white horses!",
+    "317": " is famous for keeping only grays.",
+    "360": "Hee hee! That's quite a passion for white horses.",
+    "404": " is well known for keeping only grays.",
+    "448": "White horses clearly hold a special place in that owner's heart."
+  },
+  "B59.360": {
+    "2": "The pleasure is mine.",
+    "23": "By the way, ",
+    "33": ", I hear you bought ",
+    "49": " from us.",
+    "73": "Thank you for that."
+  },
+  "B59.362": {
+    "11": " was quite a find. We should be thanking you!",
+    "39": "Wait, did you say \"from us\"? Are you with ",
+    "64": "?",
+    "87": "We're the ones who should be grateful. We got ",
+    "110": " at such a good price!",
+    "147": "But does that mean...?",
+    "174": " was a wonderful find. We're the grateful ones.",
+    "202": "When you say \"from us,\" do you mean you're with ",
+    "228": "?",
+    "258": " was a wonderful find. We're the grateful ones.",
+    "286": "When you say \"from us,\" do you mean you're with ",
+    "312": "?",
+    "333": "We're most grateful for the chance to meet ",
+    "342": ".",
+    "371": "By \"from us,\" do you mean you're associated with ",
+    "397": "?"
+  },
+  "B59.363": {
+    "8": "We're the ones who should thank you for letting us have ",
+    "19": "!",
+    "47": "Wait, are you with ",
+    "72": "?",
+    "95": "We're the ones who should thank you for selling us ",
+    "120": " at such a good price!",
+    "150": "But does that mean...?",
+    "174": "We're grateful to you for letting us have ",
+    "185": ".",
+    "217": "When you say \"from us,\" do you mean you're with ",
+    "243": "?",
+    "270": "We're grateful to you for letting us have ",
+    "281": ".",
+    "313": "When you say \"from us,\" do you mean you're with ",
+    "339": "?",
+    "360": "Thank you for allowing us to purchase ",
+    "371": ".",
+    "404": "By \"from us,\" do you mean you're associated with ",
+    "430": "?"
+  },
+  "B59.364": {
+    "2": "Oh, I should have mentioned it.",
+    "19": "I own ",
+    "28": "",
+    "31": "",
+    "34": "",
+    "38": "",
+    "41": ".",
+    "57": "Please come and visit when you have a chance."
+  },
+  "B59.365": {
+    "8": "Oh, really?",
+    "23": "Then maybe I'll come by sometime!",
+    "66": "Is that so?",
+    "82": "I'd love to come and have a look.",
+    "123": "I see. We'll h",
+    "134": "ave to visit ",
+    "150": " sometime.",
+    "178": "Really? Then we'",
+    "193": "ll come by ",
+    "210": " sometime!",
+    "232": "I see. My apologies for not knowing.",
+    "269": "We'd be delighted to visit ",
+    "285": " sometime."
+  },
+  "B59.366": {
+    "2": "I'll look forward to it. Come whenever you like.",
+    "39": "Well, I'll be going now.",
+    "69": "I hope we'll keep in touch."
+  },
+  "B59.367": {
+    "2": "The pleasure is mine.",
+    "23": "I run a farm called ",
+    "32": ".",
+    "55": "I'd be delighted if you'd come and visit sometime."
+  },
+  "B59.368": {
+    "8": "Sure thing!",
+    "29": "Yes, I'd love a tour.",
+    "63": "I see.",
+    "75": "I'd love to visit when I get the chance.",
+    "116": "Yes, I'd love to look around.",
+    "143": "I see.",
+    "155": "We'd be delighted to visit when time permits."
+  },
+  "B59.369": {
+    "2": "I'll look forward to it. Please come anytime.",
+    "39": "Well, I'll be on my way.",
+    "69": "I look forward to seeing you again."
+  },
+  "B59.370": {
+    "11": " is famous for keeping only grays.",
+    "53": "It takes all ki",
+    "66": "nds to ",
+    "72": "m",
+    "75": "ak",
+    "78": "e",
+    "82": " u",
+    "85": "p the owners' ranks!",
+    "110": "Oh, I've heard of ",
+    "121": ". That's the unusual farm that only keeps grays!",
+    "175": " must really love white horses.",
+    "219": "By the way, ",
+    "230": " is famous for keeping only grays.",
+    "273": "There really",
+    "289": " are ",
+    "295": "a",
+    "298": "l",
+    "301": "l",
+    "305": " ",
+    "308": "kinds of owners.",
+    "335": "You know, ",
+    "346": " is famous for keeping only grays.",
+    "389": "It takes a",
+    "405": "ll k",
+    "411": "i",
+    "414": "n",
+    "417": "d",
+    "421": "s",
+    "424": ", doesn't it?",
+    "445": "As it happens, ",
+    "456": " is well known for keeping only grays.",
+    "504": "Owners come in",
+    "520": " quite",
+    "526": " ",
+    "529": "a",
+    "532": " ",
+    "536": "va",
+    "539": "riety, don't they?"
+  },
+  "B59.371": {
+    "2": "Hi! Nice to meet you!",
+    "23": "I",
+    "26": "'",
+    "30": "m",
+    "33": " E",
+    "37": "na ",
+    "42": "Y",
+    "46": "uk",
+    "50": "i, owner and breeder!",
+    "81": "People call me the Commander of the White Army!"
+  },
+  "B59.372": {
+    "8": "That s",
+    "13": "ounds ",
+    "18": "so cool... Why do they call you the Commander of the White Army?",
+    "65": "Why do they call you the Commander of the White Army?"
+  },
+  "B59.373": {
+    "8": "We go way back. I'll take this one.",
+    "39": "Yuki loves white horses, so she collects only grays and ",
+    "87": "whites. Mind you, she's the only one who calls her t",
+    "134": "he Commander of the White Army!",
+    "162": "I hear Ms. Yuki collects only gray",
+    "209": "s. And by \"people,\" she means herself."
+  },
+  "B59.374": {
+    "2": "Oh, Takarazuka! Long time no see! You're the manager here?",
+    "45": "We've known each other since we were both owners' secreta",
+    "89": "ries. You haven't changed a bit!",
+    "113": "I was Angel Ena",
+    "131": " back th",
+    "139": "en, but now, as I said,",
+    "166": " I'm the Commander of the White Army!"
+  },
+  "B59.375": {
+    "2": "You haven't changed since your secretary days either, Yuki.",
+    "40": "An",
+    "44": "gel Ena, C",
+    "52": "ommander of the White Army... Still giving ",
+    "99": "yours",
+    "104": "elf grand titles, I see!"
+  },
+  "B59.376": {
+    "2": "Who cares who came up with it if it's true?",
+    "49": "Hee he",
+    "55": "e!"
+  },
+  "B59.377": {
+    "2": "I've got a special offer for you!",
+    "31": "I'll",
+    "37": " sel",
+    "41": "l you a foal born on our farm this year for just two th",
+    "88": "irds of its appraised value."
+  },
+  "B59.378": {
+    "10": "Tha",
+    "14": "t's a great deal for us, but why?",
+    "47": "It's ",
+    "53": "a v",
+    "57": "ery generous offer, but may I ask why?"
+  },
+  "B59.379": {
+    "2": "I want to win race after race with just grays and whites!",
+    "46": "So I collect as many of them as I can.",
+    "82": "The foal I'm offering you is neither gray nor white.",
+    "123": "That means there's no place for it in Ena's White Army!"
+  },
+  "B59.380": {
+    "8": "Hmm...",
+    "19": "So what's this foal like?",
+    "48": "I see...",
+    "60": "What sort of foal are you offering us?"
+  },
+  "B59.381": {
+    "2": "Let's see... Here you go!"
+  },
+  "B59.382": {
+    "5": ", will you buy ",
+    "14": " for ",
+    "20": "?"
+  },
+  "B59.383": {
+    "2": "Thank you!",
+    "18": "I've got a hunch this one's going to do great things!",
+    "58": "What a shame about the color!"
+  },
+  "B59.384": {
+    "2": "Oh, really?",
+    "14": "All right, I'll go down to half the appraised value. That's ",
+    "42": "!",
+    "53": "You'll buy at that price, won't you?"
+  },
+  "B59.385": {
+    "2": "What a shame... It was such a bargain!",
+    "29": "One day you'll wish you'd taken it."
+  },
+  "B59.386": {
+    "2": "Thank you!",
+    "20": "I'm sure that foal will do great things.",
+    "41": "Though there might be some sulking over how far you haggled me down!"
+  },
+  "B59.387": {
+    "2": "Well, I'm off! See you!"
+  },
+  "B59.388": {
+    "2": "While I'm here, let me ",
+    "16": "tell you a",
+    "23": " l",
+    "27": "it",
+    "30": "tle about myself!",
+    "46": "My birthday's June 4, so I'm a Gemini.",
+    "85": "My blood type is O, like lots of famous people!",
+    "122": "I'm 167 cm t",
+    "135": "all an",
+    "140": "d I weigh..."
+  },
+  "B59.389": {
+    "4": "Th",
+    "7": "a",
+    "11": "t'",
+    "14": "s ",
+    "18": "a",
+    "21": " se-cret!",
+    "33": "A girl my age has to keep some things to",
+    "63": " hersel",
+    "69": "f!"
+  },
+  "B59.390": {
+    "2": "Come visit my office next time, OK?",
+    "41": "I'm heading home now. See you!"
+  },
+  "B59.391": {
+    "2": "Hi, ",
+    "16": "! Is Wakaba here?"
+  },
+  "B59.392": {
+    "2": "Oh, hello, Ms. Yuki. Did you need me?"
+  },
+  "B59.393": {
+    "4": "Hee hee",
+    "10": "! I've got a little surprise for you today."
+  },
+  "B59.394": {
+    "2": "Long time no see, Sis! How've you been?"
+  },
+  "B59.395": {
+    "2": "How have I been? We just spoke on the phone the other day!"
+  },
+  "B59.396": {
+    "2": "Oh, right!",
+    "17": "We talk on the phone all the time, but it's been so long since I saw you in person. It just s",
+    "60": "lipped out."
+  },
+  "B59.397": {
+    "2": "Anyway, introdu",
+    "14": "ce",
+    "17": " m",
+    "21": "e",
+    "24": " to the owner!",
+    "43": "Ju",
+    "46": "s",
+    "50": "t",
+    "53": " look at that surprised face!"
+  },
+  "B59.398": {
+    "2": "Oh, of course!",
+    "19": ", this is my little sister, Futaba.",
+    "36": "She's working under our fathe",
+    "59": "r at Pure S",
+    "67": "no",
+    "71": "w F",
+    "75": "ar",
+    "79": "m,",
+    "82": " just as ",
+    "93": "I used to. Futaba, this is..."
+  },
+  "B59.399": {
+    "2": "I know!",
+    "13": "It's a pleasure to meet you, ",
+    "27": ".",
+    "34": "I'm Futaba Makino, Wakaba Makino's younger sister.",
+    "62": "Thank you for looking after my sister."
+  },
+  "B59.400": {
+    "2": "The truth is... I came here because I'd like to try mana",
+    "44": "ging a farm, just like my sister.",
+    "68": "If possible, I'd love to work on your farm, ",
+    "79": "."
+  },
+  "B59.401": {
+    "2": "Futaba, you..."
+  },
+  "B59.402": {
+    "5": ", next time you're looking for a farm",
+    "34": " manager, keep Futaba in mind! See you!"
+  },
+  "B59.403": {
+    "2": "I'll be going, too.",
+    "17": "I hope we'll work together someday."
+  },
+  "B59.404": {
+    "5": ", Futaba may not be all that capable just yet.",
+    "43": "But she takes her time and grows into wha",
+    "74": "tever sh",
+    "80": "e does.",
+    "90": "If you hire her, please give her time to develop.",
+    "126": "Just don't replace me with her!"
+  },
+  "B59.405": {
+    "2": "I wonder who that came from. The sire, ",
+    "13": ", or the dam, ",
+    "33": "?"
+  },
+  "B59.406": {
+    "2": "Oh, pardon me.",
+    "21": "I was just thinking about ",
+    "28": ".",
+    "48": "What",
+    "55": " a",
+    "58": " ",
+    "62": "wo",
+    "65": "nderful race last week. Congratulations!",
+    "100": "I'd better stay on my toes, too."
+  },
+  "B59.407": {
+    "11": ", big news! Big news!",
+    "31": "They say this world ends today!",
+    "59": "Thanks for playing Winning Post 7 2013 all the way to the end!",
+    "115": "Come play again from the beginning sometime, OK?",
+    "141": "Well, goodbye...",
+    "168": ", I have important news.",
+    "182": "Today is the last day of this world.",
+    "209": "Thank you for playing Winning Post 7 to the very end.",
+    "275": "I hope you'll join us again for another game.",
+    "307": "Until then, goodbye..."
+  }
+}

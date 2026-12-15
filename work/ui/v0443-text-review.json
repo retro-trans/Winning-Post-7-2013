@@ -1,0 +1,68 @@
+{
+  "build": "0.4.43",
+  "iso_sha256": "dca80f434d2049532fceb3285249f6bf6fe6273d8e3f2031f73a81c62a7be697",
+  "xdelta_sha256": "89916394b428c025c37587e707846aac5ee0024d9b4c137aac36505ff384dc0b",
+  "captures": {
+    "versus": "runs/v0443-103200-238833.png",
+    "custom": "runs/v0443-103119-156162.png",
+    "jra": "runs/v0443-103125-966527.png",
+    "nar": "runs/v0443-103127-535378.png",
+    "na": "runs/v0443-103129-036669.png",
+    "europe": "runs/v0443-103130-539430.png",
+    "other": "runs/v0443-103132-073809.png",
+    "distances": "runs/v0443-103139-765724.png",
+    "going": "runs/v0443-103141-501516.png",
+    "custom_exit": "runs/v0443-103155-179857.png",
+    "series": "runs/v0443-103211-407125.png",
+    "page1": "runs/v0443-103213-010692.png",
+    "page2": "runs/v0443-103214-712655.png",
+    "page3": "runs/v0443-103216-348033.png",
+    "series_exit": "runs/v0443-103454-577787.png",
+    "all_series": "runs/v0443-all-series.png",
+    "password": "runs/v0443-103535-175509.png",
+    "alphabet": "runs/v0443-103541-040189.png"
+  },
+  "series_order": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    22,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    32,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31
+  ],
+  "art_notes": [
+    [
+      315,
+      [
+        1
+      ],
+      "16 HD buttons matching the Versus menu with the native fallback in English."
+    ]
+  ]
+}

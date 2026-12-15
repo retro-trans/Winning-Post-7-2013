@@ -1,0 +1,40 @@
+{
+  "build": "0.4.50",
+  "iso_sha256": "aaccd66e41d7893db4366d4af7b0e331d725fd1ddcf78972b1da61f8b9514a03",
+  "xdelta_sha256": "7e4e8efe04d021642a27d98356e1008c51eccc537662e23b4acec629660f7f53",
+  "captures": {
+    "keyboard": "runs/v0450-121232-422262.png",
+    "trainer": "runs/v0450-121507-644328.png",
+    "results": "runs/v0450-121439-711790.png",
+    "page_1": "runs/v0450-news-01.png",
+    "page_5": "runs/v0450-news-05.png",
+    "page_7": "runs/v0450-news-07.png",
+    "page_12": "runs/v0450-news-12.png",
+    "page_17": "runs/v0450-news-17.png",
+    "page_26": "runs/v0450-news-26.png",
+    "page_29": "runs/v0450-news-29.png",
+    "page_33": "runs/v0450-news-33.png"
+  },
+  "issue": {
+    "date": "1984-01 Wk 2",
+    "pages": 34,
+    "draws": 2367,
+    "detected_japanese": 0,
+    "narrow_below_5": 0,
+    "adjacent_pairs": 1364,
+    "crowded": 0,
+    "correct_amounts": 20,
+    "table_headers": {
+      "12/6/12": 269,
+      "10/6/10": 16
+    },
+    "styled": 2067,
+    "style_issues": 0,
+    "cards": 39,
+    "margin_issues": 0,
+    "right_gap_2x": [
+      16,
+      19
+    ]
+  }
+}

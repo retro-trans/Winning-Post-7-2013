@@ -39,6 +39,19 @@ def dialogue_tiles():
             yield bytes(lo | hi << 4 for lo, hi in zip(coverage[::2], coverage[1::2], strict=True))
 
 
+def race_paper_icons():
+    """Blank, Square button and selection pointer in the dialogue texture format."""
+    for icon in range(3):
+        tile = Image.new("L", (32, 32))
+        pen = ImageDraw.Draw(tile)
+        if icon == 1:
+            pen.rectangle((4, 4, 27, 27), outline=255, width=3)
+        elif icon == 2:
+            pen.polygon(((2, 7), (29, 7), (16, 24)), fill=255)
+        coverage = [(value + 8) // 17 for value in tile.tobytes()]
+        yield bytes(lo | hi << 4 for lo, hi in zip(coverage[::2], coverage[1::2], strict=True))
+
+
 def segoe_metrics():
     chars = [chr(code) for code in range(32, 127)]
     font = reference_font()

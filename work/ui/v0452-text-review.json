@@ -1,0 +1,12 @@
+{
+  "build": "0.4.52",
+  "iso_sha256": "e0c2c265317621a539a44f2fb59baf9a09f03fbdd2ed0e8883531f1fe6667d7c",
+  "xdelta_sha256": "7d381fba564cd00768c84548bb4d2dd5a69a38ab272d7e8cb0b29f8bc09fbba0",
+  "captures": {
+    "keyboard": "runs/v0452-124025-709164.png",
+    "dialogue": "runs/v0452-124041-498703.png",
+    "front": "runs/v0452-124151-476759.png"
+  },
+  "purchase_forms": 8,
+  "verified_references": 1338
+}

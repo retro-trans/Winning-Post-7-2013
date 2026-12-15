@@ -49,7 +49,7 @@ RIVALRY_POSITION_CONTEXTS = (
 WIDTH_SWITCHES = (b"\x1bK", b"\x1bH")
 # Keep the observed timed ellipsis intact. Other 1B 56 uses have ordinary
 # text or a line break immediately after the two-byte control.
-TEXT_CONTINUATIONS = (*WIDTH_SWITCHES, b"\x1bk", b"\n", b"\x1bV\x81\x63", b"\x1bV")
+TEXT_CONTINUATIONS = (*WIDTH_SWITCHES, b"\x1bk", b"\n", b"\t", b"\x1bV\x81\x63", b"\x1bV")
 PRINTF_ARGUMENT = re.compile(r"%[%0-9A-Za-z]+")
 
 
@@ -230,12 +230,12 @@ def preserves_trailer(original, replacement, following):
 def rebuild(blob, replacements, *, relocate_banks=False, overflow_pages=False):
     """Repack eligible rows, optionally appending stock-sized cache pages."""
     banks = parse(blob)
-    if overflow_pages and (not relocate_banks or len(banks) != EXPECTED_BANKS):
-        raise ValueError("Overflow pages require the stock bank layout and relocation")
+    if overflow_pages and not relocate_banks:
+        raise ValueError("Overflow pages require relocation")
     output = bytearray()
     overflow = []
     pending = dict(replacements)
-    for bank in banks:
+    for physical, bank in enumerate(banks):
         number = bank.rows[0].bank
         rows = []
         changed = False
@@ -246,23 +246,32 @@ def rebuild(blob, replacements, *, relocate_banks=False, overflow_pages=False):
                 if not preserves_trailer(row, data, following):
                     raise ValueError(f"{row.identifier} needs a verified trailer before editing")
             rows.append(data)
-        if not changed:
-            output.extend(blob[bank.offset:bank.end])
-            continue
         capacity = bank.end - bank.offset
-        size = page_size(rows)
-        first_limit = BANK_BUFFER if number else capacity
-        if size > first_limit and overflow_pages:
-            primary, *tail = split_pages(rows, number, first_capacity=first_limit)
-            output.extend(pack_page(primary, capacity if number == 0 else 0))
-            overflow.extend(pack_page(page) for page in tail)
-            continue
-        if size > capacity and not (relocate_banks and number):
-            raise ValueError(f"Bank at {bank.offset:#x} needs {size - capacity} more bytes")
-        output.extend(pack_page(rows, capacity))
+        if not changed:
+            packed = blob[bank.offset:bank.end]
+        else:
+            size = page_size(rows)
+            first_limit = BANK_BUFFER if physical else capacity
+            if size > first_limit and overflow_pages:
+                primary, *tail = split_pages(rows, number, first_capacity=first_limit)
+                packed = pack_page(primary, capacity if not physical else 0)
+                start = bank.rows[0].index + len(primary)
+                for page in tail:
+                    overflow.append((number, start, pack_page(page)))
+                    start += len(page)
+            else:
+                if size > capacity and not (relocate_banks and physical):
+                    raise ValueError(f"Bank at {bank.offset:#x} needs {size - capacity} more bytes")
+                packed = pack_page(rows, capacity)
+        if physical >= EXPECTED_BANKS:
+            overflow.append((number, bank.rows[0].index, packed))
+        else:
+            output.extend(packed)
     if pending:
         raise ValueError(f"Unknown row IDs: {', '.join(sorted(pending))}")
-    output.extend(b"".join(overflow))
+    # Keep the overflow list in logical order when a translated base
+    # already contains spill pages from later banks.
+    output.extend(b"".join(payload for _, _, payload in sorted(overflow)))
     return bytes(output)
 
 

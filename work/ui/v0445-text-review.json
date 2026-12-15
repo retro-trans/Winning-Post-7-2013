@@ -1,0 +1,97 @@
+{
+  "build": "0.4.45",
+  "iso_sha256": "292e9052d7c40a30dfe00a5a626b99700e56944b08f48f7e9bdfba581287187c",
+  "xdelta_sha256": "58ba8ad09aeb936554c89c088a5fbf04dbcf6f83a934af0f0f52df96e64c62b3",
+  "captures": {
+    "series_menu": "runs/v0445-104922-671896.png",
+    "series_1": "runs/v0445-104933-034570.png",
+    "series_3": "runs/v0445-105012-077429.png",
+    "custom_race": "runs/v0445-105128-290329.png",
+    "tracks": "runs/v0445-105136-700388.png"
+  },
+  "draws": {
+    "tracks": "runs/v0445-tracks.json",
+    "series": "runs/v0445-series.json",
+    "font_order": [
+      "full",
+      "half",
+      "height"
+    ],
+    "track_names": [
+      14,
+      8,
+      14
+    ],
+    "track_headers": [
+      16,
+      10,
+      16
+    ],
+    "series_rows": [
+      14,
+      8,
+      14
+    ],
+    "series_pagination": [
+      12,
+      6,
+      10
+    ]
+  },
+  "measurements": {
+    "capture": "series_1",
+    "threshold": "PIL L < 88",
+    "columns": [
+      "Series",
+      "Race",
+      "Rules",
+      "Points"
+    ],
+    "left_edges": [
+      [
+        117,
+        393,
+        627,
+        754
+      ],
+      [
+        116,
+        393,
+        626,
+        754
+      ],
+      [
+        116,
+        392,
+        626,
+        753
+      ],
+      [
+        116,
+        393,
+        626,
+        753
+      ]
+    ],
+    "header_bottom_exclusive": [
+      86,
+      86,
+      86,
+      86
+    ]
+  },
+  "verified_labels": {
+    "versus": [
+      131,
+      138
+    ],
+    "racing-news": [
+      149,
+      310
+    ],
+    "extended-ui": [
+      88,
+      111
+    ]
+  }
+}

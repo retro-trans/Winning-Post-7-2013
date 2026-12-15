@@ -1,0 +1,8 @@
+{
+  "maturity": ["V. Early", "Early", "Late", "V. Late", "X. Late", "VE x2", "Early x2"],
+  "potential": ["None", "Normal", "Yes", "Lasting"],
+  "temper": ["V. Hot", "Hot", "Difficult", "Normal", "Calm"],
+  "surface": ["Turf", "Both", "Dirt"],
+  "style": ["Runaway", "Lead", "Stalk", "Close", "Deep", "Flex F", "Flex C", "Flex"],
+  "stride": ["Normal", "Short", "Long"]
+}

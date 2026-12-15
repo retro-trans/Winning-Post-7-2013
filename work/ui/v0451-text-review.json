@@ -1,0 +1,35 @@
+{
+  "build": "0.4.51",
+  "iso_sha256": "6908b85ca961dc644fb1fd718dca4e4ef46c4fb65e5ef4dc0957b137db76e314",
+  "xdelta_sha256": "d88f0686c71bc6cf0e1878f90c26c0629f709d000b9f7b9c469ba7b7e6b38dbd",
+  "captures": {
+    "keyboard": "runs/v0451-122656-752343.png",
+    "results": "runs/v0451-122927-540601.png",
+    "trainer": "runs/v0451-122941-771410.png",
+    "upcoming": "runs/v0451-122956-922416.png",
+    "alternate": "runs/v0451-123014-855407.png",
+    "pedigree": "runs/v0451-123016-892091.png"
+  },
+  "issue": {
+    "date": "1984-01 Wk 2",
+    "pages": 34,
+    "draws": 2367,
+    "detected_japanese": 0,
+    "narrow_below_5": 0,
+    "adjacent_pairs": 1364,
+    "crowded": 0,
+    "correct_amounts": 20,
+    "table_headers": {
+      "12/6/12": 269,
+      "10/6/10": 16
+    },
+    "styled": 2067,
+    "style_issues": 0,
+    "cards": 39,
+    "margin_issues": 0,
+    "right_gap_2x": [
+      16,
+      19
+    ]
+  }
+}

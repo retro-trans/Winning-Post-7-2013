@@ -1,0 +1,71 @@
+{
+  "build": "0.4.47",
+  "iso_sha256": "cc80bc0f3896de8bbdb1224abbdf66b305e4f31637a18d25b721ebce47d77e5f",
+  "xdelta_sha256": "30b3ae260fc13aa89493268eefb4bc31fc476e3da98986cc9d46fefd2dc79919",
+  "captures": {
+    "owner": "runs/v0447-112338-836472.png",
+    "horse": "runs/v0447-112424-922770.png",
+    "keyboard": "runs/v0447-112446-716262.png",
+    "top": "runs/v0447-112550-467998.png",
+    "preview": "runs/v0447-112601-013114.png",
+    "probables": "runs/v0447-112613-725784.png",
+    "review": "runs/v0447-112653-677896.png"
+  },
+  "issue": {
+    "date": "1984-01 Wk 2",
+    "pages": 34,
+    "draws": 2367,
+    "japanese": 252,
+    "distinct": 156,
+    "narrow_below_5": 35,
+    "replay_differences": {
+      "labels": 0,
+      "fonts": 0,
+      "coordinates": 0
+    },
+    "japanese_per_page": {
+      "3": 3,
+      "4": 3,
+      "5": 3,
+      "17": 10,
+      "18": 10,
+      "19": 20,
+      "20": 20,
+      "21": 30,
+      "22": 30,
+      "23": 28,
+      "24": 30,
+      "25": 12,
+      "28": 20,
+      "29": 13,
+      "31": 3,
+      "32": 3,
+      "33": 14
+    },
+    "font_order": [
+      "full",
+      "half",
+      "height"
+    ],
+    "article": [
+      10,
+      6,
+      10
+    ],
+    "probables_headers": [
+      12,
+      6,
+      12
+    ],
+    "probables_jockeys": [
+      12,
+      6,
+      12
+    ],
+    "preview_captions": [
+      12,
+      7,
+      12
+    ]
+  }
+}

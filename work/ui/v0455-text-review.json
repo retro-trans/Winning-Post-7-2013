@@ -1,0 +1,70 @@
+{
+  "build": "0.4.55",
+  "iso_sha256": "4c66081e2eafb84f020865b9195045a13b860cfb9d47c26c1f46c0e7dc75cbc7",
+  "xdelta_sha256": "6ed559c183d54caecd1d2a2844fbbfc08c1b6416daef02530c778f5c68acfdc2",
+  "captures": {
+    "details": "runs/v0455-131937-285504.png",
+    "silks": "runs/v0455-132228-306111.png",
+    "colors": "runs/v0455-132248-425432.png",
+    "results": "runs/v0455-wk3-results.png",
+    "alternate": "runs/v0455-wk3-alternate.png",
+    "graph": "runs/v0455-wk3-graph.png",
+    "factors": "runs/v0455-wk3-factors.png",
+    "pedigree": "runs/v0455-wk3-pedigree.png",
+    "stats": "runs/v0455-wk3-stats.png"
+  },
+  "issue": {
+    "date": "1984-01 Wk 2",
+    "pages": 34,
+    "draws": 2367,
+    "detected_japanese": 0,
+    "narrow_below_5": 0,
+    "adjacent_pairs": 1364,
+    "crowded": 0,
+    "correct_amounts": 20,
+    "table_headers": {
+      "12/6/12": 269,
+      "10/6/10": 16
+    },
+    "styled": 2067,
+    "style_issues": 0,
+    "cards": 39,
+    "margin_issues": 0,
+    "right_gap_2x": [
+      16,
+      19
+    ]
+  },
+  "verified_references": 1338,
+  "script_rows": 17998,
+  "japanese_rows": 2059,
+  "referenced_groups": 2147,
+  "workout": {
+    "height": 10,
+    "advance": 6,
+    "fields": 10,
+    "max_course_px": 38,
+    "max_effort_px": 36,
+    "max_name_part_with_prefix_px": 77
+  },
+  "art_notes": [
+    [
+      236,
+      [
+        0
+      ],
+      "Trainer card with English Rank and Runner"
+    ],
+    [
+      248,
+      [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "English profile, training graph, pedigree and history captions. Inspect native cells and HD variants."
+    ]
+  ]
+}

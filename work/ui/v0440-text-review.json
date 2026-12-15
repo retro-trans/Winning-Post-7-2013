@@ -1,0 +1,11 @@
+{
+  "build": "0.4.40",
+  "captures": {
+    "records": "runs/v0440-095807-330168.png",
+    "bios_japanese": "runs/v0440-095821-059011.png",
+    "bios_english": "runs/v0440-095825-468000.png",
+    "bios_next_list": "runs/v0440-095833-581761.png",
+    "bios_page_two": "runs/v0440-095844-667139.png",
+    "finances": "runs/v0440-095916-325026.png"
+  }
+}

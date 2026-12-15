@@ -1,0 +1,52 @@
+{
+  "build": "0.4.44",
+  "iso_sha256": "525fa3f7cbd50916cf1decb1c2838f817db3c3767cd55d29a8faadb530bac74b",
+  "xdelta_sha256": "e70653e4130054a0e722b4d051987e8e4745b4c8fd515d53e8177cfde8925033",
+  "captures": {
+    "custom": "runs/v0444-104309-186485.png",
+    "north_america": "runs/v0444-104318-449441.png",
+    "series": "runs/v0444-104351-771987.png",
+    "series_1": "runs/v0444-104353-727713.png",
+    "series_3": "runs/v0444-104425-146659.png",
+    "arc_day": "runs/v0444-104434-601419.png"
+  },
+  "draws": [
+    {
+      "source": "runs/v0444-tracks.json",
+      "tracks": 62,
+      "settings": [
+        14,
+        8,
+        14
+      ],
+      "headers": 5,
+      "header_settings": [
+        16,
+        10,
+        16
+      ]
+    },
+    {
+      "source": "runs/v0444-series.json",
+      "selections": 33,
+      "unique": 32,
+      "rows": 468,
+      "settings": [
+        14,
+        8,
+        14
+      ],
+      "page_numbers": 2,
+      "page_settings": [
+        12,
+        6,
+        10
+      ]
+    }
+  ],
+  "remaining": [
+    "Move headings to the visible left edge of each column.",
+    "Give entry labels a lighter outline against the tinted panel.",
+    "Check conditional news pages in career mode."
+  ]
+}

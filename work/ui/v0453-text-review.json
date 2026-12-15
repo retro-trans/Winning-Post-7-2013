@@ -1,0 +1,41 @@
+{
+  "build": "0.4.53",
+  "iso_sha256": "4d0292b1cb048dbe9c18a1215a7cb827d92653fef4067c8f15a317f1b73185c1",
+  "xdelta_sha256": "68dd53a736e6791dec995ca25bda0a1d2468680ea053c87ceed9231fa252ab39",
+  "captures": {
+    "price": "runs/v0453-124611-250938.png",
+    "keyboard": "runs/v0453-124728-995845.png",
+    "dialogue": "runs/v0453-124747-940965.png",
+    "weekend": "runs/v0453-124951-818575.png",
+    "trainer": "runs/v0453-125007-568830.png",
+    "profile": "runs/v0453-125023-035750.png",
+    "results": "runs/v0453-125025-023991.png",
+    "alternate": "runs/v0453-125027-007839.png"
+  },
+  "issue": {
+    "date": "1984-01 Wk 2",
+    "pages": 34,
+    "draws": 2367,
+    "detected_japanese": 0,
+    "narrow_below_5": 0,
+    "adjacent_pairs": 1364,
+    "crowded": 0,
+    "correct_amounts": 20,
+    "table_headers": {
+      "12/6/12": 269,
+      "10/6/10": 16
+    },
+    "styled": 2067,
+    "style_issues": 0,
+    "cards": 39,
+    "margin_issues": 0,
+    "right_gap_2x": [
+      16,
+      19
+    ]
+  },
+  "verified_references": 1338,
+  "script_rows": 17998,
+  "japanese_rows": 2059,
+  "referenced_groups": 2147
+}

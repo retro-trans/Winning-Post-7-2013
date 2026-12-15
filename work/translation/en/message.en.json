@@ -1,4 +1,6 @@
 {
+  "B59.164": {"2": "\"", "11": "  ", "18": "\""},
+  "B59.212": {"2": "............"},
   "B01.000": {
     "11": " has no racehorses.",
     "37": " owns no racehorses."
@@ -39,23 +41,31 @@
     "2": "It's asking a lot to expect this\nhorse to improve.",
     "29": "Retirement might be the only\noption."
   },
+  "B01.104": {
+    "2": "Helps horses that spook at other horses,",
+    "22": "their own shadows or similar sights.",
+    "44": "It can ",
+    "48": "also help ",
+    "52": "correct ",
+    "55": "their form."
+  },
   "B01.105": {
-    "2": "Helps horses that are sensitive to\nnoise.",
+    "2": "Helps horses sensitive to noise.",
     "28": "Some owners also use it for looks."
   },
   "B01.106": {
     "4": "Works like ",
     "9": "a hood.",
     "30": "Blinkers keep the ",
-    "37": "horse looking\nforward",
+    "37": "horse looking ahead",
     "62": "and help ",
     "65": "it focus ",
     "69": "on the ",
     "72": "race."
   },
   "B01.107": {
-    "2": "Gives the legs some protection.",
-    "30": "Some owners also use it for looks."
+    "2": "Bandages offer some leg protection.",
+    "30": "Some owners also use them for looks."
   },
   "B01.108": {
     "2": "Let the trainer choose the tack."
@@ -97,30 +107,30 @@
     "17": "helps young horses grow."
   },
   "B01.149": {
-    "2": "Exercises 2-year-olds not yet in\ntraining",
-    "19": "and horses on a break."
+    "2": "Exercises resting horses and",
+    "19": "2-year-olds yet to enter training."
   },
   "B01.150": {
-    "2": "Exercises 2-year-olds not yet in\ntraining",
-    "19": "and horses on a break.",
+    "2": "Exercises resting horses and",
+    "19": "2-year-olds yet to enter training.",
     "36": "(Greater effect)"
   },
   "B01.151": {
-    "2": "Exercises 2-year-olds not yet in\ntraining",
-    "19": "and horses on a break."
+    "2": "Exercises resting horses and",
+    "19": "2-year-olds yet to enter training."
   },
   "B01.152": {
-    "2": "Exercises 1-year-olds not yet in\ntraining",
-    "19": "and horses on a break."
+    "2": "Exercises resting horses and",
+    "19": "yearlings yet to enter training."
   },
   "B01.153": {
-    "2": "Exercises 1-year-olds not yet in\ntraining",
-    "19": "and horses on a break.",
+    "2": "Exercises resting horses and",
+    "19": "yearlings yet to enter training.",
     "36": "(Greater effect)"
   },
   "B01.154": {
-    "2": "Exercises 1-year-olds not yet in\ntraining",
-    "19": "and horses on a break."
+    "2": "Exercises resting horses and",
+    "19": "yearlings yet to enter training."
   },
   "B01.155": {
     "2": "Raises young horses."
@@ -187,7 +197,7 @@
   },
   "B01.172": {
     "2": "Cares for mares after foaling",
-    "19": "and injured horses. (Greater\neffect)"
+    "19": "and injured horses. (Greater effect)"
   },
   "B01.173": {
     "2": "Cares for mares after foaling",

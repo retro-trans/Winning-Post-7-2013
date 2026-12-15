@@ -1,0 +1,26 @@
+{
+  "build": "0.4.48",
+  "iso_sha256": "31981c1847f71ba76e66034ed835ee6077133ffef57e12febdb6df5fe83c7fd4",
+  "xdelta_sha256": "58f6fb39f3f9c2e7ba65288de42fbb56b55605ad976a10601c7491659ad86559",
+  "captures": {
+    "keyboard": "runs/v0448-114531-998498.png",
+    "price": "runs/v0448-114316-278081.png",
+    "page_5": "runs/v0448-news-05.png",
+    "page_12": "runs/v0448-news-12.png",
+    "page_17": "runs/v0448-news-17.png",
+    "page_21": "runs/v0448-news-21.png",
+    "page_25": "runs/v0448-news-25.png",
+    "page_26": "runs/v0448-news-26.png",
+    "page_28": "runs/v0448-news-28.png",
+    "page_31": "runs/v0448-news-31.png",
+    "page_33": "runs/v0448-news-33.png"
+  },
+  "issue": {
+    "date": "1984-01 Wk 2",
+    "pages": 34,
+    "draws": 2367,
+    "detected_japanese": 0,
+    "narrow_below_5": 3,
+    "correct_amounts": 20
+  }
+}

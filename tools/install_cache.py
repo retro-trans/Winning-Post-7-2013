@@ -28,14 +28,16 @@ def patch_validation(elf):
     return bytes(result)
 
 
-def build_patches(disc, archive_patches, helper):
+def build_patches(disc, archive_patches, helper, *, previous_marker=bytes(32)):
     archive = disc.files[ARCHIVE_DATA]
     cache = disc.files[CACHE]
     if archive.size != 444821504 or cache.size != 451771984 or disc.read(CACHE, 0, 4) != b"\0PGD":
         raise ValueError("Unexpected NPJH50747 install archive")
-    if any(disc.read(ARCHIVE_DATA, MARKER, 32)):
-        raise ValueError("The archive fingerprint needs the original zero padding")
+    if disc.read(ARCHIVE_DATA, MARKER, 32) != previous_marker:
+        raise ValueError("Unexpected archive fingerprint in input image")
     digest = hashlib.sha256()
+    if any(previous_marker):
+        digest.update(previous_marker)
     for member, offset, data in archive_patches:
         digest.update(member.encode("ascii") + b"\0")
         digest.update(RECORD.pack(offset, len(data)))

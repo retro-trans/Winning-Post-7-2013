@@ -7,81 +7,91 @@
     "labels": [
       {
         "id": "silks.selected",
-        "x": 7,
+        "x": 6,
         "y": 3,
         "width": 75,
         "height": 19,
         "sample_x": 76,
         "sample_y": 13,
-        "font_size": 12,
+        "font_size": 11,
         "color": "#414d19",
         "padding": 1,
         "align": "left",
-        "max_lines": 1
+        "max_lines": 1,
+        "category": "silks-legend",
+        "text_width": 69
       },
       {
-        "id": "silks.body_color",
-        "x": 86,
+        "id": "silks.legend.body",
+        "x": 81,
         "y": 3,
-        "width": 62,
+        "width": 67,
         "height": 19,
         "sample_x": 76,
         "sample_y": 13,
-        "font_size": 12,
+        "font_size": 11,
         "color": "#494237",
         "padding": 1,
         "align": "left",
-        "max_lines": 1
+        "max_lines": 1,
+        "category": "silks-legend",
+        "text_width": 46
       },
       {
-        "id": "silks.body_trim",
-        "x": 150,
+        "id": "silks.legend.body_trim",
+        "x": 148,
         "y": 3,
-        "width": 72,
+        "width": 76,
         "height": 19,
         "sample_x": 76,
         "sample_y": 13,
-        "font_size": 12,
+        "font_size": 11,
         "color": "#494237",
         "padding": 1,
         "align": "left",
-        "max_lines": 1
+        "max_lines": 1,
+        "category": "silks-legend",
+        "text_width": 54
       },
       {
-        "id": "silks.sleeve_color",
-        "x": 225,
+        "id": "silks.legend.sleeve",
+        "x": 224,
         "y": 3,
-        "width": 61,
+        "width": 65,
         "height": 19,
         "sample_x": 76,
         "sample_y": 13,
-        "font_size": 12,
+        "font_size": 11,
         "color": "#494237",
         "padding": 1,
         "align": "left",
-        "max_lines": 1
+        "max_lines": 1,
+        "category": "silks-legend",
+        "text_width": 43
       },
       {
-        "id": "silks.sleeve_trim",
-        "x": 291,
+        "id": "silks.legend.sleeve_trim",
+        "x": 289,
         "y": 3,
-        "width": 85,
+        "width": 88,
         "height": 19,
         "sample_x": 76,
         "sample_y": 13,
-        "font_size": 12,
+        "font_size": 11,
         "color": "#494237",
         "padding": 1,
         "align": "left",
-        "max_lines": 1
+        "max_lines": 1,
+        "category": "silks-legend",
+        "text_width": 53
       },
       {
         "id": "silks.body_pattern",
-        "x": 6,
+        "x": 2,
         "y": 197,
-        "width": 64,
-        "height": 18,
-        "font_size": 12,
+        "width": 68,
+        "height": 17,
+        "font_size": 11,
         "ink": [
           42,
           37,
@@ -95,15 +105,16 @@
           192
         ],
         "align": "left",
-        "stroke": 0
+        "stroke": 0,
+        "category": "silks-menu"
       },
       {
         "id": "silks.sleeve_pattern",
-        "x": 6,
-        "y": 215,
-        "width": 64,
+        "x": 2,
+        "y": 214,
+        "width": 68,
         "height": 17,
-        "font_size": 12,
+        "font_size": 11,
         "ink": [
           42,
           37,
@@ -117,15 +128,16 @@
           192
         ],
         "align": "left",
-        "stroke": 0
+        "stroke": 0,
+        "category": "silks-menu"
       },
       {
         "id": "silks.body_color",
-        "x": 6,
-        "y": 232,
-        "width": 64,
+        "x": 2,
+        "y": 231,
+        "width": 68,
         "height": 17,
-        "font_size": 12,
+        "font_size": 11,
         "ink": [
           42,
           37,
@@ -139,15 +151,16 @@
           192
         ],
         "align": "left",
-        "stroke": 0
+        "stroke": 0,
+        "category": "silks-menu"
       },
       {
         "id": "silks.body_trim",
-        "x": 6,
-        "y": 249,
-        "width": 69,
-        "height": 16,
-        "font_size": 12,
+        "x": 2,
+        "y": 248,
+        "width": 68,
+        "height": 17,
+        "font_size": 11,
         "ink": [
           42,
           37,
@@ -161,15 +174,16 @@
           192
         ],
         "align": "left",
-        "stroke": 0
+        "stroke": 0,
+        "category": "silks-menu"
       },
       {
         "id": "silks.sleeve_color",
-        "x": 6,
+        "x": 2,
         "y": 265,
-        "width": 67,
+        "width": 68,
         "height": 17,
-        "font_size": 12,
+        "font_size": 11,
         "ink": [
           42,
           37,
@@ -183,15 +197,16 @@
           192
         ],
         "align": "left",
-        "stroke": 0
+        "stroke": 0,
+        "category": "silks-menu"
       },
       {
         "id": "silks.sleeve_trim",
-        "x": 78,
-        "y": 249,
+        "x": 75,
+        "y": 248,
         "width": 68,
-        "height": 16,
-        "font_size": 12,
+        "height": 17,
+        "font_size": 11,
         "ink": [
           42,
           37,
@@ -205,15 +220,16 @@
           192
         ],
         "align": "left",
-        "stroke": 0
+        "stroke": 0,
+        "category": "silks-menu"
       },
       {
         "id": "silks.done",
-        "x": 78,
+        "x": 75,
         "y": 265,
-        "width": 64,
+        "width": 68,
         "height": 17,
-        "font_size": 12,
+        "font_size": 11,
         "ink": [
           42,
           37,
@@ -227,7 +243,8 @@
           192
         ],
         "align": "left",
-        "stroke": 0
+        "stroke": 0,
+        "category": "silks-menu"
       }
     ]
   }

@@ -1,5 +1,7 @@
 # Japanese text sources
 
+Open the [local search page](../work/source/japanese-review/index.html) for source IDs and candidates. The [0.4.62 review](v0462-text-review.md) lists the latest checks. The [0.4.35 review](v0435-text-review.md) covers earlier screens and the build procedure.
+
 The DATA.UNH directory has 654 records and 637 populated paths. All 638 populated records match a file path embedded in the decrypted executable. One populated path has two records. The filename hash at PSP address 0x08c2fc30 removes the DATA prefix and uppercases the remaining ASCII path. Eight assets contain an additional zlib stream. The named inventory is work/source/archive-files.json.
 
 | Area | Mapped | Pending |
@@ -9,26 +11,18 @@ The DATA.UNH directory has 654 records and 637 populated paths. All 638 populate
 | Race names | DATA/_ROOT/RC_NM.WP7. 4,076 entries and 3,208 distinct Japanese strings. All 4,076 labels in English in 0.1.9 | Historical spelling of Rogers Stakes is still provisional |
 | Racecourses | DATA/_ROOT/RC_TK.WP7. All 62 fixed-width track names in English in 0.1.9 | Track labels embedded in UI graphics are mapped separately |
 | Dictionary | B11 definitions and 225 executable headwords. All 475 B11 rows and 225 headwords are in English in 0.1.8. | Help outside the dictionary |
-| Horse names | DATA/_ROOT/HR_HN.WP7. 15,846 Japanese and stock Latin names, with byte-exact round trips for both fields | Check spelling and in-game fit across entry lists, profiles, race overlays and name editing |
-| Personnel | Both copies of the secretary and fixed personnel tables. Five secretary and 25 personnel records per copy | Wider representation for English names. Several names exceed the six-byte fields |
+| Horse names | All 15,846 HR_HN entries, 467 preset names and 36,419 distinct prefixes checked. The [name checker](../tools/check_generated_names.py) bounds all two-part combinations. | Review spelling and in-game fit of imported names and unusual affixes. |
+| Horse Bios | All 1,474 PH_HD entries link to English articles in B07, B30 and B46–B58. The [new catalog](../work/translation/en/horse-bios.en.json) covers B46.014–B58.099. | Check historical names and race details in the machine-assisted text |
+| Sire Lines | Records uses a separate list in members 100 and 285. All 457 distinct Japanese names in those two starting tables have display mappings. | Later generated names, custom entries and imported saves |
+| Personnel | 6,806 fields across two scenarios. Includes all 2,173 populated HU_DOW owner entries per scenario, 859 jockey and trainer records per scenario and seven owner companies. | Review transcriptions, edited names and less common display paths. |
 | Broadcast | DATA/RACE/racemsg.wpr.zlib contains 1,023 commentary rows, with Japanese in 1,020. All 1,020 text rows are in English in 0.2.0. | Other broadcast assets need format review |
-| Textures | 356 FTX files and 19,563 pages. OCR flagged 161 of 19,518 decoded pages and none of the five standalone disc PNGs | Confirm candidate rectangles and inspect the 45 undecoded FTX pages and other visual assets |
-| Videos | All 43 PMFs sampled at one-second intervals. Japanese OCR flagged 777 of 1,396 frames | Manually confirm timestamps and captions, including cards shorter than the sampling interval |
+| Textures | 356 FTX files and 19,563 pages. OCR flagged 157 images across 19,891 palette variants and five disc PNGs | Check the 108 manually selected pages, OCR results and HD overlays in context |
+| Videos | All 43 PMFs sampled at one-second intervals. Japanese OCR flagged 775 of 1,396 frames | Manually confirm timestamps and captions, including cards shorter than the sampling interval |
 | Install cache | All 434,396 decrypted blocks of CACHE.DNS match the translated DATA.UNB in 0.2.7 | Runtime acceptance of the rebuilt cache has no PSP verification |
 
 ## Remaining translation
 
-At 0.4.4, 2,074 of the 15,764 mapped message rows with non-ASCII source text outside B11 still need translation in the ISO. Of those, 2,072 contain kana or kanji. The image includes translations for 13,690 non-ASCII source rows, including 13,587 that contained kana or kanji. It also includes two previously empty source slots in B17.157 and B17.456. Run **python tools/coverage.py --messages-only --translated-iso IMAGE** to compare current English catalogs with a built ISO. Race commentary, dictionary entries, race labels, and racecourse names have complete English catalogs. A message row can hold several branches or display fragments. UI, other broadcast assets, video, and texture mapping is still in progress.
-
-The remaining non-ASCII message rows are distributed as follows. These counts come from the stock rows whose payloads still match the 0.4.4 ISO.
-
-| Banks | Remaining rows |
-| --- | ---: |
-| B09 | 162 |
-| B10 | 239 |
-| B46 | 86 |
-| B47–58 | 1,200 |
-| B59 | 387 |
+The 0.4.62 scan found zero Japanese literal spans in 17,998 installed message rows, including control-only records. The [B59 catalog](../work/translation/en/breeding-events.en.json) contains 392 rows with text. The other 16 are control-only rows. The scan tracks fullwidth symbols separately. Runtime substitutions, executable strings, artwork and movies still require in-game review.
 
 ## Working indexes
 

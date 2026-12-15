@@ -1,0 +1,113 @@
+[
+  {
+    "member": 481, "page": 0, "rect": [0, 0, 480, 256],
+    "ink": [46, 60, 15, 255], "left_aligned": true,
+    "clear": [
+      [[199, 53, 413, 72], [415, 60]],
+      [[70, 184, 244, 202], [199, 190]],
+      [[70, 205, 417, 224], [420, 216]]
+    ],
+    "labels": [
+      ["farm_staff.contract", 197, 53, 36, 19, 415, 17],
+      ["farm_staff.name", 234, 53, 74, 19, 415, 18],
+      ["farm_staff.fee", 393, 53, 22, 19, 415, 18],
+      ["farm_staff.policy", 68, 184, 49, 19, 199, 19],
+      ["farm_staff.eye", 68, 205, 62, 19, 420, 19],
+      ["farm_staff.pedigree", 161, 205, 62, 19, 420, 19],
+      ["farm_staff.breaking_in", 255, 205, 62, 19, 420, 19],
+      ["farm_staff.mating", 348, 205, 62, 19, 420, 19]
+    ]
+  },
+  {
+    "member": 251, "page": 0, "rect": [0, 160, 210, 160],
+    "ink": [55, 68, 18, 255], "left_aligned": true,
+    "labels": [
+      ["farm.level", 11, 28, 102, 18, 180, 21],
+      ["farm.cost", 11, 46, 102, 17, 180, 21],
+      ["farm.duration", 11, 63, 102, 17, 180, 21],
+      ["farm.upkeep", 11, 80, 102, 18, 180, 21],
+      ["farm.description", 11, 98, 102, 17, 180, 21]
+    ]
+  },
+  {
+    "member": 295, "page": 0, "rect": [0, 0, 380, 160],
+    "ink": [55, 68, 18, 255], "left_aligned": true,
+    "labels": [
+      ["club.name", 173, 8, 103, 18, 281, 22],
+      ["club.representative", 173, 26, 103, 18, 281, 22],
+      ["club.funds", 173, 44, 103, 18, 281, 22],
+      ["club.farm", 173, 62, 103, 17, 281, 22],
+      ["club.active", 173, 79, 103, 17, 281, 22],
+      ["club.youngstock", 173, 96, 103, 17, 281, 22],
+      ["club.broodmares", 173, 113, 103, 18, 281, 22],
+      ["club.stallions", 173, 131, 103, 18, 281, 22]
+    ]
+  },
+  {
+    "member": 563, "page": 0, "rect": [0, 0, 371, 148],
+    "ink": [55, 68, 18, 255], "left_aligned": true,
+    "labels": [
+      ["pair.rating", 0, 0, 48, 18, 90, 18],
+      ["pair.risk", 146, 0, 52, 18, 215, 21],
+      ["pair.theories", 4, 21, 240, 15, 310, 20],
+      ["pair.manager", 4, 104, 240, 15, 310, 20]
+    ]
+  },
+  {
+    "member": 563, "page": 0, "rect": [71, 148, 187, 28],
+    "ink": [45, 56, 15, 255],
+    "labels": [
+      ["factor.speed", 13, 2, 24, 12, 37, 17],
+      ["factor.stamina", 48, 2, 24, 12, 37, 17],
+      ["factor.power", 82, 2, 24, 12, 37, 17],
+      ["factor.burst", 117, 2, 24, 12, 37, 17],
+      ["factor.flex", 151, 2, 24, 12, 37, 17],
+      ["factor.speed_line", 17, 15, 44, 11, 62, 16],
+      ["factor.stamina_line", 80, 15, 44, 11, 62, 16],
+      ["factor.popular", 143, 15, 40, 11, 62, 16]
+    ]
+  },
+  {
+    "member": 563, "page": 0, "rect": [71, 176, 186, 28],
+    "ink": [45, 56, 15, 255],
+    "labels": [
+      ["factor.grit", 0, 2, 24, 12, 25, 17],
+      ["factor.early", 36, 2, 23, 12, 25, 17],
+      ["factor.late", 70, 2, 24, 12, 25, 17],
+      ["factor.temper", 105, 2, 24, 12, 25, 17],
+      ["factor.founder", 148, 2, 35, 12, 25, 17],
+      ["factor.rare", 17, 15, 43, 11, 65, 16],
+      ["factor.notable", 148, 15, 35, 11, 65, 17]
+    ]
+  },
+  {
+    "member": 563, "page": 0, "rect": [258, 148, 46, 18],
+    "transparent": true, "ink": [55, 68, 18, 255],
+    "labels": [["pair.shares", 0, 0, 46, 18, 0, 21]]
+  },
+  {
+    "member": 563, "page": 0, "rect": [258, 166, 46, 18],
+    "transparent": true, "ink": [55, 68, 18, 255],
+    "labels": [["pair.extra", 0, 0, 46, 18, 0, 21]]
+  },
+  {
+    "member": 563, "page": 0, "rect": [258, 184, 46, 18],
+    "transparent": true, "ink": [55, 68, 18, 255],
+    "labels": [["pair.range", 0, 0, 46, 18, 0, 21]]
+  },
+  {
+    "member": 563, "page": 0, "rect": [258, 202, 46, 18],
+    "transparent": true, "ink": [55, 68, 18, 255],
+    "labels": [["pair.surface", 0, 0, 46, 18, 0, 21]]
+  },
+  {
+    "member": 563, "page": 0, "rect": [258, 220, 46, 18],
+    "transparent": true, "ink": [55, 68, 18, 255],
+    "labels": [["pair.growth", 0, 0, 46, 18, 0, 21]]
+  },
+  {
+    "member": 563, "page": 0, "rect": [258, 238, 46, 18],
+    "transparent": true, "ink": [55, 68, 18, 255],
+    "labels": [["pair.temper", 0, 0, 46, 18, 0, 21]]
+  }
+]

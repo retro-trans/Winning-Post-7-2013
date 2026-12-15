@@ -1,5 +1,327 @@
 # Changelog
 
+## 0.8.0 (first public PSP release, 2026-12-15)
+
+- Packaged the verified 0.4.88 English PPSSPP HD build for the original Japanese v1.02 ISO. The game data and output checksum are unchanged.
+- Added Retro Trans Automatic support for NPJH50747 and manual installation instructions. See the [release notes](docs/releases/v0.8.0.md).
+
+## 0.4.88 (local PPSSPP HD, 2026-12-15)
+
+- Centered “Not yet stabled” on the Results tab. The Stable field now measures the complete training base and trainer name before reducing the font width.
+- Fixed the manager's surname in the 2014 introduction and matched the foal's name and year to the auction card. Reviewed all three versions of the secretary's reply. See the [horse card and manager checks](docs/v0488-stable.md).
+
+## 0.4.87 (local PPSSPP HD, 2026-12-15)
+
+- Translated the Payouts amounts to English yen with digit grouping. Gave the race number, weather and track condition separate space in the top strip.
+- Separated jockey, horse and finishing position in the post-race menu. Positions now read “1st”, “2nd”, “3rd” and so on. See the [race result checks](docs/v0487-results.md).
+
+## 0.4.86 (local PPSSPP HD, 2026-12-15)
+
+- Changed the Paper's pedigree facts to horizontal English. The sire's top foal now uses its Latin name, and wins use the English race titles.
+- Repeated runner numbers in the pedigree cells and labeled the Square button “Next horse” in the footer. See the [Paper controls and verification](docs/v0486-paper.md).
+
+## 0.4.85 (local PPSSPP HD, 2026-12-15)
+
+- Redrew all 11 Change Tactics headings at double resolution. White labels on dark olive and dark labels on the five colored cells replace the fuzzy outlines. See the [in-game comparison and checks](docs/v0485-tactics.md).
+
+## 0.4.84 (local PPSSPP HD, 2026-12-15)
+
+- Redrew the farm manager contract panel in the HD font. The training focus badge, four grades, names and fees now have separate space. Shortened the replacement option to “Swap.”
+- Horse details and lists now use the same Latin club names as the other owner screens, including Thunder R. See the [contract and owner checks](docs/v0484-contracts.md).
+
+## 0.4.83 (local PPSSPP HD, 2026-12-15)
+
+- Translated all 11 farm districts on the Hokkaido map. Mukawa and the other selected districts now use bold dark lettering on a yellow highlight.
+- Shortened district descriptions to fit the map panel and made the spelling of Mombetsu consistent with its label.
+- Removed the second keyboard for the domestic farm name during setup, including the 2014 start. The game now derives the sorting entry from the confirmed name. See the [farm setup checks](docs/v0483-farm-map.md).
+
+## 0.4.82 (local PPSSPP HD, 2026-12-15)
+
+- Custom Latin names now use the variable-width font in dialogue, regular labels, the typing preview, race commentary and the newspaper. The cursor follows the typed letters.
+- The display code reads existing fullwidth names without changing saved names or character limits. See the [custom name checks](docs/v0482-custom-names.md).
+
+## 0.4.81 (local PPSSPP HD, 2026-12-15)
+
+- Translated the domestic farm naming choices to “Ranch” and “Farm” in the same order as the question. Translated the editor's suffix choices too.
+- Fixed the player's domestic farm name so the confirmation shows the chosen ending with a space. Both choices previously displayed “Farm”. See the [menu and confirmation checks](docs/v0481-farm-endings.md).
+
+## 0.4.80 (local PPSSPP HD, 2026-12-15)
+
+- Fixed the squeezed fractions on the Finish screen. Times and margins now start at the same position, and the results table and winner details use proportional letter spacing.
+- Added space between horse names and origin marks. Shortened the two longest statuses to “Dist.” and “DNF” on this screen. See the [in-game examples and checks](docs/v0480-finish.md).
+
+## 0.4.79 (local PPSSPP HD, 2026-12-15)
+
+- Translated the newspaper's betting labels and horse origin marks. Moved the selection arrow beside the runner number to clear the origin mark.
+- Balanced two-line names in the newspaper so “Par ci Par la” breaks after “ci”.
+- Adjusted spacing in live commentary and centered camera captions using the width of the letters. See the [screens and checks](docs/v0479-paper-and-camera.md).
+
+## 0.4.78 (local PPSSPP HD, 2026-12-15)
+
+- Fixed Japanese horse names on the Turf and Dirt Course Records pages when a horse sets a new record during play. The display now uses the game's English horse names for existing saves as well. Checked the [nine Chukyo records and all eleven tabs](docs/v0478-course-records.md).
+
+## 0.4.77 (local PPSSPP HD, 2026-12-14)
+
+- Set the race title, horse, sire and dam horizontally on the original race newspaper. Each runner stays under its own tipster marks, odds and number.
+- Added a Square button shortcut to cycle through visible runners. The triangle marks the selected horse and the footer repeats its name and pedigree in larger type. See the [in-game screens and verification notes](docs/v0477-newspaper.md).
+
+## 0.4.76 (local PPSSPP HD, 2026-12-14)
+
+- Formatted YTD Purse in yen on the Leading Owners and Leading Breeders pages, including zero earnings.
+- Redrew the full Explosiveness heading in the stallion list and shortened Private Ownership to Private in the Status column so it clears the stud name.
+- Added an [interactive horizontal racecard study](work/ui/v0476-racecard.html) for review. The in-game racecard is unchanged. See the [screen checks and design notes](docs/v0476-standings.md).
+- Revised the mockup to match the printed race newspaper. It now includes two nine-runner pages, bracket shading, race badges, recent form and a separate page of predictions. This revision changes only the mockup and its documentation.
+- Added a [separate comparison](work/ui/v0476-newspaper.html) that keeps the original tipster grid and tests two ways to read names horizontally. The ISO remains unchanged.
+
+## 0.4.75 (local PPSSPP HD, 2026-12-14)
+
+- Translated all 30 horse ability choices and redrew the option labels, grades and distance range on the racehorse and stallion panels.
+- Translated the custom jockey's missing surname and given name prompts.
+- Removed the Phonetic row from the trainer, owner and farm cards. Raised the trainer's traits, owner silks and farm information. Club and farm headings now use the English name catalog. See the [screen checks](docs/v0475-editor.md).
+
+## 0.4.74 (local PPSSPP HD, 2026-12-14)
+
+- Added English runner and rider names to the paddock, parade and finish table. The starting lineup and commentary use the same runner names. The winner panel shows the sire and dam in English.
+- Replaced the wide gaps in live commentary with proportional letter spacing and word wrapping. Translated the camera and track captions and refreshed the paddock and finish labels.
+- Switched the horse editor to English names and four-digit foaling years. Updated the stat labels, grades and chart lettering, and shortened Deep Close to Deep Cl. to keep it clear of Stride. See the [screen checks](docs/v0474-race-editor.md).
+
+## 0.4.73 (local PPSSPP HD, 2026-12-14)
+
+- Set foal ages in the project font and shortened Distance Fit labels so they clear the Temper column.
+- Added English runner names to both halves of Win / Place Odds and to the vertical race paper alongside the sire, dam and race title. Adjusted reporter spacing and the venue heading.
+- Redrew Place Bets and all five betting slips with sharper type and stronger contrast. Separated bet counts from the labels, removed a duplicate “yen” in the introduction and fixed the singular “1 bet”. See the [screen checks](docs/v0473-race-day.md).
+
+## 0.4.72 (local PPSSPP HD, 2026-12-14)
+
+- Redrew the jockey G1 Wins table, spaced the title and sharpened the Sire Lines legend. The four color keys now read Active, Retired, My Active and My Retired.
+- Rebalanced the Horse and Leading submenus in Koei Sports so Next Starts, Owners and Jockeys use the same type as their neighbors.
+- Switched the sire tables to Latin names. New Sires to Watch also has clearer numbers, yen fees and a wider Major Wins column. The news article now checks parent names against the English name catalog.
+- Removed the Japanese counter from Foals Born and shortened Late Maturing to Very Late on the broodmare card. See the [screen checks](docs/v0472-racing-ui.md).
+
+## 0.4.71 (local PPSSPP HD, 2026-12-14)
+
+- Fixed the crash when opening Paper on race day. English reporter comments overflowed a 149-byte buffer sized for Japanese and corrupted the heap. The buffer now holds 1,024 bytes.
+- Reporter comments now wrap at word boundaries across the full panel width, with spaces between sentences and Latin digits. Long comments use a slightly narrower type, and any remainder ends with an ellipsis. See the [crash analysis and checks](docs/v0471-paper-crash.md).
+
+## 0.4.70 (local PPSSPP HD, 2026-12-14)
+
+- Redrew all ten farm facility names and the upgrade panel. Costs and monthly upkeep use English yen amounts, build time uses weeks, and descriptions fit the three available lines.
+- Separated the club report labels from the representative, balance and horse counts. Club funds now use the same currency format.
+- Translated the breeding comparison, factor legend and Rating panel. Gave each parent's fee or value, age, coat and attributes room to fit. See the [May 1987 screen checks](docs/v0470-farm-panels.md).
+
+## 0.4.69 (local PPSSPP HD, 2026-12-14)
+
+- Active Siblings, broodmare Progeny and race tactics now read Latin horse names from the same records as Race Entry. Tactics uses the jockey surname directly. Existing saves keep their original names.
+- Updated Overseas Cards pricing, dates, headings and row spacing. Reformatted sibling averages, stud fees, shares, sire rankings and progeny results.
+- Separated coat colors from the shoulder prompt, left room for pedigree factors, and confined major wins to the area beside the distance chart.
+- Redrew farm and stallion standings, removed Japanese rank suffixes, and separated Rapport from its value. See the [screen checks](docs/v0469-horse-cards.md).
+
+## 0.4.68 (local PPSSPP HD, 2026-12-14)
+
+- Mapped all 81 Versus keys to distinct letters, digits and symbols on the keyboard, input preview and horse card. The original two-byte codes and 48 positions stay unchanged.
+- Centered each character in its own box, redrew the password heading and fixed six punctuation marks that the stock font displayed as @.
+- Added Latin horse names and standard age digits to the Versus edit list. See the [key map and test notes](docs/v0468-versus-review.md).
+
+## 0.4.67 (local PPSSPP HD, 2026-12-14)
+
+- Matched the horse and jockey lookups in Race Entry to the race card. Translated the date, title and entry statuses, redrew the headings and buttons, and fixed jockey surnames in planned entries.
+- Redrew Auto Advance, including the week picker, dates, event list and pause controls. Square now reads Switch Selection here and still reads Select Trait in the jockey editor.
+- Switched starred foals to Latin names and separated birth years from dam names. Translated the owner and farm fields, formatted yen amounts and made room for the sire column.
+- Applied the English sire-line list to the stallion table and fitted annual earnings inside the viewport. See [screenshots and verification](docs/v0467-entry-review.md).
+
+## 0.4.66 (local PPSSPP HD, 2026-12-14)
+
+- Stored the short Rotation presets separately. This restores the Turf label on race cards and protects other text that shares the end of a preset name.
+- Shortened Set Weights to Set Wt on small cards so the fillies marker has room. Added [verification notes](docs/v0466-meet-review.md).
+
+## 0.4.65 (local PPSSPP HD, 2026-12-14)
+
+- Translated Entries, Results, the meeting picker, calendar regions and overseas headings. Switched the race card to Latin horse names, rider and trainer surnames, proportional dates, grades, distances and yen amounts.
+- Redrew the month strip and column headings. Kept each stakes card's race, grade, weight rule and sex restriction within the card.
+- Split merged Rotation names in existing English saves on display. Shortened presets for new careers and aligned the schedule list and details. Superseded by 0.4.66 after a missing Turf label was found in testing.
+
+## 0.4.64 (local PPSSPP HD, 2026-12-14)
+
+- Gave Major Wins two wider columns and added 129 compact race captions to the existing 16. Full race names remain in the race directory.
+- Matched G1, G2, G3 and OP to the Results typeface and redrew finishing positions at double resolution. Aligned the horse header and attribute values.
+- Updated the trainer and farm introduction cards with sharper labels and more room for the values. Added [layout checks and screenshots](docs/v0464-font-review.md).
+
+## 0.4.63 (local PPSSPP HD, 2026-12-13)
+
+- Translated the custom jockey commands, removed Reading from both custom menus and kept Auto Stats where available. The game now creates its sorting key from the name.
+- Doubled surname and given name entry to six Latin characters each. Saved names reopen in the keyboard and display in given-name-first order. The save layout is unchanged.
+- Aligned the three riding-style labels to the left of the rating controls, updated the HD command captions and changed the Square prompt to Select Trait.
+- Added [editor checks](tools/check_generated_names.py) and [test notes](docs/v0463-text-review.md).
+
+## 0.4.62 (local PPSSPP HD, 2026-12-13)
+
+- Translated the remaining 385 Japanese messages in B59. All 408 entries and 58 script calls passed verification. The installed message scan found no Japanese text in any of the 17,998 rows.
+- Added Latin display names for 2,173 owner records in both scenarios. Revised 160 jockey and trainer spellings, including single names that had been split and reversed. Switched to a sorted name table for faster lookups.
+- Added Latin previews for partially edited Auto names and removed extra spaces between joined name parts. Preserved voice IDs and save fields. Added [name checks](tools/check_generated_names.py) and [review notes](docs/v0462-text-review.md).
+
+## 0.4.61 (local PPSSPP HD, 2026-12-13)
+
+- Added Latin horse and prefix entry, Latin voice choices and readable Auto names. Kept the game's name-part IDs for pronunciation and saves.
+- Localized the seven corporate owners, representative and farm fields, active horses, regular jockeys, stable names and trainer dialogue lookups. Aligned ages, class badges, records, distances and yen amounts.
+- Redrew the horse assessment, meet schedule and monthly accounts. Standardized the chart and attribute labels and separated the amounts from their headings.
+- [Screen checks and limits](docs/v0461-text-review.md). The 385 remaining Japanese message rows in B59 are still open.
+
+## 0.4.60 (local PPSSPP HD, 2026-12-13)
+
+- Added 1,286 machine-assisted English horse biographies. All 1,474 historical entries now link to English text. Added ten cache pages and verified the logical row map and the new article contents.
+- Centered 81 short trophy titles. Localized 457 sire-tree names across both starting scenarios and corrected the display field for marked sale horses.
+- Redrew Display and Sound settings at 2×, aligned the race columns and reduced the smallest pedigree generation to seven pixels. Left space for the coat and class fields on horse cards.
+- [Review and limits](docs/v0460-text-review.md). The remaining 385 Japanese message rows are in B59. Biographical details still need further editorial review.
+
+## 0.4.59 (local PPSSPP HD, 2026-12-12)
+
+- Translated 226 auction rows and revised five English rows. Kept all 257 auction script calls and checked 48 training-sale assessments.
+- Widened the Horse Bios tab label. [Verified](docs/v0459-text-review.md) the auction dialogue, rebuilt message directories and exact patch reconstruction.
+
+## 0.4.58 (local PPSSPP HD, 2026-12-12)
+
+- Translated the remaining 162 jockey event rows and revised 18 earlier translations. Rebuilt both message directories and checked all 17,998 row locations.
+- Aligned horse names and race titles in My Racehorses. Localized results, status, earnings, trainer, breeder and sale fields. Sharpened the tack preview labels.
+- [Verified](docs/v0458-text-review.md) both list views at all 16 scroll positions, 34 newspaper pages and exact patch reconstruction. The scan now finds 1,897 Japanese-bearing script rows.
+
+## 0.4.57 (local PPSSPP HD, 2026-12-12)
+
+- Aligned the Auto Tack menu, titles and color captions. Revised four help entries to fit their box at a common size.
+- Added checks for help overflow and font changes. [Verified](docs/v0457-text-review.md) five tack selections, six profile transitions, the silks preview and 34 newspaper pages.
+
+## 0.4.56 (local PPSSPP HD, 2026-12-12)
+
+- Kept the silks captions clear of all four color swatches, aligned seven menu buttons and used one type size for body and sleeve previews.
+- [Verified](docs/v0456-text-review.md) 41 pattern selections in PPSSPP, the profile tabs and 34 newspaper pages. The separate tack editor still has overlapping captions.
+
+## 0.4.55 (local PPSSPP HD, 2026-12-12)
+
+- Translated the training partner and graph legend. Aligned the workout row, dates and grades and added 70 native profile cells.
+- Added searchable panel captures. The [replay](docs/v0455-text-review.md) covers all profile tabs and identifies the silks menu and swatch collisions.
+
+## 0.4.54 (local PPSSPP HD, 2026-12-12)
+
+- Fixed the purchased horse's profile heading while keeping the original name ID and reserving space for its origin marker.
+- Verified the name on all five profile tabs and replayed 34 newspaper pages. The [review](docs/v0454-text-review.md) records the remaining Japanese and compressed text in Graph.
+
+## 0.4.53 (local PPSSPP HD, 2026-12-12)
+
+- Fixed odd-length Latin names at confirmation. The Week 2 replay now keeps the original name IDs and uses the full spelling in dialogue.
+- Verified both Results views, the trainer card, all 34 newspaper pages and the patch. The [review](docs/v0453-text-review.md) identifies a separate Japanese name path in the profile heading.
+
+## 0.4.52 (local PPSSPP HD, 2026-12-12)
+
+- Added 70 seasonal, racing and breeding labels. Fixed singular and plural purchase prompts, and unified result columns at 13/7/13.
+- Verified eight prompt combinations, 16 run-style widths and 1,338 label references. The [confirmation trace](docs/v0452-text-review.md) shows why the horse name still lost its last letters after editing.
+
+## 0.4.51 (local PPSSPP HD, 2026-12-12)
+
+- Added 185 English race-day, scheduling and system labels. Unified weekend result rows and corrected the trainer panel and upcoming race entry.
+- Verified 1,243 references and the decoded patch. The [review](docs/v0451-text-review.md) records the Week 3 replay, the name confirmation issue and the remaining candidate count.
+
+## 0.4.50 (local PPSSPP HD, 2026-12-12)
+
+- Matched the newspaper navigation frame to the rendered text. Aligned race card dates, unified table sizes and corrected grade and record units.
+- Replayed 34 pages and verified the decoded patch. The [review](docs/v0450-text-review.md) documents the 184 corrected type warnings, all 39 aligned cards and the next two screens needing work.
+
+## 0.4.49 (local PPSSPP HD, 2026-12-12)
+
+- Restored the last letter of odd-length Latin names on the keyboard. Removed 71 duplicate yen suffixes and revised eight newspaper templates.
+- Corrected standings names, rate headings, percentage symbols and race card dates. Checked 2,367 draws across 34 pages, 1,354 adjacent pairs and the decoded patch. The [review](docs/v0449-text-review.md) includes the remaining alignment issues.
+
+## 0.4.48 (local PPSSPP HD, 2026-12-12)
+
+- Fixed 20 alternate address loads, including the empty-record branch. Added English newspaper standings, payouts and record names. Checked 1,033 references and the decoded patch.
+- The January week 2 replay reduced Japanese text draws from 252 to zero and compressed labels from 35 to three. The [screen review](docs/v0448-text-review.md) documents remaining visual issues.
+
+## 0.4.47 (local PPSSPP HD, 2026-12-12)
+
+- Translated 29 weekly racing labels and three autumn headings. Added English article wrapping, surname and digit display, and consistent font sizes for the Probables table. Included writable UI buffers in the linked section.
+- Added an in-game news tab to the local search. Two runs of the January week 2 issue matched across 2,367 text draws. The [review](docs/v0447-text-review.md) identifies 252 Japanese draws and 35 compressed labels still to check. Validated 1,008 references and an exact xdelta round trip.
+
+## 0.4.46 (local PPSSPP HD, 2026-12-12)
+
+- Added 286 English labels, owner names and a newspaper masthead. Corrected fractional glyph positioning, weather columns and picture captions. Verified the owner and horse substitutions during the first career week.
+- Checked 975 installed references, 1,824 authenticated install blocks and an exact xdelta round trip. The [career review](docs/v0446-text-review.md) records remaining news and keyboard issues.
+
+## 0.4.45 (local PPSSPP HD, 2026-12-12)
+
+- Found previously missed text with full-width spaces and trademark symbols. Added 88 English entries for save errors, travel, training, racing, payouts, betting and PS3 linking. Added exact grouping of referenced strings and four HR_LH name records to the local index.
+- Aligned the four Series Mode headings to within one captured pixel of the first three rows and outlined the entry headings. Verified 62 track names, 468 series data draws, 559 string references, 1,826 authenticated cache blocks and an exact xdelta round trip. See the [review notes](docs/v0445-text-review.md).
+
+## 0.4.44 (local PPSSPP HD, 2026-12-12)
+
+- Added 149 news headings, labels and formats. Rebuilt 30 HD panel sprites, matched the Custom Race status line widths and widened the track and series race columns. Shortened three race names in lists.
+- The [ISO check](tools/check_racing_ui.py) verified 448 references to 280 entries and measured 62 track and 32 series names. Muted PPSSPP confirmed all 62 track labels and 468 Series Mode data draws use the same font settings. The [captures](work/ui/v0444-text-review.json) show a small remaining heading offset and a low-contrast trainer heading. News layouts still need a career playthrough.
+- Authenticated 1,826 changed cache blocks. The reconstructed ISO matched the build hash. No physical PSP test.
+
+## 0.4.43 (local PPSSPP HD, 2026-12-12)
+
+- Added English strings for Custom Race, Series Mode, replay and data management. Updated 16 Versus buttons and centered the five track headings. Matched the height of names, distances and Series Mode rows.
+- Verified 131 strings at 138 references, unchanged password alphabets, 1,826 authenticated cache blocks and an exact xdelta reconstruction. Checked five track groups, all 32 series, exit prompts and the password keyboard in muted PPSSPP. The [review](docs/v0443-text-review.md) identifies remaining width changes.
+
+## 0.4.42 (local PPSSPP HD, 2026-12-12)
+
+- Translated 250 placements on 16 native pages covering five betting slips, Versus menus, tactics, race margins and the result boards. Matched 30 shared Versus labels across two palettes. Corrected Rulership in the biography index.
+- Verified ISO page contents, the xdelta round trip and 1,827 authenticated cache blocks. Muted PPSSPP tests exposed additional Japanese and compressed text in the live Custom Race and Series Mode screens. See the [capture notes](work/ui/v0442-text-review.json).
+
+## 0.4.41 (local PPSSPP HD, 2026-12-12)
+
+- Counted 35,365 Japanese literal spans. Kept shorter matches outside parsed text in a separate local report with command hints and offsets.
+- Added timelines for all 43 movies to the local review index. Linked the 207 known caption IDs to their draft or installed status and 775 OCR hits to their surrounding frames.
+- Translated 67 labels across nine native pages for race entry, betting, results, scenarios, shares and status badges. Checked the shared font settings for 1,212 placements in 87 groups.
+- Gave single race names the full line, balanced paired names by measured width and widened the positive and negative balance limits equally.
+- Checked all ten biography tabs and one through four wins in muted PPSSPP. Verified the nine pages in the ISO, refreshed the search index and reproduced the ISO from the original disc image and xdelta. See the [review notes](docs/v0441-text-review.md).
+
+## 0.4.40 (local PPSSPP HD, 2026-12-12)
+
+- Alphabetized Horse Bios and linked all 1,474 display names to their original records and articles. Added horse and parent search to the offline index.
+- Applied word wrapping to the 188 English articles, aligned the biography fields and converted the finance graph to yen.
+- Verified the local patch, article pagination and both screens. The [review](docs/v0440-text-review.md) records two remaining width issues.
+
+## 0.4.39 (local PPSSPP HD, 2026-12-12)
+
+- Adjusted the widths of the farm earnings, horse, sire, dam and line columns. Long names keep their row height. Shortened common maiden and debut race labels on the Results tab.
+- Added exact display-name matches for 44 breeding staff and 25 other personnel. Compared all populated staff and jockey names across both scenarios.
+- Checked 25 farms and all 75 gift horses with prices and parent columns in PPSSPP. Verified both Results views, reran the Japanese inventory and compared the patched ISO with the local build. See the [review notes](docs/v0439-text-review.md) for limitations and hashes.
+
+## 0.4.38 (local PPSSPP HD, 2026-12-12)
+
+- Localized the gift list's starred horse names, prices and ages. Used proportional lettering for parents, sire lines and notable runners.
+- Standardized the two race-history tables at a common row height. Added short jockey names, Roman dates and full distances with T or D for the surface.
+- Added the native label size and baseline report to the local index. Checked referenced text starts after binary fields and found 92 additional executable candidates.
+- Verified both history views for Sakura Gaisen. The reconstructed patch matched the ISO. A partially visible next column on the horse and farm lists still clipped some names.
+
+## 0.4.37 (local PPSSPP HD, 2026-12-12)
+
+- Centered ten cropped horse results headings in their actual draw widths and generated the sprite size filter from the HD layouts.
+- Added 37 single-field jockey and trainer spellings. Corrected farm list earnings, owner and farm runner names, weekly race times and clearance around the origin mark.
+- Added code and data pointer hints for Japanese text in the local search index. Verified the local patch by decoding it and comparing SHA-256 hashes.
+
+## 0.4.36 (local PPSSPP HD, 2026-12-12)
+
+- Applied shared HD type sizes to list headings, detail cards and status badges. Added English course headings, jockey names and horse names on the weekly results board.
+- Added 224 breeder names, Latin horse titles, English earnings, week and race status fields to the horse card. Verified the first gift horse in PPSSPP.
+- Expanded the local Japanese index to include 18 roster files and their kana readings. The local patch decoded to the same SHA-256 as the tested image.
+
+## 0.4.35 (local PPSSPP HD, 2026-12-12)
+
+- Removed forced horizontal expansion of single-letter sex markers on the Legends list.
+- Adjusted the farm summary so the leading horse and race share one row above the list. Reused the farm name catalog, changed the earnings and count displays, and added HD farm captions.
+- Added a searchable offline index for installed dialogue and candidate text in the executable, data tables, artwork and sampled movies. Reports stay in the ignored source directory.
+
+## 0.4.34 (local PPSSPP HD, 2026-12-12)
+
+- Added 139 horse and parent names for the 54 Legends entries, corrected the progress percentage and separated the status and birth year. Added English heading artwork and 11 alphabetical dictionary tabs.
+- Added 47 native labels for pedigrees, race menus, setup, versus mode, odds and install settings. Inset the long Options label and moved the edit import prompt's line break.
+- Localized new save descriptions. Existing save metadata stays as written by the earlier build.
+
+## 0.4.33 (local PPSSPP HD, 2026-12-12)
+
+- Grouped native labels by role for shared type sizes and baselines. Centered HD labels by their visible ink and retained text height when fitting long roster names into narrow columns.
+- Rebuilt indexed atlases and their authenticated install cache from the stock ISO alongside the HD executable. Extended office menu coverage and translated Legends status strings.
+- Detected the tab-delimited farewell in B62.112 and corrected punctuation in B59.164 and B59.212. Added direct ISO text scanning and export of additional texture formats and palettes.
+
 ## Unreleased
 
 - Added the setup and handoff for a fresh clone, the v0.4.32 PPSSPP delta, and the v0.4.24 HD development base delta. The HD name builder now reads the English personnel catalog and recovers original name keys from the local stock ISO.

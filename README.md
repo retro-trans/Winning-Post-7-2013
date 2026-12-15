@@ -10,33 +10,35 @@ The project needs English editing and playtesting, especially for the racing dic
 
 ## Play it
 
-**v0.4.32** is the latest tested PPSSPP preview. It includes English dialogue, menus, race and horse names, and an embedded 2× Segoe UI font. A GitHub release is pending. [Download the v0.4.32 xdelta patch](patches/Winning-Post-7-2013-English-v0.4.32-PPSSPP-HD.xdelta)
+[Download v0.8.0](https://github.com/retro-trans/Winning-Post-7-2013/releases/tag/v0.8.0) for **PPSSPP**. This first public release includes English dialogue, menus, race and horse names, a translated farm map, horizontal pedigree names and an embedded 2× Segoe UI font.
 
 ### Apply
 
-Use your own Japanese v1.02 ISO with SHA-256 `ceb972e02db46b2ddcecfac94061ce637d648502c78ecec5c896cc2f6df0d106`. From the repository root, run the following with `xdelta3` on your PATH. [xdelta3 3.2.2](https://github.com/jmacd/xdelta/releases/tag/v3.2.2)
+Use your own Japanese v1.02 ISO with SHA-256 `ceb972e02db46b2ddcecfac94061ce637d648502c78ecec5c896cc2f6df0d106`. In [Retro Trans](https://github.com/retro-trans/retro-trans-tools/releases/latest), refresh the catalog, choose **Automatic**, select the ISO, choose **Latest**, and patch to a new file. If you're coming from a development preview, use the original Japanese ISO.
+
+For manual patching, download [the full xdelta](https://github.com/retro-trans/Winning-Post-7-2013/releases/download/v0.8.0/Winning-Post-7-2013-English-v0.8.0-PPSSPP-HD.xdelta) to this folder. Run these commands with [xdelta3](https://github.com/jmacd/xdelta/releases/tag/v3.2.2) on your PATH.
 
 ```powershell
 New-Item -ItemType Directory -Force work/output | Out-Null
-xdelta3 -d -s 'Winning Post 7 2013 (Japan) (v1.02).iso' 'patches/Winning-Post-7-2013-English-v0.4.32-PPSSPP-HD.xdelta' 'work/output/Winning Post 7 2013 English v0.4.32 PPSSPP HD.iso'
-Get-FileHash -Algorithm SHA256 'work/output/Winning Post 7 2013 English v0.4.32 PPSSPP HD.iso'
+xdelta3 -d -s 'Winning Post 7 2013 (Japan) (v1.02).iso' 'Winning-Post-7-2013-English-v0.8.0-PPSSPP-HD.xdelta' 'work/output/WP7-2013-English-v0.8.0-PPSSPP-HD.iso'
+Get-FileHash -Algorithm SHA256 'work/output/WP7-2013-English-v0.8.0-PPSSPP-HD.iso'
 ```
 
-The resulting ISO should hash to `521254dc06f69c93c5b2e12d4de389b2a492f39a3aa86dab038916b40040cfbd`. Open it in PPSSPP with texture replacement disabled. An existing 1984 Week 1 in-game save loaded in PPSSPP 1.17.1 during testing. [Download PPSSPP 1.17.1 for Windows](https://www.ppsspp.org/files/1_17_1/ppsspp_win.zip)
+The English ISO should hash to `6c8b2ab62a6e4c0c7dc5df802b83cd52a521b169166be7cba815e7942545f362`. Open it in PPSSPP with texture replacement disabled. Back up in-game saves before changing builds.
 
 ## Check the translation
 
 Compare the installed message banks against the English catalogs with this command. It counts script rows and does not measure graphics or playtest coverage.
 
 ```powershell
-python tools/coverage.py --messages-only --translated-iso 'work/output/Winning Post 7 2013 English v0.4.32 PPSSPP HD.iso'
+python tools/coverage.py --messages-only --translated-iso 'work/output/WP7-2013-English-v0.8.0-PPSSPP-HD.iso'
 ```
 
 The scene preview tool renders compatible rows in the game’s New Game dialogue. The debugger guide explains the supported checkpoints and script limitations. [PSP debugger and scene preview](docs/debug_tools.md)
 
 ## Translate it
 
-Start with the setup guide and the current handoff. The repository includes the English catalogs, glossary, UI layout maps, native patch tools, and the exact base used to rebuild v0.4.33. The guide walks through extracting source text locally, reviewing an English edit, building a scratch ISO, and checking it in PPSSPP. [Setup on another PC](docs/continue-on-another-pc.md) · [v0.4.33 handoff](docs/handoff-v0.4.33.md)
+The historical setup guide explains the original build environment. The repository includes the English catalogs, glossary, UI layout maps, native patch tools, and the exact base used to rebuild v0.4.33. The guide walks through extracting source text locally, reviewing an English edit, building a scratch ISO, and checking it in PPSSPP. [Setup on another PC](docs/continue-on-another-pc.md) · [v0.4.33 handoff](docs/handoff-v0.4.33.md)
 
 ## What is here
 
@@ -47,7 +49,7 @@ Start with the setup guide and the current handoff. The repository includes the 
 | [work/translation/en/](work/translation/en/) | English dialogue, names, and UI catalogs |
 | [work/glossary/](work/glossary/) | English terminology and name mappings |
 | [work/ui/](work/ui/) | UI geometry, artwork manifests, and font measurements |
-| [docs/](docs/) | Build notes, text inventory, debugger instructions, and the latest handoff |
+| [docs/](docs/) | Build notes, text inventory, debugger instructions, and the earlier handoff |
 
 ## Using these tools
 
@@ -67,4 +69,4 @@ This is an unofficial fan translation. Do not sell the patch or a patched copy o
 
 ## Status
 
-v0.4.32 is the latest gameplay-tested preview. v0.4.33 is work in progress, with dictionary layout, horse biographies, farm screens, and Legends Challenge still open. Physical PSP compatibility is unverified. The HD preview requests expanded memory. [Changelog](CHANGELOG.md) · [v0.4.33 handoff](docs/handoff-v0.4.33.md)
+v0.8.0 packages the verified v0.4.88 build. Uncommon events, long names, and later seasons need further playtesting. Some Japanese text and layout issues may remain. The HD build requests 64 MB of memory. Physical PSP compatibility is unverified. [Release notes](docs/releases/v0.8.0.md) · [Changelog](CHANGELOG.md)

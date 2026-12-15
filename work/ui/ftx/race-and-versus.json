@@ -1,0 +1,2376 @@
+{
+  "407-00.png": {
+    "archive_member": 407,
+    "page": 0,
+    "width": 256,
+    "height": 128,
+    "labels": [
+      {
+        "id": "tactics-head.407-00.25.1",
+        "category": "tactics-head",
+        "x": 25,
+        "y": 1,
+        "width": 26,
+        "height": 16,
+        "font_size": 11,
+        "minimum_size": 11,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "sample_x": 122,
+        "ink": [
+          233,
+          232,
+          221,
+          255
+        ],
+        "outline": [
+          52,
+          52,
+          36,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "tactics-head.407-00.128.1",
+        "category": "tactics-head",
+        "x": 128,
+        "y": 1,
+        "width": 24,
+        "height": 16,
+        "font_size": 11,
+        "minimum_size": 11,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "sample_x": 122,
+        "ink": [
+          233,
+          232,
+          221,
+          255
+        ],
+        "outline": [
+          52,
+          52,
+          36,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "tactics-head.407-00.152.1",
+        "category": "tactics-head",
+        "x": 152,
+        "y": 1,
+        "width": 24,
+        "height": 16,
+        "font_size": 11,
+        "minimum_size": 11,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "sample_x": 122,
+        "ink": [
+          233,
+          232,
+          221,
+          255
+        ],
+        "outline": [
+          52,
+          52,
+          36,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "tactics-head.407-00.176.1",
+        "category": "tactics-head",
+        "x": 176,
+        "y": 1,
+        "width": 22,
+        "height": 16,
+        "font_size": 11,
+        "minimum_size": 11,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "sample_x": 122,
+        "ink": [
+          233,
+          232,
+          221,
+          255
+        ],
+        "outline": [
+          52,
+          52,
+          36,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "tactics-head.407-00.198.1",
+        "category": "tactics-head",
+        "x": 198,
+        "y": 1,
+        "width": 25,
+        "height": 16,
+        "font_size": 11,
+        "minimum_size": 11,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "sample_x": 122,
+        "ink": [
+          233,
+          232,
+          221,
+          255
+        ],
+        "outline": [
+          52,
+          52,
+          36,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "tactics-head.407-00.80.19",
+        "category": "tactics-head",
+        "x": 80,
+        "y": 19,
+        "width": 42,
+        "height": 16,
+        "font_size": 11,
+        "minimum_size": 11,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "sample_x": 124,
+        "ink": [
+          233,
+          232,
+          221,
+          255
+        ],
+        "outline": [
+          52,
+          52,
+          36,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "pace.407-00.1.19",
+        "category": "pace",
+        "x": 1,
+        "y": 19,
+        "width": 13,
+        "height": 16,
+        "font_size": 10,
+        "minimum_size": 9,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "sample_x": 6,
+        "sample_y": 34,
+        "color": "#080808"
+      },
+      {
+        "id": "pace.407-00.17.19",
+        "category": "pace",
+        "x": 17,
+        "y": 19,
+        "width": 13,
+        "height": 16,
+        "font_size": 10,
+        "minimum_size": 9,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "sample_x": 22,
+        "sample_y": 34,
+        "color": "#080808"
+      },
+      {
+        "id": "pace.407-00.32.19",
+        "category": "pace",
+        "x": 32,
+        "y": 19,
+        "width": 13,
+        "height": 16,
+        "font_size": 10,
+        "minimum_size": 9,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "sample_x": 37,
+        "sample_y": 34,
+        "color": "#080808"
+      },
+      {
+        "id": "pace.407-00.47.19",
+        "category": "pace",
+        "x": 47,
+        "y": 19,
+        "width": 13,
+        "height": 16,
+        "font_size": 10,
+        "minimum_size": 9,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "sample_x": 52,
+        "sample_y": 34,
+        "color": "#080808"
+      },
+      {
+        "id": "pace.407-00.63.19",
+        "category": "pace",
+        "x": 63,
+        "y": 19,
+        "width": 13,
+        "height": 16,
+        "font_size": 10,
+        "minimum_size": 9,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "sample_x": 68,
+        "sample_y": 34,
+        "color": "#080808"
+      }
+    ]
+  },
+  "433-00.png": {
+    "archive_member": 433,
+    "page": 0,
+    "width": 256,
+    "height": 256,
+    "labels": [
+      {
+        "id": "new.433-00.9.120",
+        "category": "new",
+        "x": 9,
+        "y": 120,
+        "width": 36,
+        "height": 12,
+        "font_size": 12,
+        "minimum_size": 10,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "sample_x": 9,
+        "ink": [
+          255,
+          245,
+          223,
+          255
+        ],
+        "outline": [
+          106,
+          49,
+          17,
+          255
+        ],
+        "stroke": 1
+      }
+    ]
+  },
+  "433-05.png": {
+    "archive_member": 433,
+    "page": 5,
+    "width": 512,
+    "height": 256,
+    "labels": [
+      {
+        "id": "versus-head.433-05.39.3",
+        "category": "versus-head",
+        "x": 39,
+        "y": 3,
+        "width": 41,
+        "height": 20,
+        "font_size": 14,
+        "minimum_size": 12,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "sample_x": 39,
+        "ink": [
+          48,
+          63,
+          12,
+          255
+        ],
+        "outline": [
+          183,
+          192,
+          110,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "versus-head.433-05.136.3",
+        "category": "versus-head",
+        "x": 136,
+        "y": 3,
+        "width": 32,
+        "height": 20,
+        "font_size": 14,
+        "minimum_size": 12,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "sample_x": 136,
+        "ink": [
+          48,
+          63,
+          12,
+          255
+        ],
+        "outline": [
+          183,
+          192,
+          110,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "versus-head.433-05.227.3",
+        "category": "versus-head",
+        "x": 227,
+        "y": 3,
+        "width": 31,
+        "height": 20,
+        "font_size": 14,
+        "minimum_size": 12,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "sample_x": 227,
+        "ink": [
+          48,
+          63,
+          12,
+          255
+        ],
+        "outline": [
+          183,
+          192,
+          110,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "versus-head.433-05.258.3",
+        "category": "versus-head",
+        "x": 258,
+        "y": 3,
+        "width": 32,
+        "height": 20,
+        "font_size": 14,
+        "minimum_size": 12,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "sample_x": 258,
+        "ink": [
+          48,
+          63,
+          12,
+          255
+        ],
+        "outline": [
+          183,
+          192,
+          110,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "versus-head.433-05.306.3",
+        "category": "versus-head",
+        "x": 306,
+        "y": 3,
+        "width": 33,
+        "height": 20,
+        "font_size": 14,
+        "minimum_size": 12,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "sample_x": 306,
+        "ink": [
+          48,
+          63,
+          12,
+          255
+        ],
+        "outline": [
+          183,
+          192,
+          110,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "versus-column.433-05.0.25",
+        "category": "versus-column",
+        "x": 0,
+        "y": 25,
+        "width": 25,
+        "height": 18,
+        "font_size": 12,
+        "minimum_size": 10,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "ink": [
+          48,
+          62,
+          10,
+          255
+        ],
+        "outline": [
+          174,
+          188,
+          52,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "versus-column.433-05.31.25",
+        "category": "versus-column",
+        "x": 31,
+        "y": 25,
+        "width": 26,
+        "height": 18,
+        "font_size": 12,
+        "minimum_size": 10,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "ink": [
+          48,
+          62,
+          10,
+          255
+        ],
+        "outline": [
+          174,
+          188,
+          52,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "versus-column.433-05.60.25",
+        "category": "versus-column",
+        "x": 60,
+        "y": 25,
+        "width": 36,
+        "height": 18,
+        "font_size": 12,
+        "minimum_size": 10,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "ink": [
+          48,
+          62,
+          10,
+          255
+        ],
+        "outline": [
+          174,
+          188,
+          52,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "versus-column.433-05.104.25",
+        "category": "versus-column",
+        "x": 104,
+        "y": 25,
+        "width": 17,
+        "height": 18,
+        "font_size": 12,
+        "minimum_size": 10,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "ink": [
+          48,
+          62,
+          10,
+          255
+        ],
+        "outline": [
+          174,
+          188,
+          52,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "versus-column.433-05.122.25",
+        "category": "versus-column",
+        "x": 122,
+        "y": 25,
+        "width": 17,
+        "height": 18,
+        "font_size": 12,
+        "minimum_size": 10,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "ink": [
+          48,
+          62,
+          10,
+          255
+        ],
+        "outline": [
+          174,
+          188,
+          52,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "versus-column.433-05.139.25",
+        "category": "versus-column",
+        "x": 139,
+        "y": 25,
+        "width": 17,
+        "height": 18,
+        "font_size": 12,
+        "minimum_size": 10,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "ink": [
+          48,
+          62,
+          10,
+          255
+        ],
+        "outline": [
+          174,
+          188,
+          52,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "versus-column.433-05.157.25",
+        "category": "versus-column",
+        "x": 157,
+        "y": 25,
+        "width": 26,
+        "height": 18,
+        "font_size": 12,
+        "minimum_size": 10,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "ink": [
+          48,
+          62,
+          10,
+          255
+        ],
+        "outline": [
+          174,
+          188,
+          52,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "versus-column.433-05.187.25",
+        "category": "versus-column",
+        "x": 187,
+        "y": 25,
+        "width": 38,
+        "height": 18,
+        "font_size": 12,
+        "minimum_size": 10,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "ink": [
+          48,
+          62,
+          10,
+          255
+        ],
+        "outline": [
+          174,
+          188,
+          52,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "versus-column.433-05.232.25",
+        "category": "versus-column",
+        "x": 232,
+        "y": 25,
+        "width": 17,
+        "height": 18,
+        "font_size": 12,
+        "minimum_size": 10,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "ink": [
+          48,
+          62,
+          10,
+          255
+        ],
+        "outline": [
+          174,
+          188,
+          52,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "versus-column.433-05.0.43",
+        "category": "versus-column",
+        "x": 0,
+        "y": 43,
+        "width": 38,
+        "height": 18,
+        "font_size": 12,
+        "minimum_size": 10,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "ink": [
+          48,
+          62,
+          10,
+          255
+        ],
+        "outline": [
+          174,
+          188,
+          52,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "versus-column.433-05.38.43",
+        "category": "versus-column",
+        "x": 38,
+        "y": 43,
+        "width": 27,
+        "height": 18,
+        "font_size": 12,
+        "minimum_size": 10,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "ink": [
+          48,
+          62,
+          10,
+          255
+        ],
+        "outline": [
+          174,
+          188,
+          52,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "versus-column.433-05.66.43",
+        "category": "versus-column",
+        "x": 66,
+        "y": 43,
+        "width": 27,
+        "height": 18,
+        "font_size": 12,
+        "minimum_size": 10,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "ink": [
+          48,
+          62,
+          10,
+          255
+        ],
+        "outline": [
+          174,
+          188,
+          52,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "versus-column.433-05.93.43",
+        "category": "versus-column",
+        "x": 93,
+        "y": 43,
+        "width": 27,
+        "height": 18,
+        "font_size": 12,
+        "minimum_size": 10,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "ink": [
+          48,
+          62,
+          10,
+          255
+        ],
+        "outline": [
+          174,
+          188,
+          52,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "versus-column.433-05.120.43",
+        "category": "versus-column",
+        "x": 120,
+        "y": 43,
+        "width": 28,
+        "height": 18,
+        "font_size": 12,
+        "minimum_size": 10,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "ink": [
+          48,
+          62,
+          10,
+          255
+        ],
+        "outline": [
+          174,
+          188,
+          52,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "versus-column.433-05.151.43",
+        "category": "versus-column",
+        "x": 151,
+        "y": 43,
+        "width": 47,
+        "height": 18,
+        "font_size": 12,
+        "minimum_size": 10,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "ink": [
+          48,
+          62,
+          10,
+          255
+        ],
+        "outline": [
+          174,
+          188,
+          52,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "versus-column.433-05.208.43",
+        "category": "versus-column",
+        "x": 208,
+        "y": 43,
+        "width": 28,
+        "height": 18,
+        "font_size": 12,
+        "minimum_size": 10,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "ink": [
+          48,
+          62,
+          10,
+          255
+        ],
+        "outline": [
+          174,
+          188,
+          52,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "versus-menu.433-05.0.61",
+        "category": "versus-menu",
+        "x": 0,
+        "y": 61,
+        "width": 95,
+        "height": 20,
+        "font_size": 15,
+        "minimum_size": 13,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "ink": [
+          48,
+          62,
+          10,
+          255
+        ],
+        "outline": [
+          174,
+          188,
+          52,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "versus-menu.433-05.96.61",
+        "category": "versus-menu",
+        "x": 96,
+        "y": 61,
+        "width": 95,
+        "height": 20,
+        "font_size": 15,
+        "minimum_size": 13,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "ink": [
+          48,
+          62,
+          10,
+          255
+        ],
+        "outline": [
+          174,
+          188,
+          52,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "versus-menu.433-05.191.61",
+        "category": "versus-menu",
+        "x": 191,
+        "y": 61,
+        "width": 79,
+        "height": 20,
+        "font_size": 15,
+        "minimum_size": 13,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "ink": [
+          48,
+          62,
+          10,
+          255
+        ],
+        "outline": [
+          174,
+          188,
+          52,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "versus-menu.433-05.0.81",
+        "category": "versus-menu",
+        "x": 0,
+        "y": 81,
+        "width": 95,
+        "height": 20,
+        "font_size": 15,
+        "minimum_size": 13,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "ink": [
+          48,
+          62,
+          10,
+          255
+        ],
+        "outline": [
+          174,
+          188,
+          52,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "versus-menu.433-05.96.81",
+        "category": "versus-menu",
+        "x": 96,
+        "y": 81,
+        "width": 95,
+        "height": 20,
+        "font_size": 15,
+        "minimum_size": 13,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "ink": [
+          48,
+          62,
+          10,
+          255
+        ],
+        "outline": [
+          174,
+          188,
+          52,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "versus-menu.433-05.191.81",
+        "category": "versus-menu",
+        "x": 191,
+        "y": 81,
+        "width": 50,
+        "height": 20,
+        "font_size": 15,
+        "minimum_size": 13,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "ink": [
+          48,
+          62,
+          10,
+          255
+        ],
+        "outline": [
+          174,
+          188,
+          52,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "versus-menu.433-05.0.101",
+        "category": "versus-menu",
+        "x": 0,
+        "y": 101,
+        "width": 95,
+        "height": 20,
+        "font_size": 15,
+        "minimum_size": 13,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "ink": [
+          48,
+          62,
+          10,
+          255
+        ],
+        "outline": [
+          174,
+          188,
+          52,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "versus-menu.433-05.96.101",
+        "category": "versus-menu",
+        "x": 96,
+        "y": 101,
+        "width": 95,
+        "height": 20,
+        "font_size": 15,
+        "minimum_size": 13,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "ink": [
+          48,
+          62,
+          10,
+          255
+        ],
+        "outline": [
+          174,
+          188,
+          52,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "versus-menu.433-05.191.101",
+        "category": "versus-menu",
+        "x": 191,
+        "y": 101,
+        "width": 41,
+        "height": 20,
+        "font_size": 15,
+        "minimum_size": 13,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "ink": [
+          48,
+          62,
+          10,
+          255
+        ],
+        "outline": [
+          174,
+          188,
+          52,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "versus-menu.433-05.0.121",
+        "category": "versus-menu",
+        "x": 0,
+        "y": 121,
+        "width": 95,
+        "height": 20,
+        "font_size": 15,
+        "minimum_size": 13,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "ink": [
+          48,
+          62,
+          10,
+          255
+        ],
+        "outline": [
+          174,
+          188,
+          52,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "versus-menu.433-05.96.121",
+        "category": "versus-menu",
+        "x": 96,
+        "y": 121,
+        "width": 95,
+        "height": 20,
+        "font_size": 15,
+        "minimum_size": 13,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "ink": [
+          48,
+          62,
+          10,
+          255
+        ],
+        "outline": [
+          174,
+          188,
+          52,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "versus-menu.433-05.191.121",
+        "category": "versus-menu",
+        "x": 191,
+        "y": 121,
+        "width": 55,
+        "height": 20,
+        "font_size": 15,
+        "minimum_size": 13,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "ink": [
+          48,
+          62,
+          10,
+          255
+        ],
+        "outline": [
+          174,
+          188,
+          52,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "versus-menu.433-05.0.141",
+        "category": "versus-menu",
+        "x": 0,
+        "y": 141,
+        "width": 95,
+        "height": 20,
+        "font_size": 15,
+        "minimum_size": 13,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "ink": [
+          48,
+          62,
+          10,
+          255
+        ],
+        "outline": [
+          174,
+          188,
+          52,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "versus-menu.433-05.96.141",
+        "category": "versus-menu",
+        "x": 96,
+        "y": 141,
+        "width": 95,
+        "height": 20,
+        "font_size": 15,
+        "minimum_size": 13,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "ink": [
+          48,
+          62,
+          10,
+          255
+        ],
+        "outline": [
+          174,
+          188,
+          52,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "slot.433-05.274.147",
+        "category": "slot",
+        "x": 274,
+        "y": 147,
+        "width": 37,
+        "height": 12,
+        "font_size": 11,
+        "minimum_size": 9,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "sample_x": 274,
+        "sample_y": 153,
+        "ink": [
+          236,
+          249,
+          248,
+          255
+        ],
+        "outline": [
+          27,
+          72,
+          65,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "slot.433-05.319.96",
+        "category": "slot",
+        "x": 319,
+        "y": 96,
+        "width": 37,
+        "height": 12,
+        "font_size": 11,
+        "minimum_size": 9,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "sample_x": 319,
+        "sample_y": 102,
+        "ink": [
+          236,
+          249,
+          248,
+          255
+        ],
+        "outline": [
+          27,
+          72,
+          65,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "slot.433-05.319.113",
+        "category": "slot",
+        "x": 319,
+        "y": 113,
+        "width": 37,
+        "height": 12,
+        "font_size": 11,
+        "minimum_size": 9,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "sample_x": 319,
+        "sample_y": 119,
+        "ink": [
+          236,
+          249,
+          248,
+          255
+        ],
+        "outline": [
+          27,
+          72,
+          65,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "slot.433-05.319.130",
+        "category": "slot",
+        "x": 319,
+        "y": 130,
+        "width": 37,
+        "height": 12,
+        "font_size": 11,
+        "minimum_size": 9,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "sample_x": 319,
+        "sample_y": 136,
+        "ink": [
+          236,
+          249,
+          248,
+          255
+        ],
+        "outline": [
+          27,
+          72,
+          65,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "slot.433-05.319.147",
+        "category": "slot",
+        "x": 319,
+        "y": 147,
+        "width": 37,
+        "height": 12,
+        "font_size": 11,
+        "minimum_size": 9,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "sample_x": 319,
+        "sample_y": 153,
+        "ink": [
+          236,
+          249,
+          248,
+          255
+        ],
+        "outline": [
+          27,
+          72,
+          65,
+          255
+        ],
+        "stroke": 1
+      }
+    ]
+  },
+  "594-00.png": {
+    "archive_member": 594,
+    "page": 0,
+    "width": 512,
+    "height": 256,
+    "labels": [
+      {
+        "id": "versus-head.594-00.30.3",
+        "category": "versus-head",
+        "x": 30,
+        "y": 3,
+        "width": 42,
+        "height": 20,
+        "font_size": 14,
+        "minimum_size": 12,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "sample_x": 30,
+        "ink": [
+          48,
+          63,
+          12,
+          255
+        ],
+        "outline": [
+          183,
+          192,
+          110,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "versus-head.594-00.136.3",
+        "category": "versus-head",
+        "x": 136,
+        "y": 3,
+        "width": 32,
+        "height": 20,
+        "font_size": 14,
+        "minimum_size": 12,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "sample_x": 136,
+        "ink": [
+          48,
+          63,
+          12,
+          255
+        ],
+        "outline": [
+          183,
+          192,
+          110,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "versus-head.594-00.227.3",
+        "category": "versus-head",
+        "x": 227,
+        "y": 3,
+        "width": 31,
+        "height": 20,
+        "font_size": 14,
+        "minimum_size": 12,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "sample_x": 227,
+        "ink": [
+          48,
+          63,
+          12,
+          255
+        ],
+        "outline": [
+          183,
+          192,
+          110,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "versus-head.594-00.258.3",
+        "category": "versus-head",
+        "x": 258,
+        "y": 3,
+        "width": 32,
+        "height": 20,
+        "font_size": 14,
+        "minimum_size": 12,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "sample_x": 258,
+        "ink": [
+          48,
+          63,
+          12,
+          255
+        ],
+        "outline": [
+          183,
+          192,
+          110,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "versus-head.594-00.306.3",
+        "category": "versus-head",
+        "x": 306,
+        "y": 3,
+        "width": 33,
+        "height": 20,
+        "font_size": 14,
+        "minimum_size": 12,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "sample_x": 306,
+        "ink": [
+          48,
+          63,
+          12,
+          255
+        ],
+        "outline": [
+          183,
+          192,
+          110,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "versus-column.594-00.0.25",
+        "category": "versus-column",
+        "x": 0,
+        "y": 25,
+        "width": 25,
+        "height": 18,
+        "font_size": 12,
+        "minimum_size": 10,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "ink": [
+          48,
+          62,
+          10,
+          255
+        ],
+        "outline": [
+          174,
+          188,
+          52,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "versus-column.594-00.31.25",
+        "category": "versus-column",
+        "x": 31,
+        "y": 25,
+        "width": 26,
+        "height": 18,
+        "font_size": 12,
+        "minimum_size": 10,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "ink": [
+          48,
+          62,
+          10,
+          255
+        ],
+        "outline": [
+          174,
+          188,
+          52,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "versus-column.594-00.60.25",
+        "category": "versus-column",
+        "x": 60,
+        "y": 25,
+        "width": 36,
+        "height": 18,
+        "font_size": 12,
+        "minimum_size": 10,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "ink": [
+          48,
+          62,
+          10,
+          255
+        ],
+        "outline": [
+          174,
+          188,
+          52,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "versus-column.594-00.104.25",
+        "category": "versus-column",
+        "x": 104,
+        "y": 25,
+        "width": 17,
+        "height": 18,
+        "font_size": 12,
+        "minimum_size": 10,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "ink": [
+          48,
+          62,
+          10,
+          255
+        ],
+        "outline": [
+          174,
+          188,
+          52,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "versus-column.594-00.122.25",
+        "category": "versus-column",
+        "x": 122,
+        "y": 25,
+        "width": 17,
+        "height": 18,
+        "font_size": 12,
+        "minimum_size": 10,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "ink": [
+          48,
+          62,
+          10,
+          255
+        ],
+        "outline": [
+          174,
+          188,
+          52,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "versus-column.594-00.139.25",
+        "category": "versus-column",
+        "x": 139,
+        "y": 25,
+        "width": 17,
+        "height": 18,
+        "font_size": 12,
+        "minimum_size": 10,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "ink": [
+          48,
+          62,
+          10,
+          255
+        ],
+        "outline": [
+          174,
+          188,
+          52,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "versus-column.594-00.157.25",
+        "category": "versus-column",
+        "x": 157,
+        "y": 25,
+        "width": 26,
+        "height": 18,
+        "font_size": 12,
+        "minimum_size": 10,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "ink": [
+          48,
+          62,
+          10,
+          255
+        ],
+        "outline": [
+          174,
+          188,
+          52,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "versus-column.594-00.187.25",
+        "category": "versus-column",
+        "x": 187,
+        "y": 25,
+        "width": 38,
+        "height": 18,
+        "font_size": 12,
+        "minimum_size": 10,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "ink": [
+          48,
+          62,
+          10,
+          255
+        ],
+        "outline": [
+          174,
+          188,
+          52,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "versus-column.594-00.232.25",
+        "category": "versus-column",
+        "x": 232,
+        "y": 25,
+        "width": 17,
+        "height": 18,
+        "font_size": 12,
+        "minimum_size": 10,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "ink": [
+          48,
+          62,
+          10,
+          255
+        ],
+        "outline": [
+          174,
+          188,
+          52,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "versus-column.594-00.0.43",
+        "category": "versus-column",
+        "x": 0,
+        "y": 43,
+        "width": 38,
+        "height": 18,
+        "font_size": 12,
+        "minimum_size": 10,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "ink": [
+          48,
+          62,
+          10,
+          255
+        ],
+        "outline": [
+          174,
+          188,
+          52,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "versus-column.594-00.38.43",
+        "category": "versus-column",
+        "x": 38,
+        "y": 43,
+        "width": 27,
+        "height": 18,
+        "font_size": 12,
+        "minimum_size": 10,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "ink": [
+          48,
+          62,
+          10,
+          255
+        ],
+        "outline": [
+          174,
+          188,
+          52,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "versus-column.594-00.66.43",
+        "category": "versus-column",
+        "x": 66,
+        "y": 43,
+        "width": 27,
+        "height": 18,
+        "font_size": 12,
+        "minimum_size": 10,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "ink": [
+          48,
+          62,
+          10,
+          255
+        ],
+        "outline": [
+          174,
+          188,
+          52,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "versus-column.594-00.93.43",
+        "category": "versus-column",
+        "x": 93,
+        "y": 43,
+        "width": 27,
+        "height": 18,
+        "font_size": 12,
+        "minimum_size": 10,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "ink": [
+          48,
+          62,
+          10,
+          255
+        ],
+        "outline": [
+          174,
+          188,
+          52,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "versus-column.594-00.120.43",
+        "category": "versus-column",
+        "x": 120,
+        "y": 43,
+        "width": 28,
+        "height": 18,
+        "font_size": 12,
+        "minimum_size": 10,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "ink": [
+          48,
+          62,
+          10,
+          255
+        ],
+        "outline": [
+          174,
+          188,
+          52,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "versus-column.594-00.151.43",
+        "category": "versus-column",
+        "x": 151,
+        "y": 43,
+        "width": 47,
+        "height": 18,
+        "font_size": 12,
+        "minimum_size": 10,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "ink": [
+          48,
+          62,
+          10,
+          255
+        ],
+        "outline": [
+          174,
+          188,
+          52,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "versus-column.594-00.208.43",
+        "category": "versus-column",
+        "x": 208,
+        "y": 43,
+        "width": 28,
+        "height": 18,
+        "font_size": 12,
+        "minimum_size": 10,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "ink": [
+          48,
+          62,
+          10,
+          255
+        ],
+        "outline": [
+          174,
+          188,
+          52,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "versus-menu.594-00.0.61",
+        "category": "versus-menu",
+        "x": 0,
+        "y": 61,
+        "width": 95,
+        "height": 20,
+        "font_size": 15,
+        "minimum_size": 13,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "ink": [
+          48,
+          62,
+          10,
+          255
+        ],
+        "outline": [
+          174,
+          188,
+          52,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "versus-menu.594-00.96.61",
+        "category": "versus-menu",
+        "x": 96,
+        "y": 61,
+        "width": 95,
+        "height": 20,
+        "font_size": 15,
+        "minimum_size": 13,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "ink": [
+          48,
+          62,
+          10,
+          255
+        ],
+        "outline": [
+          174,
+          188,
+          52,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "versus-menu.594-00.191.61",
+        "category": "versus-menu",
+        "x": 191,
+        "y": 61,
+        "width": 79,
+        "height": 20,
+        "font_size": 15,
+        "minimum_size": 13,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "ink": [
+          48,
+          62,
+          10,
+          255
+        ],
+        "outline": [
+          174,
+          188,
+          52,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "versus-menu.594-00.0.81",
+        "category": "versus-menu",
+        "x": 0,
+        "y": 81,
+        "width": 95,
+        "height": 20,
+        "font_size": 15,
+        "minimum_size": 13,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "ink": [
+          48,
+          62,
+          10,
+          255
+        ],
+        "outline": [
+          174,
+          188,
+          52,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "versus-menu.594-00.96.81",
+        "category": "versus-menu",
+        "x": 96,
+        "y": 81,
+        "width": 95,
+        "height": 20,
+        "font_size": 15,
+        "minimum_size": 13,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "ink": [
+          48,
+          62,
+          10,
+          255
+        ],
+        "outline": [
+          174,
+          188,
+          52,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "versus-menu.594-00.191.81",
+        "category": "versus-menu",
+        "x": 191,
+        "y": 81,
+        "width": 50,
+        "height": 20,
+        "font_size": 15,
+        "minimum_size": 13,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "ink": [
+          48,
+          62,
+          10,
+          255
+        ],
+        "outline": [
+          174,
+          188,
+          52,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "versus-menu.594-00.0.101",
+        "category": "versus-menu",
+        "x": 0,
+        "y": 101,
+        "width": 95,
+        "height": 20,
+        "font_size": 15,
+        "minimum_size": 13,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "ink": [
+          48,
+          62,
+          10,
+          255
+        ],
+        "outline": [
+          174,
+          188,
+          52,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "versus-menu.594-00.96.101",
+        "category": "versus-menu",
+        "x": 96,
+        "y": 101,
+        "width": 95,
+        "height": 20,
+        "font_size": 15,
+        "minimum_size": 13,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "ink": [
+          48,
+          62,
+          10,
+          255
+        ],
+        "outline": [
+          174,
+          188,
+          52,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "versus-menu.594-00.191.101",
+        "category": "versus-menu",
+        "x": 191,
+        "y": 101,
+        "width": 41,
+        "height": 20,
+        "font_size": 15,
+        "minimum_size": 13,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "ink": [
+          48,
+          62,
+          10,
+          255
+        ],
+        "outline": [
+          174,
+          188,
+          52,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "versus-menu.594-00.0.121",
+        "category": "versus-menu",
+        "x": 0,
+        "y": 121,
+        "width": 95,
+        "height": 20,
+        "font_size": 15,
+        "minimum_size": 13,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "ink": [
+          48,
+          62,
+          10,
+          255
+        ],
+        "outline": [
+          174,
+          188,
+          52,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "versus-menu.594-00.96.121",
+        "category": "versus-menu",
+        "x": 96,
+        "y": 121,
+        "width": 95,
+        "height": 20,
+        "font_size": 15,
+        "minimum_size": 13,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "ink": [
+          48,
+          62,
+          10,
+          255
+        ],
+        "outline": [
+          174,
+          188,
+          52,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "versus-menu.594-00.191.121",
+        "category": "versus-menu",
+        "x": 191,
+        "y": 121,
+        "width": 55,
+        "height": 20,
+        "font_size": 15,
+        "minimum_size": 13,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "ink": [
+          48,
+          62,
+          10,
+          255
+        ],
+        "outline": [
+          174,
+          188,
+          52,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "versus-menu.594-00.0.141",
+        "category": "versus-menu",
+        "x": 0,
+        "y": 141,
+        "width": 95,
+        "height": 20,
+        "font_size": 15,
+        "minimum_size": 13,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "ink": [
+          48,
+          62,
+          10,
+          255
+        ],
+        "outline": [
+          174,
+          188,
+          52,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "versus-menu.594-00.96.141",
+        "category": "versus-menu",
+        "x": 96,
+        "y": 141,
+        "width": 95,
+        "height": 20,
+        "font_size": 15,
+        "minimum_size": 13,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "ink": [
+          48,
+          62,
+          10,
+          255
+        ],
+        "outline": [
+          174,
+          188,
+          52,
+          255
+        ],
+        "stroke": 1
+      }
+    ]
+  },
+  "433-06.png": {
+    "archive_member": 433,
+    "page": 6,
+    "width": 512,
+    "height": 256,
+    "labels": [
+      {
+        "id": "versus-races.433-06.66.18",
+        "category": "versus-races",
+        "x": 66,
+        "y": 18,
+        "width": 70,
+        "height": 16,
+        "font_size": 13,
+        "minimum_size": 13,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "sample_x": 214,
+        "color": "#37420b"
+      },
+      {
+        "id": "versus-races.433-06.236.18",
+        "category": "versus-races",
+        "x": 236,
+        "y": 18,
+        "width": 55,
+        "height": 16,
+        "font_size": 13,
+        "minimum_size": 13,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "sample_x": 214,
+        "color": "#37420b"
+      },
+      {
+        "id": "versus-races.433-06.318.18",
+        "category": "versus-races",
+        "x": 318,
+        "y": 18,
+        "width": 44,
+        "height": 16,
+        "font_size": 13,
+        "minimum_size": 13,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "sample_x": 214,
+        "color": "#37420b"
+      },
+      {
+        "id": "versus-races.433-06.362.18",
+        "category": "versus-races",
+        "x": 362,
+        "y": 18,
+        "width": 45,
+        "height": 16,
+        "font_size": 13,
+        "minimum_size": 13,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "sample_x": 214,
+        "color": "#37420b"
+      }
+    ]
+  },
+  "433-07.png": {
+    "archive_member": 433,
+    "page": 7,
+    "width": 512,
+    "height": 128,
+    "labels": [
+      {
+        "id": "versus-password.433-07.132.5",
+        "category": "versus-password",
+        "x": 132,
+        "y": 5,
+        "width": 118,
+        "height": 15,
+        "font_size": 14,
+        "minimum_size": 12,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "ink": [
+          237,
+          235,
+          211,
+          255
+        ],
+        "outline": [
+          43,
+          50,
+          19,
+          255
+        ],
+        "stroke": 1,
+        "sample_y": 5
+      }
+    ]
+  }
+}

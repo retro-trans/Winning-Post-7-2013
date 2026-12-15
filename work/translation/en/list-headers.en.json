@@ -13,5 +13,7 @@
   "entry.horse": "Horse",
   "entry.weight": "Wt",
   "entry.jockey": "Jockey",
-  "entry.status": "Status"
+  "entry.status": "Status",
+  "farm-mode.048-01.4.4": "Normal",
+  "farm-mode.048-01.40.4": "Large"
 }

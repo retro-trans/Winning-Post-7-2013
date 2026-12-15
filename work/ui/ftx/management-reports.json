@@ -546,5 +546,39 @@
         "align": "left"
       }
     ]
+  },
+  "218-00.png": {
+    "archive_member": 218,
+    "page": 0,
+    "width": 128,
+    "height": 32,
+    "labels": [
+      {
+        "id": "sale-title.218-00.0.0",
+        "category": "sale-title",
+        "x": 0,
+        "y": 0,
+        "width": 51,
+        "height": 19,
+        "font_size": 14,
+        "minimum_size": 14,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "ink": [
+          41,
+          45,
+          18,
+          255
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          244
+        ],
+        "stroke": 1
+      }
+    ]
   }
 }

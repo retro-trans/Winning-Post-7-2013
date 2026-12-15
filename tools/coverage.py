@@ -22,7 +22,8 @@ UTF16_FIELDS = re.compile(
 
 def candidate(text, minimum):
     return len(JAPANESE.findall(text)) >= minimum and all(
-        char in "\n\r\t\x1b" or (char.isprintable() and not 0xE000 <= ord(char) <= 0xF8FF)
+        # Full-width space, registered mark and trademark in the game's CP932 font.
+        char in "\n\r\t\x1b\u3000\ue04a\ue04b" or (char.isprintable() and not 0xE000 <= ord(char) <= 0xF8FF)
         for char in text
     )
 

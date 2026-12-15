@@ -1,0 +1,26 @@
+{
+  "build": "0.4.42",
+  "iso_sha256": "daba2439894611024ac2cf02df98ad27685385739e49691b5cbd22d768256d55",
+  "xdelta_sha256": "db6828ee3896fadfe0ca226829be155e02d2ff06f26fbb25983db401dfc2cc15",
+  "captures": {
+    "versus": "runs/v0442-102016-440644.png",
+    "custom_race": "runs/v0442-102027-668820.png",
+    "track_names": "runs/v0442-102049-501019.png",
+    "distances": "runs/v0442-102255-140573.png",
+    "custom_exit": "runs/v0442-102404-367856.png",
+    "series": "runs/v0442-102421-913621.png",
+    "series_page_1": "runs/v0442-102428-210408.png",
+    "series_page_2": "runs/v0442-102437-218773.png",
+    "series_page_3": "runs/v0442-102438-655049.png"
+  },
+  "art_notes": [
+    [339, [0], "English wager labels for results. Confirm each crop with a live race."],
+    [339, [4, 5], "Result status, photo, record, finish margins and going in English. Check the abbreviations at race speed."],
+    [339, [6, 8], "Day and overcast boards have matching Turf, Dirt and Time positions."],
+    [407, [0], "Tactics headings and five colored pace symbols in English. RL, L, S, C and DC are Runaway Leader, Lead, Stalk, Close and Deep Close."],
+    [433, [0], "English New badge."],
+    [433, [5, 6, 7], "Versus menus, series slots, course list and password in English."],
+    [463, [2, 3, 4, 5, 6], "Printed bet slips in English. Orange marks and wager grids preserved. BQ means Bracket Quinella, 1B and 2B are banker counts."],
+    [594, [0], "English results labels matching the Versus menu."]
+  ]
+}

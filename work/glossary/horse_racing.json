@@ -3,6 +3,13 @@
   "style": "Use internationally familiar race terms and official English names for real horses and races whenever a primary source provides them.",
   "entries": [
     {
+      "jp": "フレッド・アーチャー",
+      "en": "Fred Archer",
+      "role": "Jockey",
+      "note": "B09.097 compares the rider's achievement with that of the Victorian champion jockey.",
+      "source": "https://horseracinghof.com/notable-heroes/fred-archer/"
+    },
+    {
       "jp": "競走馬",
       "en": "racehorse"
     },

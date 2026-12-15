@@ -1,0 +1,54 @@
+{
+  "build": "0.4.46",
+  "iso_sha256": "b4803f0e2be88952cc028a9a421f45af74f8ed5d29e565cc96a9845e8c82eff2",
+  "xdelta_sha256": "a43ddc94d4961e7db00fa7f21b1f1c9ba897fe7a8af900f08f0053e0fb0988df",
+  "captures": {
+    "results": "runs/v0446-111040-692589.png",
+    "profile": "runs/v0446-111106-369402.png",
+    "selection": "runs/v0446-111120-488707.png",
+    "owner": "runs/v0446-111152-530733.png",
+    "choices": "runs/v0446-111210-552061.png",
+    "horse": "runs/v0446-111244-353594.png",
+    "keyboard": "runs/v0446-111301-486975.png",
+    "top": "runs/v0446-111401-794576.png",
+    "preview": "runs/v0446-111409-900517.png"
+  },
+  "draws": {
+    "selection": {
+      "ascii": 178,
+      "advance_matches": 155,
+      "extra_pixels": [
+        5
+      ]
+    },
+    "news": {
+      "weather": [
+        12,
+        7,
+        12
+      ],
+      "article": [
+        10,
+        7,
+        10
+      ],
+      "jockeys": [
+        [
+          12,
+          6,
+          12
+        ],
+        [
+          10,
+          5,
+          12
+        ]
+      ],
+      "pick": [
+        3,
+        3,
+        12
+      ]
+    }
+  }
+}

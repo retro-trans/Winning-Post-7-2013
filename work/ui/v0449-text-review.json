@@ -1,0 +1,35 @@
+{
+  "build": "0.4.49",
+  "iso_sha256": "dce7a390b972950f9bf9b8dd6ce2004066e9783222a1d674146d3302b9ace782",
+  "xdelta_sha256": "3d51317eb1c59c85eaad10215bf21983ffb21b70be305e15a9411b8d21dfb4b6",
+  "captures": {
+    "keyboard": "runs/v0449-120047-547367.png",
+    "price": "runs/v0449-115840-254949.png",
+    "dialogue": "runs/v0449-115921-095204.png",
+    "newspaper": "runs/v0449-120120-633662.png",
+    "page_5": "runs/v0449-news-05.png",
+    "page_7": "runs/v0449-news-07.png",
+    "page_12": "runs/v0449-news-12.png",
+    "page_14": "runs/v0449-news-14.png",
+    "page_21": "runs/v0449-news-21.png",
+    "page_26": "runs/v0449-news-26.png",
+    "page_27": "runs/v0449-news-27.png",
+    "page_28": "runs/v0449-news-28.png",
+    "page_31": "runs/v0449-news-31.png",
+    "page_33": "runs/v0449-news-33.png"
+  },
+  "issue": {
+    "date": "1984-01 Wk 2",
+    "pages": 34,
+    "draws": 2367,
+    "detected_japanese": 0,
+    "narrow_below_5": 0,
+    "adjacent_pairs": 1354,
+    "crowded": 0,
+    "correct_amounts": 20,
+    "table_headers": {
+      "12/6/12": 269,
+      "10/6/10": 16
+    }
+  }
+}

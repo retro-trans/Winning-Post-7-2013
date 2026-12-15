@@ -1,0 +1,1213 @@
+{
+  "031-00.png": {
+    "archive_member": 31,
+    "page": 0,
+    "width": 512,
+    "height": 256,
+    "labels": [
+      {
+        "id": "pedigree.0.0",
+        "category": "pedigree",
+        "x": 176,
+        "y": 30,
+        "width": 42,
+        "height": 17,
+        "font_size": 11,
+        "minimum_size": 8,
+        "sample_x": 218,
+        "color": "#41351f",
+        "max_lines": 1,
+        "align": "left"
+      },
+      {
+        "id": "pedigree.0.1",
+        "category": "pedigree",
+        "x": 176,
+        "y": 47,
+        "width": 42,
+        "height": 17,
+        "font_size": 11,
+        "minimum_size": 8,
+        "sample_x": 218,
+        "color": "#41351f",
+        "max_lines": 1,
+        "align": "left"
+      },
+      {
+        "id": "pedigree.0.2",
+        "category": "pedigree",
+        "x": 176,
+        "y": 65,
+        "width": 42,
+        "height": 17,
+        "font_size": 11,
+        "minimum_size": 8,
+        "sample_x": 218,
+        "color": "#41351f",
+        "max_lines": 1,
+        "align": "left"
+      }
+    ]
+  },
+  "031-01.png": {
+    "archive_member": 31,
+    "page": 1,
+    "width": 512,
+    "height": 256,
+    "labels": [
+      {
+        "id": "pedigree.1.0",
+        "category": "pedigree",
+        "x": 170,
+        "y": 29,
+        "width": 42,
+        "height": 17,
+        "font_size": 11,
+        "minimum_size": 8,
+        "sample_x": 218,
+        "color": "#41351f",
+        "max_lines": 1,
+        "align": "left"
+      },
+      {
+        "id": "pedigree.1.1",
+        "category": "pedigree",
+        "x": 170,
+        "y": 46,
+        "width": 42,
+        "height": 17,
+        "font_size": 11,
+        "minimum_size": 8,
+        "sample_x": 218,
+        "color": "#41351f",
+        "max_lines": 1,
+        "align": "left"
+      },
+      {
+        "id": "pedigree.1.2",
+        "category": "pedigree",
+        "x": 170,
+        "y": 64,
+        "width": 42,
+        "height": 17,
+        "font_size": 11,
+        "minimum_size": 8,
+        "sample_x": 218,
+        "color": "#41351f",
+        "max_lines": 1,
+        "align": "left"
+      }
+    ]
+  },
+  "228-03.png": {
+    "archive_member": 228,
+    "page": 3,
+    "width": 256,
+    "height": 256,
+    "labels": [
+      {
+        "id": "race.0",
+        "category": "race",
+        "x": 27,
+        "y": 0,
+        "width": 50,
+        "height": 20,
+        "font_size": 12,
+        "minimum_size": 8,
+        "ink": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "outline": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "stroke": 0
+      },
+      {
+        "id": "race.1",
+        "category": "race",
+        "x": 27,
+        "y": 20,
+        "width": 50,
+        "height": 20,
+        "font_size": 12,
+        "minimum_size": 8,
+        "ink": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "outline": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "stroke": 0
+      },
+      {
+        "id": "race.2",
+        "category": "race",
+        "x": 27,
+        "y": 40,
+        "width": 50,
+        "height": 20,
+        "font_size": 12,
+        "minimum_size": 8,
+        "ink": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "outline": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "stroke": 0
+      },
+      {
+        "id": "race.3",
+        "category": "race",
+        "x": 27,
+        "y": 60,
+        "width": 50,
+        "height": 20,
+        "font_size": 12,
+        "minimum_size": 8,
+        "ink": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "outline": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "stroke": 0
+      },
+      {
+        "id": "race.4",
+        "category": "race",
+        "x": 27,
+        "y": 80,
+        "width": 50,
+        "height": 20,
+        "font_size": 12,
+        "minimum_size": 8,
+        "ink": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "outline": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "stroke": 0
+      },
+      {
+        "id": "race.5",
+        "category": "race",
+        "x": 27,
+        "y": 100,
+        "width": 50,
+        "height": 20,
+        "font_size": 12,
+        "minimum_size": 8,
+        "ink": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "outline": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "stroke": 0
+      },
+      {
+        "id": "race.6",
+        "category": "race",
+        "x": 27,
+        "y": 120,
+        "width": 50,
+        "height": 20,
+        "font_size": 12,
+        "minimum_size": 8,
+        "ink": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "outline": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "stroke": 0
+      },
+      {
+        "id": "race.7",
+        "category": "race",
+        "x": 27,
+        "y": 140,
+        "width": 50,
+        "height": 20,
+        "font_size": 12,
+        "minimum_size": 8,
+        "ink": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "outline": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "stroke": 0
+      },
+      {
+        "id": "race.extra.0",
+        "category": "race",
+        "x": 82,
+        "y": 20,
+        "width": 76,
+        "height": 20,
+        "font_size": 12,
+        "minimum_size": 8,
+        "ink": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "outline": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "stroke": 0
+      },
+      {
+        "id": "race.extra.1",
+        "category": "race",
+        "x": 82,
+        "y": 40,
+        "width": 76,
+        "height": 20,
+        "font_size": 12,
+        "minimum_size": 8,
+        "ink": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "outline": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "stroke": 0
+      },
+      {
+        "id": "race.extra.2",
+        "category": "race",
+        "x": 82,
+        "y": 60,
+        "width": 76,
+        "height": 20,
+        "font_size": 12,
+        "minimum_size": 8,
+        "ink": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "outline": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "stroke": 0
+      },
+      {
+        "id": "race.extra.3",
+        "category": "race",
+        "x": 82,
+        "y": 80,
+        "width": 76,
+        "height": 20,
+        "font_size": 12,
+        "minimum_size": 8,
+        "ink": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "outline": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "stroke": 0
+      }
+    ]
+  },
+  "249-01.png": {
+    "archive_member": 249,
+    "page": 1,
+    "width": 128,
+    "height": 256,
+    "labels": [
+      {
+        "id": "setup.0",
+        "category": "setup",
+        "x": 0,
+        "y": 0,
+        "width": 80,
+        "height": 20,
+        "font_size": 12,
+        "minimum_size": 8,
+        "ink": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "outline": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "stroke": 0
+      },
+      {
+        "id": "setup.1",
+        "category": "setup",
+        "x": 0,
+        "y": 20,
+        "width": 80,
+        "height": 20,
+        "font_size": 12,
+        "minimum_size": 8,
+        "ink": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "outline": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "stroke": 0
+      },
+      {
+        "id": "setup.2",
+        "category": "setup",
+        "x": 0,
+        "y": 40,
+        "width": 80,
+        "height": 20,
+        "font_size": 12,
+        "minimum_size": 8,
+        "ink": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "outline": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "stroke": 0
+      },
+      {
+        "id": "setup.3",
+        "category": "setup",
+        "x": 0,
+        "y": 60,
+        "width": 80,
+        "height": 20,
+        "font_size": 12,
+        "minimum_size": 8,
+        "ink": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "outline": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "stroke": 0
+      },
+      {
+        "id": "setup.4",
+        "category": "setup",
+        "x": 0,
+        "y": 80,
+        "width": 80,
+        "height": 20,
+        "font_size": 12,
+        "minimum_size": 8,
+        "ink": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "outline": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "stroke": 0
+      },
+      {
+        "id": "setup.5",
+        "category": "setup",
+        "x": 0,
+        "y": 100,
+        "width": 80,
+        "height": 20,
+        "font_size": 12,
+        "minimum_size": 8,
+        "ink": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "outline": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "stroke": 0
+      },
+      {
+        "id": "setup.6",
+        "category": "setup",
+        "x": 0,
+        "y": 120,
+        "width": 80,
+        "height": 20,
+        "font_size": 12,
+        "minimum_size": 8,
+        "ink": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "outline": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "stroke": 0
+      },
+      {
+        "id": "setup.7",
+        "category": "setup",
+        "x": 0,
+        "y": 140,
+        "width": 80,
+        "height": 20,
+        "font_size": 12,
+        "minimum_size": 8,
+        "ink": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "outline": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "stroke": 0
+      }
+    ]
+  },
+  "315-01.png": {
+    "archive_member": 315,
+    "page": 1,
+    "width": 128,
+    "height": 512,
+    "labels": [
+      {
+        "id": "versus.0",
+        "category": "versus",
+        "x": 0,
+        "y": 0,
+        "width": 80,
+        "height": 20,
+        "font_size": 12,
+        "minimum_size": 8,
+        "ink": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "outline": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "stroke": 0
+      },
+      {
+        "id": "versus.1",
+        "category": "versus",
+        "x": 0,
+        "y": 20,
+        "width": 80,
+        "height": 20,
+        "font_size": 12,
+        "minimum_size": 8,
+        "ink": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "outline": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "stroke": 0
+      },
+      {
+        "id": "versus.2",
+        "category": "versus",
+        "x": 0,
+        "y": 40,
+        "width": 80,
+        "height": 20,
+        "font_size": 12,
+        "minimum_size": 8,
+        "ink": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "outline": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "stroke": 0
+      },
+      {
+        "id": "versus.3",
+        "category": "versus",
+        "x": 0,
+        "y": 60,
+        "width": 80,
+        "height": 20,
+        "font_size": 12,
+        "minimum_size": 8,
+        "ink": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "outline": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "stroke": 0
+      },
+      {
+        "id": "versus.4",
+        "category": "versus",
+        "x": 0,
+        "y": 80,
+        "width": 80,
+        "height": 20,
+        "font_size": 12,
+        "minimum_size": 8,
+        "ink": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "outline": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "stroke": 0
+      },
+      {
+        "id": "versus.5",
+        "category": "versus",
+        "x": 0,
+        "y": 100,
+        "width": 80,
+        "height": 20,
+        "font_size": 12,
+        "minimum_size": 8,
+        "ink": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "outline": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "stroke": 0
+      },
+      {
+        "id": "versus.6",
+        "category": "versus",
+        "x": 0,
+        "y": 120,
+        "width": 80,
+        "height": 20,
+        "font_size": 12,
+        "minimum_size": 8,
+        "ink": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "outline": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "stroke": 0
+      },
+      {
+        "id": "versus.7",
+        "category": "versus",
+        "x": 0,
+        "y": 140,
+        "width": 80,
+        "height": 20,
+        "font_size": 12,
+        "minimum_size": 8,
+        "ink": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "outline": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "stroke": 0
+      },
+      {
+        "id": "versus.8",
+        "category": "versus",
+        "x": 0,
+        "y": 160,
+        "width": 80,
+        "height": 20,
+        "font_size": 12,
+        "minimum_size": 8,
+        "ink": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "outline": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "stroke": 0
+      },
+      {
+        "id": "versus.9",
+        "category": "versus",
+        "x": 0,
+        "y": 180,
+        "width": 80,
+        "height": 20,
+        "font_size": 12,
+        "minimum_size": 8,
+        "ink": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "outline": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "stroke": 0
+      },
+      {
+        "id": "versus.10",
+        "category": "versus",
+        "x": 0,
+        "y": 200,
+        "width": 80,
+        "height": 20,
+        "font_size": 12,
+        "minimum_size": 8,
+        "ink": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "outline": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "stroke": 0
+      },
+      {
+        "id": "versus.11",
+        "category": "versus",
+        "x": 0,
+        "y": 220,
+        "width": 80,
+        "height": 20,
+        "font_size": 12,
+        "minimum_size": 8,
+        "ink": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "outline": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "stroke": 0
+      },
+      {
+        "id": "versus.12",
+        "category": "versus",
+        "x": 0,
+        "y": 240,
+        "width": 80,
+        "height": 20,
+        "font_size": 12,
+        "minimum_size": 8,
+        "ink": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "outline": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "stroke": 0
+      },
+      {
+        "id": "versus.13",
+        "category": "versus",
+        "x": 0,
+        "y": 260,
+        "width": 80,
+        "height": 20,
+        "font_size": 12,
+        "minimum_size": 8,
+        "ink": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "outline": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "stroke": 0
+      },
+      {
+        "id": "versus.14",
+        "category": "versus",
+        "x": 0,
+        "y": 280,
+        "width": 80,
+        "height": 20,
+        "font_size": 12,
+        "minimum_size": 8,
+        "ink": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "outline": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "stroke": 0
+      },
+      {
+        "id": "versus.15",
+        "category": "versus",
+        "x": 0,
+        "y": 300,
+        "width": 80,
+        "height": 20,
+        "font_size": 12,
+        "minimum_size": 8,
+        "ink": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "outline": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "stroke": 0
+      }
+    ]
+  },
+  "477-02.png": {
+    "archive_member": 477,
+    "page": 2,
+    "width": 128,
+    "height": 32,
+    "labels": [
+      {
+        "id": "odds.0",
+        "category": "odds",
+        "x": 0,
+        "y": 0,
+        "width": 30,
+        "height": 20,
+        "font_size": 11,
+        "minimum_size": 8,
+        "ink": [
+          37,
+          61,
+          2,
+          255
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          154
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "odds.1",
+        "category": "odds",
+        "x": 30,
+        "y": 0,
+        "width": 30,
+        "height": 20,
+        "font_size": 11,
+        "minimum_size": 8,
+        "ink": [
+          37,
+          61,
+          2,
+          255
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          154
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "odds.2",
+        "category": "odds",
+        "x": 60,
+        "y": 0,
+        "width": 30,
+        "height": 20,
+        "font_size": 11,
+        "minimum_size": 8,
+        "ink": [
+          37,
+          61,
+          2,
+          255
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          154
+        ],
+        "stroke": 1
+      }
+    ]
+  },
+  "492-00.png": {
+    "archive_member": 492,
+    "page": 0,
+    "width": 512,
+    "height": 128,
+    "labels": [
+      {
+        "id": "install.title",
+        "category": "install",
+        "x": 4,
+        "y": 2,
+        "width": 150,
+        "height": 18,
+        "font_size": 13,
+        "minimum_size": 8,
+        "sample_x": 212,
+        "color": "#f6f3dc",
+        "max_lines": 1,
+        "align": "left"
+      },
+      {
+        "id": "install.toggle",
+        "category": "install",
+        "x": 10,
+        "y": 35,
+        "width": 175,
+        "height": 20,
+        "font_size": 13,
+        "minimum_size": 8,
+        "sample_x": 218,
+        "color": "#41351f",
+        "max_lines": 1,
+        "align": "left"
+      }
+    ]
+  },
+  "249-02.png": {
+    "archive_member": 249,
+    "page": 2,
+    "width": 128,
+    "height": 256,
+    "labels": [
+      {
+        "id": "setup.8",
+        "category": "setup",
+        "x": 0,
+        "y": 0,
+        "width": 80,
+        "height": 20,
+        "font_size": 12,
+        "minimum_size": 8,
+        "ink": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "outline": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "stroke": 0
+      },
+      {
+        "id": "setup.9",
+        "category": "setup",
+        "x": 0,
+        "y": 20,
+        "width": 80,
+        "height": 20,
+        "font_size": 12,
+        "minimum_size": 8,
+        "ink": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "outline": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "stroke": 0
+      },
+      {
+        "id": "setup.10",
+        "category": "setup",
+        "x": 0,
+        "y": 40,
+        "width": 80,
+        "height": 20,
+        "font_size": 12,
+        "minimum_size": 8,
+        "ink": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "outline": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "stroke": 0
+      },
+      {
+        "id": "setup.11",
+        "category": "setup",
+        "x": 0,
+        "y": 60,
+        "width": 80,
+        "height": 20,
+        "font_size": 12,
+        "minimum_size": 8,
+        "ink": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "outline": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "stroke": 0
+      },
+      {
+        "id": "setup.12",
+        "category": "setup",
+        "x": 0,
+        "y": 80,
+        "width": 80,
+        "height": 20,
+        "font_size": 12,
+        "minimum_size": 8,
+        "ink": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "outline": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "stroke": 0
+      },
+      {
+        "id": "setup.13",
+        "category": "setup",
+        "x": 0,
+        "y": 100,
+        "width": 80,
+        "height": 20,
+        "font_size": 12,
+        "minimum_size": 8,
+        "ink": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "outline": [
+          32,
+          26,
+          5,
+          255
+        ],
+        "stroke": 0
+      }
+    ]
+  }
+}

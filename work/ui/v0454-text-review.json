@@ -1,0 +1,50 @@
+{
+  "build": "0.4.54",
+  "iso_sha256": "75da42c3625167d1b4f7949298fe4a3c523f009ed4a9160ada4a2994ece71765",
+  "xdelta_sha256": "d900c199c8f580d9fa5cd774fdfe80c60139fe5941cfc52a003651ad716571c0",
+  "captures": {
+    "keyboard": "runs/v0454-125810-208467.png",
+    "dialogue": "runs/v0454-125822-885033.png",
+    "front": "runs/v0454-125845-103006.png",
+    "weekend": "runs/v0454-125949-178603.png",
+    "trainer": "runs/v0454-130008-450850.png",
+    "details": "runs/v0454-130013-272716.png",
+    "results": "runs/v0454-130015-223459.png",
+    "alternate": "runs/v0454-130017-209168.png",
+    "pedigree": "runs/v0454-130023-316541.png",
+    "graph": "runs/v0454-130025-250063.png",
+    "stats": "runs/v0454-130027-153666.png",
+    "navigation": "runs/v0454-news-05.png",
+    "grades": "runs/v0454-news-07.png",
+    "card": "runs/v0454-news-12.png",
+    "owner": "runs/v0454-news-17.png",
+    "jockey": "runs/v0454-news-26.png",
+    "payouts": "runs/v0454-news-33.png"
+  },
+  "issue": {
+    "date": "1984-01 Wk 2",
+    "pages": 34,
+    "draws": 2367,
+    "detected_japanese": 0,
+    "narrow_below_5": 0,
+    "adjacent_pairs": 1364,
+    "crowded": 0,
+    "correct_amounts": 20,
+    "table_headers": {
+      "12/6/12": 269,
+      "10/6/10": 16
+    },
+    "styled": 2067,
+    "style_issues": 0,
+    "cards": 39,
+    "margin_issues": 0,
+    "right_gap_2x": [
+      16,
+      19
+    ]
+  },
+  "verified_references": 1338,
+  "script_rows": 17998,
+  "japanese_rows": 2059,
+  "referenced_groups": 2147
+}

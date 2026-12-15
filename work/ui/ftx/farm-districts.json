@@ -1,0 +1,19 @@
+{
+  "member": 573,
+  "sheet": "farm-districts-en.png",
+  "map": [0, 0, 1341, 761],
+  "columns": ["name", "sheet_y", "center_x", "center_y", "position_slot"],
+  "labels": [
+    ["Date",      41,  74, 132,  0],
+    ["Shiraoi",  116, 122, 108,  1],
+    ["Hayakita", 190, 166,  89,  2],
+    ["Mukawa",   262, 208, 115,  3],
+    ["Mombetsu", 336, 235, 130,  4],
+    ["Niikappu", 410, 256, 145,  5],
+    ["Shizunai", 485, 268, 159,  6],
+    ["Mitsuishi",558, 285, 172,  8],
+    ["Urakawa",  630, 309, 185,  7],
+    ["Erimo",    703, 278, 203,  9],
+    ["Taiki",    777, 332, 138, 10]
+  ]
+}

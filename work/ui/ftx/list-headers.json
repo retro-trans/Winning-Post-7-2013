@@ -220,5 +220,43 @@
         "color": "#344a07ee"
       }
     ]
+  },
+  "048-01.png": {
+    "archive_member": 48,
+    "page": 1,
+    "width": 128,
+    "height": 32,
+    "labels": [
+      {
+        "id": "farm-mode.048-01.4.4",
+        "category": "farm-mode",
+        "x": 4,
+        "y": 4,
+        "width": 28,
+        "height": 12,
+        "font_size": 10,
+        "minimum_size": 10,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "sample_x": 4,
+        "color": "#17282b"
+      },
+      {
+        "id": "farm-mode.048-01.40.4",
+        "category": "farm-mode",
+        "x": 40,
+        "y": 4,
+        "width": 28,
+        "height": 12,
+        "font_size": 10,
+        "minimum_size": 10,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "sample_x": 40,
+        "color": "#17282b"
+      }
+    ]
   }
 }

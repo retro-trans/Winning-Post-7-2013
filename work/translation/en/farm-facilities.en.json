@@ -26,9 +26,9 @@
   "farm.building": "Building",
   "farm.replacing": "Replacing",
   "farm.complete": "OK",
-  "farm.level": "Upgrade Level",
+  "farm.level": "Level",
   "farm.cost": "Build Cost",
   "farm.duration": "Build Time",
-  "farm.upkeep": "Monthly Upkeep",
-  "farm.description": "Description"
+  "farm.upkeep": "Per Month",
+  "farm.description": "Effect"
 }

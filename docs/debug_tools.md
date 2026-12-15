@@ -31,7 +31,14 @@ Place PPSSPP 1.17.1 in work/emulator/ppsspp-1.17.1. Run **tools/emulator.ps1 sta
 | 0x08c5ca04 | sceCtrlPeekBufferPositive import, called at 0x08c25ebc |
 | 0x08c28478 | Shared glyph-advance calculation. Nine direct call sites observed in the loaded module |
 | 0x08c6506c / 0x08c65108 | Static system-data warning and create prompt strings |
+| 0x08c316a8 | Game heap allocator. Arguments: a2 is the size and t0 is the alignment. A fault inside it at 0x08c31190 means that a heap block header was overwritten |
+| 0x0882d458 | Sprite draw-list walk. A bad call from 0x0882d49c usually comes from earlier heap corruption, not from the sprite itself |
+| 0x08bd53ac | Race-day Paper reporter comment allocation. Raised from 0x95 to 0x400 bytes in 0.4.71 |
 | 0x04000000 | Start of PSP VRAM. Framebuffer PNGs use the debugger output and need no PSP scratch region |
+
+## Finding heap corruption
+
+PPSSPP ignores bad memory accesses by default, so a crash appears long after the write that caused it. For a crash investigation, start a copy of the launcher with `IgnoreBadMemAccess = False` under `[General]`. Emulation then stops at the first bad access. Read `cpu.getAllRegs` in the same debugger session. A reconnect after a large memory read can stall PPSSPP 1.17.1's debugger until restart. Memory write breakpoints (`memory.breakpoint.add`) show which code wrote a corrupted word. Heap addresses repeat when the same save is replayed with the same inputs. The 0.4.71 [Paper crash notes](v0471-paper-crash.md) show the full procedure.
 
 ## Savestates and reload limits
 

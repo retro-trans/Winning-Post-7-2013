@@ -1,0 +1,30 @@
+{
+  "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+  "age": ["2yo", "3yo", "3+", "4+", "East", "West", "Local", "NAR", "Sat"],
+  "class": ["Debut", "Mdn", "5M", "10M", "16M", "OP", "G1", "G2", "G3"],
+  "region": ["3/4+", "Sun", "USA", "Eur", "UAE", "HK", "EU/HK", "EU/SG", "EU/AU"],
+  "heading": ["Class", "Age", "Area", "Gr.", "Aus", "2+"],
+  "surface": ["T", "D", "F"],
+  "tabs": ["Entries", "Results"],
+  "card": ["Purse", "Weights", "Notes", "Horse", "S/A", "Rider", "Stable", "Fav", "Earnings", "Pos", "Ord", "No", "Wt", "Box"],
+  "meetRows": [
+    ["Tok1", "Tok2", "Tok3", "Tok4", "Tok5"],
+    ["Nak1", "Nak2", "Nak3", "Nak4", "Nak5"],
+    ["Kyo1", "Kyo2", "Kyo3", "Kyo4", "Kyo5"],
+    ["Han1", "Han2", "Han3", "Han4", "Han5"],
+    ["Chu1", "Chu2", "Chu3", "Hak1", "Hak2"],
+    ["Kok1", "Kok2", "Kok3", "Sap1", "Sap2"],
+    ["Nii1", "Nii2", "Nii3", "Fuk1", "Fuk2"],
+    ["OP/NAR", null, null, "Chu4", "Fuk3"]
+  ],
+  "splitRows": [["Ky3Ha3","Ha3Na2","Ch2Ko2","Nii4"],["Chu4","Tok2/3","To3Fu2","Fu2Ni2","Ha3Na3","Na3Ko2","Hk2Sa1"]],
+  "presets": {
+    "464168": "Older - Long", "464174": "Older - Middle", "464180": "Older - Mile",
+    "46418c": "Older - Sprint", "46419c": "Older - Dirt", "4641a8": "Older F&M",
+    "4641b0": "3yo Colts", "4641bc": "3yo Fillies", "4641c8": "3yo Dirt",
+    "464224": "Older Dirt Mid", "464238": "Older Dirt Sprint", "46424c": "F&M Dirt",
+    "46425c": "F&M Dirt Sprint", "464270": "Older Turf Mid", "464280": "Older Turf Sprint",
+    "464290": "F&M Turf", "46429c": "3yo Colts Dirt", "4642ac": "3yo Fillies Dirt",
+    "4642c4": "3yo Colts Mile"
+  }
+}

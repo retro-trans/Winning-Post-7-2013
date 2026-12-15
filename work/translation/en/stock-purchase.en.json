@@ -1,0 +1,10 @@
+{
+  "B08.422": [
+    "If you buy %s, you'll have to let one of your stallions go. Still want to buy?",
+    "Buying %s means giving up one of your stallions. Would you like to proceed?"
+  ],
+  "B08.424": [
+    "If we buy %s, we'll be over capacity. We'll have to let some mares go later. Is that OK?",
+    "Buying %s would put us over capacity. We'd have to let some mares go later. Shall we proceed?"
+  ]
+}

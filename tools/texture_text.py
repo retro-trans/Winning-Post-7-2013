@@ -3,12 +3,13 @@
 import argparse
 from collections import defaultdict
 import json
-from math import ceil
 from pathlib import Path
 import struct
 import zlib
 
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw
+
+from atlas_type import face, plan, wrap
 
 from archive import entries, extract
 from ftx_inventory import indexed_palette, indexed_png, texture_pages
@@ -47,78 +48,41 @@ DARK_INK = ((22, 22, 22, 255), (212, 212, 212, 240))
 RASTER_SCALE = 4
 
 
-def render_line(text, font_path, width, height, style, *, align="center", font_size=17, minimum_size=11, stroke=2):
-    if not text.isascii() or not text.isprintable():
-        raise ValueError(f"Invalid English caption {text!r}")
-    ink, outline = style
-    for size in range(font_size, minimum_size - 1, -1):
-        font = ImageFont.truetype(str(font_path), size * RASTER_SCALE)
-        left, top, right, bottom = font.getbbox(text, stroke_width=stroke * RASTER_SCALE)
-        glyph_width = ceil((right - left) / RASTER_SCALE)
-        glyph_height = ceil((bottom - top) / RASTER_SCALE)
-        if glyph_width <= width - 2 and glyph_height <= height - 2:
-            break
-    if glyph_width <= 0 or glyph_height > height - 2 or glyph_width * 0.66 > width - 2:
-        raise ValueError(f"Caption {text!r} exceeds a {width} by {height} pixel cell")
-    crop = Image.new("RGBA", (right - left, bottom - top))
-    ImageDraw.Draw(crop).text((-left, -top), text, font=font, fill=ink,
-                              stroke_width=stroke * RASTER_SCALE, stroke_fill=outline)
-    crop = crop.resize((min(glyph_width, width - 2), glyph_height), Image.Resampling.LANCZOS)
-    result = Image.new("RGBA", (width, height))
-    left = (width - crop.width) // 2 if align == "center" else 1
-    result.paste(crop, (left, (height - crop.height) // 2))
-    return result
+def draw_lines(tile, text, font_path, label, ink, outline=None, stroke=0, scale=1):
+    size = label["font_size"]
+    font = face(font_path, size)
+    width = label.get("text_width", tile.width // scale)
+    padding = 1 if outline else label.get("padding", 2)
+    available = width - 2 * padding
+    lines = [text] if outline or label.get("max_lines") == 1 else wrap(text, font, available * RASTER_SCALE)
+    align = label.get("align", "center" if outline else "left")
+    for i, line in enumerate(lines):
+        if not line:
+            continue
+        baseline = label["baseline"] + i * RASTER_SCALE * (size + 1)
+        left, top, right, bottom = font.getbbox(line, anchor="ls", stroke_width=stroke * RASTER_SCALE)
+        height = tile.height * RASTER_SCALE // scale
+        if top + baseline < 0 or bottom + baseline > height:
+            raise ValueError(f"Baseline outside {label['id']}")
+        source = Image.new("RGBA", (right - left, height))
+        ImageDraw.Draw(source).text((-left, baseline), line, font=font, fill=ink, anchor="ls",
+                                    stroke_width=stroke * RASTER_SCALE, stroke_fill=outline)
+        x0, _, x1, _ = source.getbbox()
+        target = min(available * scale, round((x1 - x0) * scale / RASTER_SCALE))
+        x = (width * scale - target) // 2 if align == "center" else padding * scale
+        glyphs = source.crop((x0, 0, x1, height)).resize((target, tile.height), Image.Resampling.LANCZOS)
+        tile.alpha_composite(glyphs, (x, 0))
+    return tile
 
 
 def render_panel(text, font_path, width, height, spec, colors, background, *, output_scale=1):
-    if not text or not text.isascii() or any(not line.isprintable() for line in text.splitlines()):
-        raise ValueError(f"Invalid text in panel {spec['id']}")
     if not all(colors[index][3] for index in background):
         raise ValueError(f"Panel {spec['id']} needs a visible background sample")
-    padding = spec.get("padding", 2)
-    text_width = spec.get("text_width", width)
-    if not 2 * padding < text_width <= width:
-        raise ValueError(f"Invalid text width for panel {spec['id']}")
-    available = text_width - 2 * padding
-    layout_width = available * RASTER_SCALE
-    if "text_width" not in spec:
-        layout_width /= 0.72
-    for size in range(spec["font_size"], spec.get("minimum_size", 9) - 1, -1):
-        font = ImageFont.truetype(str(font_path), size * RASTER_SCALE)
-        lines = []
-        for paragraph in text.splitlines():
-            line = ""
-            for word in paragraph.split():
-                extended = f"{line} {word}" if line else word
-                if line and font.getlength(extended) > layout_width:
-                    lines.append(line)
-                    line = word
-                else:
-                    line = extended
-            lines.append(line)
-        spacing = size + 1
-        if len(lines) <= spec.get("max_lines", height) and (len(lines) - 1) * spacing + size <= height - 2 and all(
-            font.getlength(line) <= layout_width for line in lines
-        ):
-            break
-    else:
-        raise ValueError(f"Text does not fit panel {spec['id']}")
     rgba = tuple(map(bytes, colors))
     tile = Image.frombytes("RGBA", (width, height), b"".join(rgba[index] for index in background))
     if output_scale != 1:
         tile = tile.resize((width * output_scale, height * output_scale), Image.Resampling.NEAREST)
-    inset = 2 if len(lines) > 1 else max(1, (height - size) // 2)
-    for number, line in enumerate(lines):
-        left, top, right, bottom = font.getbbox(line, anchor="lt")
-        glyphs = Image.new("RGBA", (right - left, bottom - top))
-        ImageDraw.Draw(glyphs).text((-left, -top), line, fill=spec["color"], font=font, anchor="lt")
-        logical_width = min(available, ceil(glyphs.width / RASTER_SCALE))
-        logical_height = ceil(glyphs.height / RASTER_SCALE)
-        glyphs = glyphs.resize((logical_width * output_scale, logical_height * output_scale),
-                               Image.Resampling.LANCZOS)
-        x = (text_width - logical_width) // 2 if spec.get("align") == "center" else padding
-        tile.alpha_composite(glyphs, (x * output_scale, (inset + number * spacing) * output_scale))
-    return tile
+    return draw_lines(tile, text, font_path, spec, spec["color"], scale=output_scale)
 
 
 def panel_background(original, begin, stride, height, label, x, y, w, h):
@@ -159,15 +123,13 @@ def replace_page(original, result, page, spec, translations, font, opening):
             raise ValueError(f"Invalid FTX text cell {name}")
         if opening:
             style = LIGHT_INK.get(spec["archive_member"], DARK_INK)
-            tile = render_line(translations[name], font, w, h, style, font_size=17, minimum_size=9)
+            tile = draw_lines(Image.new("RGBA", (w, h)), translations[name], font, label, *style, stroke=2)
         elif "ink" in label:
             style = tuple(label["ink"]), tuple(label["outline"])
             rotated = label.get("vertical", False)
             line_width, line_height = (h, w) if rotated else (w, h)
-            tile = render_line(translations[name], font, line_width, line_height, style,
-                               align=label.get("align", "center"),
-                               font_size=label["font_size"], minimum_size=label.get("minimum_size", 9),
-                               stroke=label.get("stroke", 1))
+            tile = draw_lines(Image.new("RGBA", (line_width, line_height)), translations[name],
+                              font, label, *style, stroke=label.get("stroke", 1))
             if rotated:
                 tile = tile.transpose(Image.Transpose.ROTATE_270)
             if "sample_x" in label or "sample_y" in label:
@@ -191,6 +153,10 @@ def replace_page(original, result, page, spec, translations, font, opening):
 
 
 GROUPS = {
+    "race-and-versus": {407: 0xA99E3020, 433: 0xB4A8AF94, 594: 0xEE45C47D},
+    "entry-and-betting": {463: 0xBF4AB35C, 564: 0xE5CDF3FE},
+    "racing-menus": {31: 0x0CDE946C, 228: 0x60A59C64, 249: 0x6E7890CC, 315: 0x87AA9B3B,
+                     477: 0xC4EA88B9, 492: 0xCAF30896},
     "opening-captions": OPENING_HASHES,
     "new-game-profiles": PROFILE_HASHES,
     "list-headers": LIST_HASHES,
@@ -217,6 +183,7 @@ def compile_group(disc, font, group, member_hashes, export):
     by_member = defaultdict(list)
     layout = json.loads((ROOT / "work/ui/ftx" / f"{group}.json").read_text(encoding="utf-8"))
     translations = json.loads((ROOT / "work/translation/en" / f"{group}.en.json").read_text(encoding="utf-8"))
+    plan(group, layout, translations, font)
     ids = {label["id"] for spec in layout.values() for label in spec["labels"]}
     if ids != translations.keys():
         raise ValueError(f"The English catalog and FTX layout differ for {group}")

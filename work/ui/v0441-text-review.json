@@ -1,0 +1,24 @@
+{
+  "build": "0.4.41",
+  "captures": {
+    "records": "runs/v0441-100501-569796.png",
+    "bios_tabs": "runs/v0441-tabs.png",
+    "bios_one_win": "runs/v0441-100522-309859.png",
+    "bios_two_wins": "runs/v0441-100516-469391.png",
+    "bios_three_wins": "runs/v0441-100528-365337.png",
+    "bios_four_wins": "runs/v0441-100525-663429.png",
+    "finances": "runs/v0441-100603-300098.png"
+  },
+  "art_notes": [
+    [48, [1], "Normal and Large scenario badges in English."],
+    [218, [0], "Shares heading in English."],
+    [248, [7], "Share offering status in English. OCR misread Opening."],
+    [305, [13], "English status badges, matching member 380. Circle and dash are symbols."],
+    [339, [2], "English finish order, horse number, horse name, sex and age, weight, rider, time and favorite rank."],
+    [380, [1], "English status badges, matching member 305."],
+    [463, [0, 9], "Betting panel and selection states in English. OCR misread the English text."],
+    [534, [0], "Balance History uses English month labels and yen units in PPSSPP. Other regions still need gameplay checks."],
+    [564, [0], "English entry decisions."],
+    [637, [0], "The runtime overlay uses English alphabetical tabs and English biography labels. 1,286 articles still contain Japanese."]
+  ]
+}

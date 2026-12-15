@@ -860,6 +860,20 @@
         "max_lines": 1
       },
       {
+        "id": "venue.uae",
+        "x": 288,
+        "y": 166,
+        "width": 46,
+        "height": 12,
+        "sample_x": 343,
+        "sample_y": 171,
+        "font_size": 11,
+        "color": "#4e4737",
+        "padding": 1,
+        "align": "left",
+        "max_lines": 1
+      },
+      {
         "id": "calendar.classic",
         "x": 189,
         "y": 178,
@@ -1402,6 +1416,774 @@
         ],
         "align": "left",
         "stroke": 1
+      }
+    ]
+  },
+  "339-02.png": {
+    "archive_member": 339,
+    "page": 2,
+    "width": 128,
+    "height": 64,
+    "labels": [
+      {
+        "id": "finish.339-02.0.0",
+        "category": "finish",
+        "x": 0,
+        "y": 0,
+        "width": 18,
+        "height": 19,
+        "font_size": 11,
+        "minimum_size": 11,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "ink": [
+          41,
+          45,
+          18,
+          255
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          244
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "finish.339-02.18.0",
+        "category": "finish",
+        "x": 18,
+        "y": 0,
+        "width": 18,
+        "height": 19,
+        "font_size": 11,
+        "minimum_size": 11,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "ink": [
+          41,
+          45,
+          18,
+          255
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          244
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "finish.339-02.36.0",
+        "category": "finish",
+        "x": 36,
+        "y": 0,
+        "width": 30,
+        "height": 19,
+        "font_size": 11,
+        "minimum_size": 11,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "ink": [
+          41,
+          45,
+          18,
+          255
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          244
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "finish.339-02.0.19",
+        "category": "finish",
+        "x": 0,
+        "y": 19,
+        "width": 31,
+        "height": 19,
+        "font_size": 11,
+        "minimum_size": 11,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "ink": [
+          41,
+          45,
+          18,
+          255
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          244
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "finish.339-02.31.19",
+        "category": "finish",
+        "x": 31,
+        "y": 19,
+        "width": 18,
+        "height": 19,
+        "font_size": 11,
+        "minimum_size": 11,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "ink": [
+          41,
+          45,
+          18,
+          255
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          244
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "finish.339-02.49.19",
+        "category": "finish",
+        "x": 49,
+        "y": 19,
+        "width": 31,
+        "height": 19,
+        "font_size": 11,
+        "minimum_size": 11,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "ink": [
+          41,
+          45,
+          18,
+          255
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          244
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "finish.339-02.0.38",
+        "category": "finish",
+        "x": 0,
+        "y": 38,
+        "width": 45,
+        "height": 19,
+        "font_size": 11,
+        "minimum_size": 11,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "ink": [
+          41,
+          45,
+          18,
+          255
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          244
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "finish.339-02.45.38",
+        "category": "finish",
+        "x": 45,
+        "y": 38,
+        "width": 19,
+        "height": 19,
+        "font_size": 11,
+        "minimum_size": 11,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "ink": [
+          41,
+          45,
+          18,
+          255
+        ],
+        "outline": [
+          174,
+          188,
+          51,
+          244
+        ],
+        "stroke": 1
+      }
+    ]
+  },
+  "339-00.png": {
+    "archive_member": 339,
+    "page": 0,
+    "width": 256,
+    "height": 128,
+    "labels": [
+      {
+        "id": "wager.339-00.0.30",
+        "category": "wager",
+        "x": 0,
+        "y": 30,
+        "width": 45,
+        "height": 15,
+        "font_size": 12,
+        "minimum_size": 12,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "sample_x": 1,
+        "sample_y": 31,
+        "ink": [
+          221,
+          220,
+          212,
+          255
+        ],
+        "outline": [
+          32,
+          39,
+          16,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "wager.339-00.45.30",
+        "category": "wager",
+        "x": 45,
+        "y": 30,
+        "width": 45,
+        "height": 15,
+        "font_size": 12,
+        "minimum_size": 12,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "sample_x": 1,
+        "sample_y": 31,
+        "ink": [
+          221,
+          220,
+          212,
+          255
+        ],
+        "outline": [
+          32,
+          39,
+          16,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "wager.339-00.90.30",
+        "category": "wager",
+        "x": 90,
+        "y": 30,
+        "width": 45,
+        "height": 15,
+        "font_size": 12,
+        "minimum_size": 12,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "sample_x": 1,
+        "sample_y": 31,
+        "ink": [
+          221,
+          220,
+          212,
+          255
+        ],
+        "outline": [
+          32,
+          39,
+          16,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "wager.339-00.0.45",
+        "category": "wager",
+        "x": 0,
+        "y": 45,
+        "width": 45,
+        "height": 15,
+        "font_size": 12,
+        "minimum_size": 12,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "sample_x": 1,
+        "sample_y": 31,
+        "ink": [
+          221,
+          220,
+          212,
+          255
+        ],
+        "outline": [
+          32,
+          39,
+          16,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "wager.339-00.45.45",
+        "category": "wager",
+        "x": 45,
+        "y": 45,
+        "width": 45,
+        "height": 15,
+        "font_size": 12,
+        "minimum_size": 12,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "sample_x": 1,
+        "sample_y": 31,
+        "ink": [
+          221,
+          220,
+          212,
+          255
+        ],
+        "outline": [
+          32,
+          39,
+          16,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "wager.339-00.90.45",
+        "category": "wager",
+        "x": 90,
+        "y": 45,
+        "width": 45,
+        "height": 15,
+        "font_size": 12,
+        "minimum_size": 12,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "sample_x": 1,
+        "sample_y": 31,
+        "ink": [
+          221,
+          220,
+          212,
+          255
+        ],
+        "outline": [
+          32,
+          39,
+          16,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "wager.339-00.0.60",
+        "category": "wager",
+        "x": 0,
+        "y": 60,
+        "width": 45,
+        "height": 15,
+        "font_size": 12,
+        "minimum_size": 12,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "sample_x": 1,
+        "sample_y": 31,
+        "ink": [
+          221,
+          220,
+          212,
+          255
+        ],
+        "outline": [
+          32,
+          39,
+          16,
+          255
+        ],
+        "stroke": 1
+      },
+      {
+        "id": "wager.339-00.45.60",
+        "category": "wager",
+        "x": 45,
+        "y": 60,
+        "width": 45,
+        "height": 15,
+        "font_size": 12,
+        "minimum_size": 12,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "sample_x": 1,
+        "sample_y": 31,
+        "ink": [
+          221,
+          220,
+          212,
+          255
+        ],
+        "outline": [
+          32,
+          39,
+          16,
+          255
+        ],
+        "stroke": 1
+      }
+    ]
+  },
+  "339-04.png": {
+    "archive_member": 339,
+    "page": 4,
+    "width": 128,
+    "height": 256,
+    "labels": [
+      {
+        "id": "result-state.339-04.106.47",
+        "category": "result-state",
+        "x": 106,
+        "y": 47,
+        "width": 21,
+        "height": 22,
+        "font_size": 15,
+        "minimum_size": 13,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "sample_x": 108,
+        "sample_y": 48,
+        "color": "#ea9964"
+      },
+      {
+        "id": "result-state.339-04.106.71",
+        "category": "result-state",
+        "x": 106,
+        "y": 71,
+        "width": 21,
+        "height": 22,
+        "font_size": 15,
+        "minimum_size": 13,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "sample_x": 108,
+        "sample_y": 48,
+        "color": "#ea9964"
+      },
+      {
+        "id": "record.339-04.22.200",
+        "category": "record",
+        "x": 22,
+        "y": 200,
+        "width": 42,
+        "height": 13,
+        "font_size": 12,
+        "minimum_size": 12,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "sample_x": 22,
+        "sample_y": 200,
+        "color": "#ef3724"
+      }
+    ]
+  },
+  "339-05.png": {
+    "archive_member": 339,
+    "page": 5,
+    "width": 128,
+    "height": 256,
+    "labels": [
+      {
+        "id": "margin.339-05.36.102",
+        "category": "margin",
+        "x": 36,
+        "y": 102,
+        "width": 36,
+        "height": 17,
+        "font_size": 14,
+        "minimum_size": 14,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "sample_x": 37,
+        "sample_y": 104,
+        "color": "#ea9964"
+      },
+      {
+        "id": "margin.339-05.36.119",
+        "category": "margin",
+        "x": 36,
+        "y": 119,
+        "width": 36,
+        "height": 17,
+        "font_size": 14,
+        "minimum_size": 14,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "sample_x": 37,
+        "sample_y": 104,
+        "color": "#ea9964"
+      },
+      {
+        "id": "margin.339-05.36.136",
+        "category": "margin",
+        "x": 36,
+        "y": 136,
+        "width": 36,
+        "height": 17,
+        "font_size": 14,
+        "minimum_size": 14,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "sample_x": 37,
+        "sample_y": 104,
+        "color": "#ea9964"
+      },
+      {
+        "id": "margin.339-05.36.153",
+        "category": "margin",
+        "x": 36,
+        "y": 153,
+        "width": 36,
+        "height": 17,
+        "font_size": 14,
+        "minimum_size": 14,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "sample_x": 37,
+        "sample_y": 104,
+        "color": "#ea9964"
+      },
+      {
+        "id": "margin.339-05.36.170",
+        "category": "margin",
+        "x": 36,
+        "y": 170,
+        "width": 36,
+        "height": 17,
+        "font_size": 14,
+        "minimum_size": 14,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "sample_x": 37,
+        "sample_y": 104,
+        "color": "#ea9964"
+      },
+      {
+        "id": "going.339-05.0.171",
+        "category": "going",
+        "x": 0,
+        "y": 171,
+        "width": 36,
+        "height": 20,
+        "font_size": 14,
+        "minimum_size": 14,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "sample_x": 37,
+        "sample_y": 104,
+        "color": "#ea9964"
+      },
+      {
+        "id": "going.339-05.0.192",
+        "category": "going",
+        "x": 0,
+        "y": 192,
+        "width": 36,
+        "height": 20,
+        "font_size": 14,
+        "minimum_size": 14,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "sample_x": 37,
+        "sample_y": 104,
+        "color": "#ea9964"
+      },
+      {
+        "id": "going.339-05.0.213",
+        "category": "going",
+        "x": 0,
+        "y": 213,
+        "width": 36,
+        "height": 20,
+        "font_size": 14,
+        "minimum_size": 14,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "sample_x": 37,
+        "sample_y": 104,
+        "color": "#ea9964"
+      },
+      {
+        "id": "going.339-05.0.234",
+        "category": "going",
+        "x": 0,
+        "y": 234,
+        "width": 36,
+        "height": 20,
+        "font_size": 14,
+        "minimum_size": 14,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "sample_x": 37,
+        "sample_y": 104,
+        "color": "#ea9964"
+      }
+    ]
+  },
+  "339-06.png": {
+    "archive_member": 339,
+    "page": 6,
+    "width": 512,
+    "height": 256,
+    "labels": [
+      {
+        "id": "board.339-06.70.182",
+        "category": "board",
+        "x": 70,
+        "y": 182,
+        "width": 35,
+        "height": 13,
+        "font_size": 11,
+        "minimum_size": 11,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "sample_x": 114,
+        "sample_y": 193,
+        "color": "#c7c8cb"
+      },
+      {
+        "id": "board.339-06.70.216",
+        "category": "board",
+        "x": 70,
+        "y": 216,
+        "width": 35,
+        "height": 12,
+        "font_size": 11,
+        "minimum_size": 11,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "sample_x": 114,
+        "sample_y": 193,
+        "color": "#c7c8cb"
+      },
+      {
+        "id": "board.339-06.115.196",
+        "category": "board",
+        "x": 115,
+        "y": 196,
+        "width": 31,
+        "height": 15,
+        "font_size": 11,
+        "minimum_size": 11,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "sample_x": 114,
+        "sample_y": 193,
+        "color": "#c7c8cb"
+      }
+    ]
+  },
+  "339-08.png": {
+    "archive_member": 339,
+    "page": 8,
+    "width": 512,
+    "height": 256,
+    "labels": [
+      {
+        "id": "board.339-08.70.182",
+        "category": "board",
+        "x": 70,
+        "y": 182,
+        "width": 35,
+        "height": 13,
+        "font_size": 11,
+        "minimum_size": 11,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "sample_x": 114,
+        "sample_y": 193,
+        "color": "#c7c8cb"
+      },
+      {
+        "id": "board.339-08.70.216",
+        "category": "board",
+        "x": 70,
+        "y": 216,
+        "width": 35,
+        "height": 12,
+        "font_size": 11,
+        "minimum_size": 11,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "sample_x": 114,
+        "sample_y": 193,
+        "color": "#c7c8cb"
+      },
+      {
+        "id": "board.339-08.115.196",
+        "category": "board",
+        "x": 115,
+        "y": 196,
+        "width": 31,
+        "height": 15,
+        "font_size": 11,
+        "minimum_size": 11,
+        "max_lines": 1,
+        "align": "center",
+        "padding": 1,
+        "sample_x": 114,
+        "sample_y": 193,
+        "color": "#c7c8cb"
       }
     ]
   }

@@ -12,16 +12,74 @@ DIRECTORY_HI = TEXT_START + 0x2EF78
 DIRECTORY_LO = TEXT_START + 0x2EF80
 
 
-def install(elf, address, pages):
+def update_directories(program, before, after):
+    """Update both directories and regenerate the page map if ranges changed."""
+    from build_preview import BANK_TABLE, PROGRAM
+    from message_banks import parse
+
+    old, new = parse(before), parse(after)
+    def layout(pages):
+        return [(p.rows[0].identifier, len(p.rows)) for p in pages]
+
+    if old[1].offset != new[1].offset:
+        raise ValueError("Fixed bank-zero size changed")
+    if any(p.end - p.offset > BANK_BUFFER for p in new):
+        raise ValueError("Page exceeds the message cache")
+    # Follow the loader's relocated LUI/ADDIU pair to the active directory.
+    high, = struct.unpack_from("<I", program, DIRECTORY_HI)
+    low, = struct.unpack_from("<I", program, DIRECTORY_LO)
+    if (high >> 16, low >> 16) != (0x3C05, 0x24A5):
+        raise ValueError("Unknown page loader")
+    addr = ((high & 65535) << 16) + (low & 65535) - (0x10000 if low & 0x8000 else 0)
+    phoff, = struct.unpack_from("<I", program, 28)
+    stride, count = struct.unpack_from("<HH", program, 42)
+    segments = [PROGRAM.unpack_from(program, phoff + i * stride) for i in range(count)]
+    directory = struct.Struct(f"<{len(old) + 1}I")
+    offsets = [s[1] + addr - s[2] for s in segments
+               if s[0] == 1 and s[2] <= addr and addr + directory.size <= s[2] + s[4]]
+    if len(offsets) != 1:
+        raise ValueError("Cannot locate the page directory")
+    head = struct.Struct(f"<{EXPECTED_BANKS}I")
+    edges = tuple(page.offset for page in old) + (len(before),)
+    if (head.unpack_from(program, BANK_TABLE) != edges[:EXPECTED_BANKS]
+            or directory.unpack_from(program, offsets[0]) != edges):
+        raise ValueError("Message archive does not match the installed page directories")
+    result = bytearray(program)
+    head.pack_into(result, BANK_TABLE, *(p.offset for p in new[:EXPECTED_BANKS]))
+    if layout(old) != layout(new):
+        # Validate the installed hook and its range table before redirecting
+        # the same relocated instructions to the enlarged final segment.
+        hook = TEXT_START + LOOKUP
+        hi, _, lo = struct.unpack_from("<3I", program, hook)
+        original = LOOKUP + 12 + ((hi & 65535) << 16) + (lo & 65535)
+        body = install(result, original, old, replacing=True)
+        start = offsets[0] + directory.size - len(body)
+        if (program[start:start+len(body)] != body or
+                program[hook:hook+24] != result[hook:hook+24]):
+            raise ValueError("Unknown installed page remap")
+        last = list(segments[-1])
+        if last[0] != 1 or last[1] + last[4] != len(result) or last[4] != last[5]:
+            raise ValueError("Expected a contiguous final load segment")
+        result.extend(bytes(-len(result) % 4))
+        address = last[2] + len(result) - last[1]
+        result.extend(install(result, address, new, replacing=True))
+        last[4] = last[5] = len(result) - last[1]
+        PROGRAM.pack_into(result, phoff + (count - 1) * stride, *last)
+        return bytes(result)
+    directory.pack_into(result, offsets[0], *(p.offset for p in new), len(after))
+    return bytes(result)
+
+
+def install(elf, address, pages, *, replacing=False):
     """Install the row-ID remap and replace the loader's relocated table address."""
     if len(pages) <= EXPECTED_BANKS or any(page.end - page.offset > BANK_BUFFER for page in pages[1:]):
         raise ValueError("Expected additional pages that fit the stock cache")
     hook = TEXT_START + LOOKUP
-    if elf[hook:hook + 24] != bytes.fromhex("e80312341b001202080a248e12b00000ffffd6320400c412"):
+    if not replacing and elf[hook:hook + 24] != bytes.fromhex("e80312341b001202080a248e12b00000ffffd6320400c412"):
         raise ValueError("Unexpected message row lookup")
     hi, = struct.unpack_from("<I", elf, DIRECTORY_HI)
     lo, = struct.unpack_from("<I", elf, DIRECTORY_LO)
-    if (hi, lo) != (0x3C050048, 0x24A542D8):
+    if not replacing and (hi, lo) != (0x3C050048, 0x24A542D8):
         raise ValueError("Unexpected message cache directory reference")
 
     zero, a0, t0, t1, t2, s0, s1, s2, s6, ra = 0, 4, 8, 9, 10, 16, 17, 18, 22, 31
